@@ -1,0 +1,821 @@
+[
+  {
+    "storeId": "pickleballpaddlesus",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "pickleballsuperstore-us",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "pickleballchalet",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "therallyshop",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "pickleballexpress",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "courtsidepickleball",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "iambeachtennis",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "selkirk",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "joola-us",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "crbn",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "sixzero-us",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "breadandbutter",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "engagepickleball",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "gearbox",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "vaticpro",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "11six24",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "honolulu",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "paddletek",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "diadem-us",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "ronbus",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "proton",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "volair",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "neonic",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "chorus",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "friday",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "gruvn",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "pickleballapes",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "spartus",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "holbrook",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "prokennex",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "onix",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "luzz",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "warpingpoint",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "electrum",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "hudef",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "wilson-us",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "tyrol",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "acacia",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "montis",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "cypher",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "kswiss-us",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "pickleballdepot-ca",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "pickleballzon",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "pickleballsuperstore-ca",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "pickleballpaddlescanada",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "hisports-ca",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "prairiepickleball",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "racquetvault-ca",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "racquetguys-ca",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "controlthet-ca",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "racketsandrunners-ca",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "merchantoftennis-ca",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "tenniszon-ca",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "joola-ca",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "sixzero-ca",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "pickleball-uk",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "thepickleballstore-uk",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "lovepickle-uk",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "voltsports-uk",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "joola-uk",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "mypickleballshop-uk",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "pdhsports-uk",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "racketworld-uk",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "centralsports-uk",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "sweatband-uk",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "pickleballcorner-de",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "pickleballwebshop-nl",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "pickleballeire-ie",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "propickleball-ch",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "paceshop-nl",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "racketnow-eu",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "tennisfactory-ch",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "padelpoint-eu",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "kswiss-eu",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "joola-de",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "joola-fr",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "joola-it",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "joola-es",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "pickld-au",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "lovepickle-au",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "mypickleball-au",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "pickleballsuperstore-au",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "thepickleballstudio-au",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "pickleballmania-au",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "pickleballplayers-au",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "justpickleball-au",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "joola-au",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "diadem-au",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "squashdirect-au",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "pickleballstuff-nz",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  },
+  {
+    "storeId": "picklepower-nz",
+    "program": "",
+    "signupUrl": "",
+    "commission": "",
+    "cookieDays": 30,
+    "status": "pending",
+    "linkTemplate": ""
+  }
+]

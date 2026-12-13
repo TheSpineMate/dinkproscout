@@ -1,0 +1,67 @@
+{
+  "siteName": "DinkProScout",
+  "tagline": "Real Pickleball Paddle & Shoe Prices Across Trusted Pickleball Shops",
+  "siteUrl": "https://dinkproscout.com",
+  "launchMonthYear": "December 2026",
+  "year": 2026,
+  "defaultCurrency": "USD",
+  "visitorCurrencies": ["USD", "CAD", "EUR", "GBP", "AUD"],
+  "historyFloorDate": "2026-12-14",
+  "historyMaxInactiveDays": 120,
+  "minDaysFor30dLow": 7,
+  "collectionMinTotal": 6,
+  "collectionMinCompared": 3,
+  "brandMinTotal": 6,
+  "brandMinCompared": 3,
+  "indexNowKey": "6b8f2d41e9a37c05b4d82e19f7a30c6d",
+  "contactEmail": "sunspineia@gmail.com",
+  "impactVerification": "",
+  "cfAnalyticsToken": "",
+  "categories": [
+    {
+      "id": "power-paddles",
+      "name": "Power Paddles",
+      "shortName": "Power",
+      "shortTag": "Thermoformed & Pop",
+      "minPriceUsd": 38,
+      "description": "High-velocity power pickleball paddles engineered for explosive drives, put-aways, and heavy baseline pop.",
+      "heroNote": "Compare tournament power frames including JOOLA Perseus and Magnus Pro IV and 3S, Selkirk Vanguard Power Air and Labs Boomstik, Paddletek Bantam TKO-C and TKO-CX, CRBN Power and TruFoam, Gearbox Pro Power and GX2, Proton Series One and Three, and Ronbus Refoam."
+    },
+    {
+      "id": "hybrid-paddles",
+      "name": "All-Court & Hybrid Paddles",
+      "shortName": "Hybrid",
+      "shortTag": "Balanced Speed & Touch",
+      "minPriceUsd": 38,
+      "description": "Aero-curve hybrid and balanced all-court pickleball paddles blending fast hand battles with reliable third-shot drops.",
+      "heroNote": "Compare curved-top hybrids like Six Zero Double Black Diamond and Coral, Honolulu J2, J2K, and J2Ti, Vatic Pro Prism Flash and Saga Flash, 11SIX24 Vapor and Monarch, Bread & Butter Invader and Loco, JOOLA Hyperion, Chorus Supercourt, and Volair Mach 2 Forza."
+    },
+    {
+      "id": "control-paddles",
+      "name": "Control & 16mm+ Paddles",
+      "shortName": "Control 16mm+",
+      "shortTag": "16mm-20mm Plush Reset",
+      "minPriceUsd": 35,
+      "description": "Plush 16mm to 20mm and widebody control pickleball paddles built for soft kitchen resets, high twist weight, and wide sweet spots.",
+      "heroNote": "Compare forgiving control cores including Selkirk LUXX Control Air, Vanguard Control, and SLK Halo, JOOLA Scorpeus 16mm, CRBN 2X and 3X 16mm, Gearbox Pro Control and G20 20mm, Diadem Warrior 19mm, Paddletek Tempest Wave Pro, and Engage Pursuit Pro EX 6.0."
+    },
+    {
+      "id": "raw-carbon-paddles",
+      "name": "Elongated & Raw Carbon / Kevlar Paddles",
+      "shortName": "Raw Carbon & Kevlar",
+      "shortTag": "16.5\" Reach & Topspin",
+      "minPriceUsd": 38,
+      "description": "Elongated 16.5-inch high-reach paddles with raw Toray T700 carbon, DuPont Kevlar, or titanium-weave spin surfaces.",
+      "heroNote": "Compare high-RPM textured weaves including Six Zero Ruby Kevlar, Honolulu J3K and J2K+, 11SIX24 Hurache-X Kevlar and Alpha1, Bread & Butter Filth and Shogun, CRBN 16.5\" Raw Carbon, Vatic Pro V7, Pickleball Apes Pro Line Energy, Spartus Apollo, and Luzz Inferno."
+    },
+    {
+      "id": "pickleball-shoes",
+      "name": "Pickleball Shoes",
+      "shortName": "Shoes",
+      "shortTag": "Lateral Hard-Court Grip",
+      "minPriceUsd": 38,
+      "description": "Dedicated pickleball and lateral hard-court shoes tracked by exact US, UK, and EU size and Regular, Wide 2E, or 4E width.",
+      "heroNote": "Compare Skechers Viper Court Pro 2.0, Tyrol Drive V and Striker Pro V, K-Swiss Express Light Pickleball and Hypercourt Express, Acacia DinkShot and ProShot, Montis Drop, Cypher Key211, Selkirk CourtStrike Pro, Diadem Court Burst, Babolat Jet Mach 3, ASICS Gel-Renma and Gel-Resolution, and Adidas Barricade."
+    }
+  ]
+}

@@ -1,0 +1,1581 @@
+[
+  {
+    "id": "pickleballpaddlesus",
+    "name": "Pickleball Paddles US",
+    "domain": "pickleballpaddlesus.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "merchantGroup": "pickleballpaddles-group",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "pickleballsuperstore-us",
+    "name": "Pickleball Superstore US",
+    "domain": "pickleballsuperstore.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "pickleballchalet",
+    "name": "Pickleball Chalet",
+    "domain": "pickleballchalet.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "therallyshop",
+    "name": "The Rally Shop",
+    "domain": "therallyshop.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "pickleballexpress",
+    "name": "Pickleball Express",
+    "domain": "pickleballexpress.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "courtsidepickleball",
+    "name": "Courtside Tennis & Pickleball",
+    "domain": "courtsidepickleball.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "iambeachtennis",
+    "name": "I Am Beach Tennis & Pickleball",
+    "domain": "iambeachtennis.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "selkirk",
+    "name": "Selkirk Sport Official",
+    "domain": "selkirk.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "joola-us",
+    "name": "JOOLA Official USA",
+    "domain": "joola.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "merchantGroup": "joola-official",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "crbn",
+    "name": "CRBN Pickleball Official",
+    "domain": "crbnpickleball.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card",
+      "mystery-paddle"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "sixzero-us",
+    "name": "Six Zero Official USA",
+    "domain": "sixzeropickleball.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "merchantGroup": "sixzero-official",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "breadandbutter",
+    "name": "Bread & Butter Pickleball",
+    "domain": "bnbpickleball.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "engagepickleball",
+    "name": "Engage Pickleball Official",
+    "domain": "engagepickleball.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card",
+      "slightly-used",
+      "camp"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "gearbox",
+    "name": "Gearbox Sports Official",
+    "domain": "gearboxsports.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "vaticpro",
+    "name": "Vatic Pro Official",
+    "domain": "vaticpro.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "11six24",
+    "name": "11SIX24 Pickleball Official",
+    "domain": "11six24.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card",
+      "return-demo",
+      "-demo$"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "honolulu",
+    "name": "Honolulu Pickleball Company",
+    "domain": "808pickle.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "paddletek",
+    "name": "Paddletek Official",
+    "domain": "paddletek.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "diadem-us",
+    "name": "Diadem Sports Official",
+    "domain": "diademsports.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "merchantGroup": "diadem-official",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "ronbus",
+    "name": "Ronbus Pickleball Official",
+    "domain": "ronbus.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "proton",
+    "name": "Proton Sports Official",
+    "domain": "protonsports.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "volair",
+    "name": "Volair Pickleball Official",
+    "domain": "volair.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "neonic",
+    "name": "Neonic Pickleball Official",
+    "domain": "neonicpickleball.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card",
+      "slightly-used"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "chorus",
+    "name": "Chorus Pickleball Official",
+    "domain": "choruspickleball.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "friday",
+    "name": "Friday Pickleball Official",
+    "domain": "fridaypickle.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card",
+      "mini-paddle"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "gruvn",
+    "name": "GRUVN Official",
+    "domain": "gruvn.co",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "pickleballapes",
+    "name": "Pickleball Apes Official",
+    "domain": "pickleballapes.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "spartus",
+    "name": "Spartus Official",
+    "domain": "gospartus.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "holbrook",
+    "name": "Holbrook Pickleball Official",
+    "domain": "holbrookpickleball.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "prokennex",
+    "name": "ProKennex Pickleball Official",
+    "domain": "prokennex.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card",
+      "-demo$"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "onix",
+    "name": "Onix Pickleball Official",
+    "domain": "onixpickleball.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "luzz",
+    "name": "Luzz Pickleball Official",
+    "domain": "luzzpickleball.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "warpingpoint",
+    "name": "Warping Point Official",
+    "domain": "warpingpoint.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "electrum",
+    "name": "Electrum Pickleball Official",
+    "domain": "electrumpickleball.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "hudef",
+    "name": "Hudef Sport Official",
+    "domain": "hudefsport.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "wilson-us",
+    "name": "Wilson Official USA",
+    "domain": "www.wilson.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "tyrol",
+    "name": "Tyrol Pickleball Shoes",
+    "domain": "tyrolpickleball.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "acacia",
+    "name": "Acacia Sports Official",
+    "domain": "acaciasports.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "montis",
+    "name": "Montis Pickleball Shoes",
+    "domain": "montispickleball.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "cypher",
+    "name": "Cypher Pickleball Shoes",
+    "domain": "cypherpickleball.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "kswiss-us",
+    "name": "K-Swiss Official USA",
+    "domain": "kswiss.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "merchantGroup": "kswiss-official",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "pickleballdepot-ca",
+    "name": "Pickleball Depot Canada",
+    "domain": "pickleballdepot.ca",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "pickleballzon",
+    "name": "Pickleballzon Canada",
+    "domain": "pickleballzon.com",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "merchantGroup": "tenniszon-group",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "pickleballsuperstore-ca",
+    "name": "Pickleball Superstore Canada",
+    "domain": "pickleballsuperstore.ca",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card",
+      "^demo-"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "pickleballpaddlescanada",
+    "name": "Pickleball Paddles Canada",
+    "domain": "pickleballpaddlescanada.ca",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "merchantGroup": "pickleballpaddles-group",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "hisports-ca",
+    "name": "Hisports Canada",
+    "domain": "hisports.ca",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "prairiepickleball",
+    "name": "The Prairie Pickleball Shop",
+    "domain": "prairiepickleball.ca",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "racquetvault-ca",
+    "name": "Racquet Vault Canada",
+    "domain": "racquetvault.ca",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "racquetguys-ca",
+    "name": "RacquetGuys Canada",
+    "domain": "racquetguys.ca",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "controlthet-ca",
+    "name": "Control the 'T' Sports",
+    "domain": "controlthet.com",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "racketsandrunners-ca",
+    "name": "Rackets & Runners Canada",
+    "domain": "racketsandrunners.ca",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "merchantoftennis-ca",
+    "name": "Merchant of Tennis Canada",
+    "domain": "merchantoftennis.com",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "tenniszon-ca",
+    "name": "Tenniszon Canada",
+    "domain": "tenniszon.com",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "merchantGroup": "tenniszon-group",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "joola-ca",
+    "name": "JOOLA Official Canada",
+    "domain": "joola.ca",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "brand",
+    "merchantGroup": "joola-official",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "sixzero-ca",
+    "name": "Six Zero Canada",
+    "domain": "sixzerocanada.com",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "brand",
+    "merchantGroup": "sixzero-official",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "pickleball-uk",
+    "name": "The UK Pickleball Shop",
+    "domain": "pickleball.co.uk",
+    "country": "GB",
+    "currency": "GBP",
+    "zone": "uk",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "thepickleballstore-uk",
+    "name": "The Pickleball Store UK",
+    "domain": "thepickleballstore.co.uk",
+    "country": "GB",
+    "currency": "GBP",
+    "zone": "uk",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card",
+      "mini-"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "lovepickle-uk",
+    "name": "Love Pickle UK",
+    "domain": "lovepickle.store",
+    "country": "GB",
+    "currency": "GBP",
+    "zone": "uk",
+    "type": "retailer",
+    "merchantGroup": "lovepickle-group",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "voltsports-uk",
+    "name": "Volt Sports UK",
+    "domain": "voltsports.co.uk",
+    "country": "GB",
+    "currency": "GBP",
+    "zone": "uk",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card",
+      "ex-demo",
+      "-demo$"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "joola-uk",
+    "name": "JOOLA Official UK",
+    "domain": "joola-shop.co.uk",
+    "country": "GB",
+    "currency": "GBP",
+    "zone": "uk",
+    "type": "brand",
+    "merchantGroup": "joola-official",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "mypickleballshop-uk",
+    "name": "My Pickleball Shop UK",
+    "domain": "mypickleballshop.co.uk",
+    "country": "GB",
+    "currency": "GBP",
+    "zone": "uk",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "pdhsports-uk",
+    "name": "PDHSports UK",
+    "domain": "pdhsports.com",
+    "country": "GB",
+    "currency": "GBP",
+    "zone": "uk",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "racketworld-uk",
+    "name": "Racketworld UK",
+    "domain": "racketworld.co.uk",
+    "country": "GB",
+    "currency": "GBP",
+    "zone": "uk",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "centralsports-uk",
+    "name": "Central Sports UK",
+    "domain": "centralsports.co.uk",
+    "country": "GB",
+    "currency": "GBP",
+    "zone": "uk",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "sweatband-uk",
+    "name": "Sweatband UK",
+    "domain": "sweatband.com",
+    "country": "GB",
+    "currency": "GBP",
+    "zone": "uk",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "pickleballcorner-de",
+    "name": "Pickleball Corner Europe",
+    "domain": "pickleballcorner.de",
+    "country": "DE",
+    "currency": "EUR",
+    "zone": "eu",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "pickleballwebshop-nl",
+    "name": "Pickleball Webshop Europe",
+    "domain": "pickleball-webshop.com",
+    "country": "NL",
+    "currency": "EUR",
+    "zone": "eu",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "pickleballeire-ie",
+    "name": "Pickleball Eire",
+    "domain": "pickleballeire.com",
+    "country": "IE",
+    "currency": "EUR",
+    "zone": "eu",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "propickleball-ch",
+    "name": "Pro Pickleball Switzerland",
+    "domain": "pro-pickleball.ch",
+    "country": "CH",
+    "currency": "CHF",
+    "zone": "eu",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "paceshop-nl",
+    "name": "Pace Shop Europe",
+    "domain": "pace-shop.nl",
+    "country": "NL",
+    "currency": "EUR",
+    "zone": "eu",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "racketnow-eu",
+    "name": "Racketnow Europe",
+    "domain": "racketnow.com",
+    "country": "SE",
+    "currency": "EUR",
+    "zone": "eu",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "tennisfactory-ch",
+    "name": "Tennis Factory Switzerland",
+    "domain": "tennisfactory.ch",
+    "country": "CH",
+    "currency": "CHF",
+    "zone": "eu",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "padelpoint-eu",
+    "name": "Padel-Point Europe",
+    "domain": "www.padel-point.com",
+    "country": "DE",
+    "currency": "EUR",
+    "zone": "eu",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "kswiss-eu",
+    "name": "K-Swiss Official Europe",
+    "domain": "kswiss.eu",
+    "country": "NL",
+    "currency": "EUR",
+    "zone": "eu",
+    "type": "brand",
+    "merchantGroup": "kswiss-official",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "joola-de",
+    "name": "JOOLA Official Germany",
+    "domain": "joola.de",
+    "country": "DE",
+    "currency": "EUR",
+    "zone": "eu",
+    "type": "brand",
+    "merchantGroup": "joola-official",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "joola-fr",
+    "name": "JOOLA Official France",
+    "domain": "joola.fr",
+    "country": "FR",
+    "currency": "EUR",
+    "zone": "eu",
+    "type": "brand",
+    "merchantGroup": "joola-official",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "joola-it",
+    "name": "JOOLA Official Italy",
+    "domain": "joola.it",
+    "country": "IT",
+    "currency": "EUR",
+    "zone": "eu",
+    "type": "brand",
+    "merchantGroup": "joola-official",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "joola-es",
+    "name": "JOOLA Official Spain",
+    "domain": "joola.es",
+    "country": "ES",
+    "currency": "EUR",
+    "zone": "eu",
+    "type": "brand",
+    "merchantGroup": "joola-official",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "pickld-au",
+    "name": "Pickld Australia",
+    "domain": "pickld.com.au",
+    "country": "AU",
+    "currency": "AUD",
+    "zone": "au",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "lovepickle-au",
+    "name": "Love Pickle Australia",
+    "domain": "lovepickle.com.au",
+    "country": "AU",
+    "currency": "AUD",
+    "zone": "au",
+    "type": "retailer",
+    "merchantGroup": "lovepickle-group",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "mypickleball-au",
+    "name": "MyPickleball Australia",
+    "domain": "mypickleball.com.au",
+    "country": "AU",
+    "currency": "AUD",
+    "zone": "au",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "pickleballsuperstore-au",
+    "name": "Pickleball Superstore Australia",
+    "domain": "pickleballsuperstore.com.au",
+    "country": "AU",
+    "currency": "AUD",
+    "zone": "au",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "thepickleballstudio-au",
+    "name": "The Pickleball Studio Australia",
+    "domain": "thepickleballstudio.com.au",
+    "country": "AU",
+    "currency": "AUD",
+    "zone": "au",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "pickleballmania-au",
+    "name": "Pickleball Mania Australia",
+    "domain": "pickleballmania.com.au",
+    "country": "AU",
+    "currency": "AUD",
+    "zone": "au",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "pickleballplayers-au",
+    "name": "Pickleball Players Australia",
+    "domain": "pickleballplayers.com.au",
+    "country": "AU",
+    "currency": "AUD",
+    "zone": "au",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "justpickleball-au",
+    "name": "Just Pickleball Australia",
+    "domain": "justpickleball.com.au",
+    "country": "AU",
+    "currency": "AUD",
+    "zone": "au",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "joola-au",
+    "name": "JOOLA Official Australia",
+    "domain": "joola.com.au",
+    "country": "AU",
+    "currency": "AUD",
+    "zone": "au",
+    "type": "brand",
+    "merchantGroup": "joola-official",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "diadem-au",
+    "name": "Diadem Sports Australia",
+    "domain": "diademsports.com.au",
+    "country": "AU",
+    "currency": "AUD",
+    "zone": "au",
+    "type": "brand",
+    "merchantGroup": "diadem-official",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "squashdirect-au",
+    "name": "SquashDirect Australia",
+    "domain": "squashdirect.com.au",
+    "country": "AU",
+    "currency": "AUD",
+    "zone": "au",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "pickleballstuff-nz",
+    "name": "Pickleball Stuff NZ",
+    "domain": "pickleballstuffnz.co.nz",
+    "country": "NZ",
+    "currency": "NZD",
+    "zone": "au",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "picklepower-nz",
+    "name": "PicklePower NZ",
+    "domain": "picklepower.nz",
+    "country": "NZ",
+    "currency": "NZD",
+    "zone": "au",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  }
+]
