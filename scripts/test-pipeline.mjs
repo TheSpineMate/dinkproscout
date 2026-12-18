@@ -575,7 +575,8 @@ async function runTests() {
     rootDir: ROOT_DIR,
     dataDir: tempData,
     outDir: tempDist,
-    cacheDir: path.join(tempRoot, 'cache')
+    cacheDir: path.join(tempRoot, 'cache'),
+    configOverrides: { cfAnalyticsToken: '' }
   });
 
   const sitemapXml = fs.readFileSync(path.join(tempDist, 'sitemap.xml'), 'utf8');
@@ -698,7 +699,7 @@ async function runTests() {
     outDir: tempDist,
     cacheDir: path.join(tempRoot, 'cache'),
     todayDateStr: '2026-12-15',
-    configOverrides: { impactVerification: 'IMPACT-DPS-777' }
+    configOverrides: { cfAnalyticsToken: '', impactVerification: 'IMPACT-DPS-777' }
   });
   assert.equal(buildStats2.changedUrlCount, 0, 'Daily ECB FX shifts must NOT cause sitemap lastmod churn');
 
