@@ -97,9 +97,9 @@ async function runTests() {
   const siteCfg = readJsonUtf8(path.join(ROOT_DIR, 'site.config.json'));
   assert.equal(siteCfg.siteName, 'DinkProScout');
   assert.equal(siteCfg.siteUrl, 'https://dinkproscout.com');
-  assert.equal(siteCfg.historyFloorDate, '2026-12-14');
+  assert.equal(siteCfg.historyFloorDate, '2026-12-18');
   const priceHistDisk = readJsonUtf8(path.join(ROOT_DIR, 'data', 'price-history.json'));
-  assert.equal(priceHistDisk.floorDate, '2026-12-14');
+  assert.equal(priceHistDisk.floorDate, '2026-12-18');
   assert.deepEqual(priceHistDisk.products, {}, 'data/price-history.json products must remain empty locally');
 
   const workflowYml = fs.readFileSync(path.join(ROOT_DIR, '.github', 'workflows', 'daily-update.yml'), 'utf8');
