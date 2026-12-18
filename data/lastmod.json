@@ -43,10 +43,6 @@
     "hash": "192563103fd1bc8cd14f",
     "date": "2026-12-18"
   },
-  "/power-paddles/raw-carbon/": {
-    "hash": "47bc396ae590d86bb631",
-    "date": "2026-12-18"
-  },
   "/power-paddles/thermoformed/": {
     "hash": "4771e861e7cc1ecc1f91",
     "date": "2026-12-18"
@@ -117,10 +113,6 @@
   },
   "/hybrid-paddles/under-200/": {
     "hash": "c406545809996f8d63ef",
-    "date": "2026-12-18"
-  },
-  "/hybrid-paddles/under-250/": {
-    "hash": "cf282b0fff3617fc3cd5",
     "date": "2026-12-18"
   },
   "/control-paddles/14mm/": {
@@ -265,18 +257,6 @@
   },
   "/pickleball-shoes/under-100/": {
     "hash": "c9c3a2d6322b3540f8e9",
-    "date": "2026-12-18"
-  },
-  "/pickleball-shoes/under-150/": {
-    "hash": "5106cc588430d93d4251",
-    "date": "2026-12-18"
-  },
-  "/pickleball-shoes/under-200/": {
-    "hash": "2b938634b55e6e8d4aeb",
-    "date": "2026-12-18"
-  },
-  "/pickleball-shoes/under-250/": {
-    "hash": "250c59f54479996b5537",
     "date": "2026-12-18"
   },
   "/raw-carbon-paddles/selkirk/": {
@@ -2972,12 +2952,12 @@
     "date": "2026-12-18"
   },
   "/stores/": {
-    "hash": "3b1f61ca9ec82457d714",
+    "hash": "6f15d5a0f3f47dd61103",
     "date": "2026-12-18"
   },
   "/about/": {
-    "hash": "a622c1dad374f7bf24cb",
-    "date": "2026-12-13"
+    "hash": "34b3f5dfd87df982ab91",
+    "date": "2026-12-18"
   },
   "/privacy/": {
     "hash": "d616332cd8c129e523de",
