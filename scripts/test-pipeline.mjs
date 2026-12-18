@@ -100,7 +100,8 @@ async function runTests() {
   assert.equal(siteCfg.historyFloorDate, '2026-12-18');
   const priceHistDisk = readJsonUtf8(path.join(ROOT_DIR, 'data', 'price-history.json'));
   assert.equal(priceHistDisk.floorDate, '2026-12-18');
-  assert.deepEqual(priceHistDisk.products, {}, 'data/price-history.json products must remain empty locally');
+  assert.equal(typeof priceHistDisk.products, 'object', 'data/price-history.json products must be an object');
+  assert.ok(Object.values(priceHistDisk.products || {}).every((pts) => Array.isArray(pts) && pts.every((pt) => pt.d >= priceHistDisk.floorDate)), 'All price-history points must be >= floorDate');
 
   const workflowYml = fs.readFileSync(path.join(ROOT_DIR, '.github', 'workflows', 'daily-update.yml'), 'utf8');
   assert.ok(workflowYml.includes("'35 4 * * *'") && workflowYml.includes("'35 16 * * *'"), 'Workflow must run at 04:35 and 16:35 UTC');

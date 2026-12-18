@@ -1126,7 +1126,7 @@
       "test-product",
       "gift-card"
     ],
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "pickleballcorner-de",

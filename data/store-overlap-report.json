@@ -1036,21 +1036,6 @@
       "participatesInComparisons": 1,
       "uniqueComparisonsEnabled": 1,
       "bestPriceCount": 1
-    },
-    {
-      "storeId": "sweatband-uk",
-      "name": "Sweatband UK",
-      "domain": "sweatband.com",
-      "country": "GB",
-      "zone": "uk",
-      "currency": "GBP",
-      "type": "retailer",
-      "merchantGroup": "sweatband-uk",
-      "totalGear": 3,
-      "inStockGear": 3,
-      "participatesInComparisons": 0,
-      "uniqueComparisonsEnabled": 0,
-      "bestPriceCount": 0
     }
   ]
 }
