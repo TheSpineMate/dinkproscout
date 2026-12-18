@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-18T16:49:40.347Z",
+  "updatedAt": "2026-12-18T20:48:46.760Z",
   "products": {
     "selkirk-omni-elongated-pickleball-paddle": [
       {
@@ -1463,7 +1463,7 @@
     "luzz-minions-cannon2-m1-pickleball-paddle": [
       {
         "d": "2026-12-18",
-        "p": 120.29
+        "p": 121.57
       }
     ],
     "six-zero-boulder-opal-pickleball-paddle": [
@@ -3461,7 +3461,7 @@
     "ronbus-refoam-2-r3-16-pickleball-paddle": [
       {
         "d": "2026-12-18",
-        "p": 219.99
+        "p": 207.8
       }
     ],
     "ronbus-tenon-r1-16-pickleball-paddle": [
@@ -4727,13 +4727,13 @@
     "adidas-adipower-attk-3-pickleball-paddle": [
       {
         "d": "2026-12-18",
-        "p": 159.26
+        "p": 159.28
       }
     ],
     "adidas-adipower-ctrl-3-pickleball-paddle": [
       {
         "d": "2026-12-18",
-        "p": 159.26
+        "p": 159.28
       }
     ],
     "adidas-adipower-pro-edt-16mm-pickleball-paddle": [
@@ -13553,7 +13553,7 @@
     "luzz-inferno2-m1-pickleball-paddle": [
       {
         "d": "2026-12-18",
-        "p": 218.82
+        "p": 220.1
       }
     ],
     "luzz-inferno2-m3-tama-signature-pickleball-paddle": [
@@ -17021,13 +17021,13 @@
     "selkirk-boomstik-st-black-red-pickleball-paddle": [
       {
         "d": "2026-12-18",
-        "p": 377.5
+        "p": 378.78
       }
     ],
     "selkirk-boomstik-st-blue-pickleball-paddle": [
       {
         "d": "2026-12-18",
-        "p": 355.74
+        "p": 357.02
       }
     ],
     "selkirk-boomstik-st-canada-elongated-pickleball-paddle": [
@@ -17057,7 +17057,7 @@
     "selkirk-boomstik-st-gray-pickleball-paddle": [
       {
         "d": "2026-12-18",
-        "p": 377.5
+        "p": 378.78
       }
     ],
     "selkirk-boomstik-st-widebody-black-red-pickleball-paddle": [
@@ -17105,13 +17105,13 @@
     "selkirk-geo-elongated-cyan-pickleball-paddle": [
       {
         "d": "2026-12-18",
-        "p": 120.29
+        "p": 121.57
       }
     ],
     "selkirk-geo-elongated-white-pickleball-paddle": [
       {
         "d": "2026-12-18",
-        "p": 120.29
+        "p": 121.57
       }
     ],
     "selkirk-boomstik-16mm-elongated-pickleball-paddle": [
@@ -19770,6 +19770,30 @@
       {
         "d": "2026-12-18",
         "p": 47.07
+      }
+    ],
+    "franklin-fs-tour-featherweight-dynasty-12mm-pickleball-paddle": [
+      {
+        "d": "2026-12-18",
+        "p": 161.7
+      }
+    ],
+    "joola-graf-pro-16mm-global-pickleball-paddle": [
+      {
+        "d": "2026-12-18",
+        "p": 103.5
+      }
+    ],
+    "new-balance-foam-x-1007-width-mens-pickleball-shoes": [
+      {
+        "d": "2026-12-18",
+        "p": 89.95
+      }
+    ],
+    "new-balance-foam-x-ct-rally-v2-width-tennis-apollo-mens-pickleball-shoes": [
+      {
+        "d": "2026-12-18",
+        "p": 114.95
       }
     ]
   }

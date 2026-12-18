@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T16:49:39.628Z",
-  "totalComparedProducts": 589,
+  "generatedAt": "2026-12-18T20:48:46.282Z",
+  "totalComparedProducts": 590,
   "stores": [
     {
       "storeId": "racquetguys-ca",
@@ -12,7 +12,7 @@
       "type": "retailer",
       "merchantGroup": "racquetguys-ca",
       "totalGear": 246,
-      "inStockGear": 232,
+      "inStockGear": 234,
       "participatesInComparisons": 128,
       "uniqueComparisonsEnabled": 56,
       "bestPriceCount": 56
@@ -30,7 +30,7 @@
       "inStockGear": 182,
       "participatesInComparisons": 112,
       "uniqueComparisonsEnabled": 32,
-      "bestPriceCount": 30
+      "bestPriceCount": 29
     },
     {
       "storeId": "pickleballexpress",
@@ -41,8 +41,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "pickleballexpress",
-      "totalGear": 811,
-      "inStockGear": 811,
+      "totalGear": 812,
+      "inStockGear": 812,
       "participatesInComparisons": 111,
       "uniqueComparisonsEnabled": 54,
       "bestPriceCount": 40
@@ -71,11 +71,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "pickleballpaddles-group",
-      "totalGear": 234,
-      "inStockGear": 187,
-      "participatesInComparisons": 106,
-      "uniqueComparisonsEnabled": 35,
-      "bestPriceCount": 42
+      "totalGear": 235,
+      "inStockGear": 188,
+      "participatesInComparisons": 107,
+      "uniqueComparisonsEnabled": 36,
+      "bestPriceCount": 43
     },
     {
       "storeId": "pickleballsuperstore-au",
@@ -102,7 +102,7 @@
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
       "totalGear": 444,
-      "inStockGear": 275,
+      "inStockGear": 274,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 23,
       "bestPriceCount": 31
@@ -117,8 +117,8 @@
       "type": "retailer",
       "merchantGroup": "hisports-ca",
       "totalGear": 146,
-      "inStockGear": 80,
-      "participatesInComparisons": 66,
+      "inStockGear": 79,
+      "participatesInComparisons": 65,
       "uniqueComparisonsEnabled": 11,
       "bestPriceCount": 26
     },
@@ -161,7 +161,7 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "pickleballdepot-ca",
-      "totalGear": 148,
+      "totalGear": 150,
       "inStockGear": 135,
       "participatesInComparisons": 59,
       "uniqueComparisonsEnabled": 19,
@@ -238,9 +238,9 @@
       "merchantGroup": "lovepickle-group",
       "totalGear": 118,
       "inStockGear": 117,
-      "participatesInComparisons": 48,
-      "uniqueComparisonsEnabled": 15,
-      "bestPriceCount": 17
+      "participatesInComparisons": 49,
+      "uniqueComparisonsEnabled": 16,
+      "bestPriceCount": 18
     },
     {
       "storeId": "thepickleballstore-uk",
@@ -258,21 +258,6 @@
       "bestPriceCount": 6
     },
     {
-      "storeId": "merchantoftennis-ca",
-      "name": "Merchant of Tennis Canada",
-      "domain": "merchantoftennis.com",
-      "country": "CA",
-      "zone": "ca",
-      "currency": "CAD",
-      "type": "retailer",
-      "merchantGroup": "merchantoftennis-ca",
-      "totalGear": 79,
-      "inStockGear": 71,
-      "participatesInComparisons": 41,
-      "uniqueComparisonsEnabled": 12,
-      "bestPriceCount": 28
-    },
-    {
       "storeId": "pdhsports-uk",
       "name": "PDHSports UK",
       "domain": "pdhsports.com",
@@ -286,6 +271,21 @@
       "participatesInComparisons": 41,
       "uniqueComparisonsEnabled": 16,
       "bestPriceCount": 9
+    },
+    {
+      "storeId": "merchantoftennis-ca",
+      "name": "Merchant of Tennis Canada",
+      "domain": "merchantoftennis.com",
+      "country": "CA",
+      "zone": "ca",
+      "currency": "CAD",
+      "type": "retailer",
+      "merchantGroup": "merchantoftennis-ca",
+      "totalGear": 79,
+      "inStockGear": 70,
+      "participatesInComparisons": 40,
+      "uniqueComparisonsEnabled": 12,
+      "bestPriceCount": 28
     },
     {
       "storeId": "pickleballstuff-nz",
@@ -303,6 +303,21 @@
       "bestPriceCount": 14
     },
     {
+      "storeId": "lovepickle-uk",
+      "name": "Love Pickle UK",
+      "domain": "lovepickle.store",
+      "country": "GB",
+      "zone": "uk",
+      "currency": "GBP",
+      "type": "retailer",
+      "merchantGroup": "lovepickle-group",
+      "totalGear": 119,
+      "inStockGear": 114,
+      "participatesInComparisons": 39,
+      "uniqueComparisonsEnabled": 12,
+      "bestPriceCount": 0
+    },
+    {
       "storeId": "racketsandrunners-ca",
       "name": "Rackets & Runners Canada",
       "domain": "racketsandrunners.ca",
@@ -316,21 +331,6 @@
       "participatesInComparisons": 38,
       "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 15
-    },
-    {
-      "storeId": "lovepickle-uk",
-      "name": "Love Pickle UK",
-      "domain": "lovepickle.store",
-      "country": "GB",
-      "zone": "uk",
-      "currency": "GBP",
-      "type": "retailer",
-      "merchantGroup": "lovepickle-group",
-      "totalGear": 119,
-      "inStockGear": 114,
-      "participatesInComparisons": 38,
-      "uniqueComparisonsEnabled": 11,
-      "bestPriceCount": 0
     },
     {
       "storeId": "joola-us",
@@ -371,8 +371,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "pickleballchalet",
-      "totalGear": 70,
-      "inStockGear": 43,
+      "totalGear": 66,
+      "inStockGear": 41,
       "participatesInComparisons": 31,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 0
@@ -432,7 +432,7 @@
       "type": "brand",
       "merchantGroup": "joola-official",
       "totalGear": 81,
-      "inStockGear": 65,
+      "inStockGear": 66,
       "participatesInComparisons": 22,
       "uniqueComparisonsEnabled": 9,
       "bestPriceCount": 11
@@ -630,7 +630,7 @@
       "inStockGear": 16,
       "participatesInComparisons": 11,
       "uniqueComparisonsEnabled": 8,
-      "bestPriceCount": 4
+      "bestPriceCount": 3
     },
     {
       "storeId": "paddletek",
@@ -963,6 +963,21 @@
       "bestPriceCount": 0
     },
     {
+      "storeId": "spartus",
+      "name": "Spartus Official",
+      "domain": "gospartus.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "brand",
+      "merchantGroup": "spartus",
+      "totalGear": 11,
+      "inStockGear": 7,
+      "participatesInComparisons": 3,
+      "uniqueComparisonsEnabled": 2,
+      "bestPriceCount": 0
+    },
+    {
       "storeId": "kswiss-eu",
       "name": "K-Swiss Official Europe",
       "domain": "kswiss.eu",
@@ -1006,21 +1021,6 @@
       "participatesInComparisons": 2,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 1
-    },
-    {
-      "storeId": "spartus",
-      "name": "Spartus Official",
-      "domain": "gospartus.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "brand",
-      "merchantGroup": "spartus",
-      "totalGear": 11,
-      "inStockGear": 6,
-      "participatesInComparisons": 2,
-      "uniqueComparisonsEnabled": 1,
-      "bestPriceCount": 0
     },
     {
       "storeId": "proton",
