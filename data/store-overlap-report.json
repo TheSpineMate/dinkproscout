@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:49:49.751Z",
+  "generatedAt": "2026-12-19T19:58:57.257Z",
   "totalComparedProducts": 597,
   "stores": [
     {
@@ -26,8 +26,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "pickleballexpress",
-      "totalGear": 811,
-      "inStockGear": 811,
+      "totalGear": 810,
+      "inStockGear": 810,
       "participatesInComparisons": 114,
       "uniqueComparisonsEnabled": 58,
       "bestPriceCount": 44
@@ -357,8 +357,8 @@
       "type": "retailer",
       "merchantGroup": "courtsidepickleball",
       "totalGear": 241,
-      "inStockGear": 48,
-      "participatesInComparisons": 32,
+      "inStockGear": 47,
+      "participatesInComparisons": 31,
       "uniqueComparisonsEnabled": 4,
       "bestPriceCount": 3
     },
@@ -417,7 +417,7 @@
       "type": "brand",
       "merchantGroup": "joola-official",
       "totalGear": 81,
-      "inStockGear": 65,
+      "inStockGear": 66,
       "participatesInComparisons": 22,
       "uniqueComparisonsEnabled": 9,
       "bestPriceCount": 11

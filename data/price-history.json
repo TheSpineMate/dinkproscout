@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-19T16:49:50.245Z",
+  "updatedAt": "2026-12-19T19:58:57.957Z",
   "products": {
     "selkirk-omni-elongated-pickleball-paddle": [
       {
@@ -32893,6 +32893,10 @@
     "joola-graf-pro-16mm-global-pickleball-paddle": [
       {
         "d": "2026-12-18",
+        "p": 103.5
+      },
+      {
+        "d": "2026-12-19",
         "p": 103.5
       }
     ],
