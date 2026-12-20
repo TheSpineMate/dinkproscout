@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T10:24:16.081Z",
-  "totalComparedProducts": 599,
+  "generatedAt": "2026-12-20T16:49:28.061Z",
+  "totalComparedProducts": 598,
   "stores": [
     {
       "storeId": "racquetguys-ca",
@@ -11,9 +11,9 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "racquetguys-ca",
-      "totalGear": 245,
-      "inStockGear": 230,
-      "participatesInComparisons": 125,
+      "totalGear": 247,
+      "inStockGear": 232,
+      "participatesInComparisons": 126,
       "uniqueComparisonsEnabled": 58,
       "bestPriceCount": 57
     },
@@ -57,7 +57,7 @@
       "type": "retailer",
       "merchantGroup": "pickleballsuperstore-ca",
       "totalGear": 224,
-      "inStockGear": 211,
+      "inStockGear": 210,
       "participatesInComparisons": 110,
       "uniqueComparisonsEnabled": 36,
       "bestPriceCount": 43
@@ -102,9 +102,9 @@
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
       "totalGear": 443,
-      "inStockGear": 269,
-      "participatesInComparisons": 69,
-      "uniqueComparisonsEnabled": 22,
+      "inStockGear": 270,
+      "participatesInComparisons": 68,
+      "uniqueComparisonsEnabled": 21,
       "bestPriceCount": 30
     },
     {
@@ -132,7 +132,7 @@
       "type": "retailer",
       "merchantGroup": "pickleball-uk",
       "totalGear": 228,
-      "inStockGear": 134,
+      "inStockGear": 133,
       "participatesInComparisons": 62,
       "uniqueComparisonsEnabled": 21,
       "bestPriceCount": 15
@@ -162,10 +162,10 @@
       "type": "retailer",
       "merchantGroup": "pickld-au",
       "totalGear": 125,
-      "inStockGear": 114,
-      "participatesInComparisons": 60,
-      "uniqueComparisonsEnabled": 25,
-      "bestPriceCount": 35
+      "inStockGear": 113,
+      "participatesInComparisons": 59,
+      "uniqueComparisonsEnabled": 24,
+      "bestPriceCount": 34
     },
     {
       "storeId": "pickleballwebshop-nl",
@@ -207,9 +207,9 @@
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
       "totalGear": 259,
-      "inStockGear": 128,
-      "participatesInComparisons": 54,
-      "uniqueComparisonsEnabled": 19,
+      "inStockGear": 129,
+      "participatesInComparisons": 53,
+      "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 24
     },
     {
@@ -342,8 +342,8 @@
       "type": "retailer",
       "merchantGroup": "pickleballstuff-nz",
       "totalGear": 110,
-      "inStockGear": 62,
-      "participatesInComparisons": 39,
+      "inStockGear": 61,
+      "participatesInComparisons": 38,
       "uniqueComparisonsEnabled": 16,
       "bestPriceCount": 14
     },
@@ -672,7 +672,7 @@
       "type": "retailer",
       "merchantGroup": "racketworld-uk",
       "totalGear": 32,
-      "inStockGear": 32,
+      "inStockGear": 30,
       "participatesInComparisons": 10,
       "uniqueComparisonsEnabled": 5,
       "bestPriceCount": 4

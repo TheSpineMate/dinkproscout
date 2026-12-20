@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-20T10:24:16.638Z",
+  "updatedAt": "2026-12-20T16:49:28.658Z",
   "products": {
     "selkirk-omni-elongated-pickleball-paddle": [
       {
@@ -3877,7 +3877,7 @@
       },
       {
         "d": "2026-12-20",
-        "p": 80.21
+        "p": 109.44
       }
     ],
     "crbn-2-tf-genesis-square-pickleball-paddle": [
@@ -45883,6 +45883,10 @@
       },
       {
         "d": "2026-12-19",
+        "p": 69.23
+      },
+      {
+        "d": "2026-12-20",
         "p": 69.23
       }
     ],
