@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T16:49:28.061Z",
-  "totalComparedProducts": 598,
+  "generatedAt": "2026-12-20T20:18:05.114Z",
+  "totalComparedProducts": 600,
   "stores": [
     {
       "storeId": "racquetguys-ca",
@@ -101,8 +101,8 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
-      "totalGear": 443,
-      "inStockGear": 270,
+      "totalGear": 444,
+      "inStockGear": 269,
       "participatesInComparisons": 68,
       "uniqueComparisonsEnabled": 21,
       "bestPriceCount": 30
@@ -116,11 +116,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "hisports-ca",
-      "totalGear": 148,
-      "inStockGear": 81,
-      "participatesInComparisons": 66,
-      "uniqueComparisonsEnabled": 12,
-      "bestPriceCount": 28
+      "totalGear": 150,
+      "inStockGear": 83,
+      "participatesInComparisons": 68,
+      "uniqueComparisonsEnabled": 14,
+      "bestPriceCount": 29
     },
     {
       "storeId": "pickleball-uk",
@@ -258,6 +258,21 @@
       "bestPriceCount": 7
     },
     {
+      "storeId": "racketsandrunners-ca",
+      "name": "Rackets & Runners Canada",
+      "domain": "racketsandrunners.ca",
+      "country": "CA",
+      "zone": "ca",
+      "currency": "CAD",
+      "type": "retailer",
+      "merchantGroup": "racketsandrunners-ca",
+      "totalGear": 243,
+      "inStockGear": 99,
+      "participatesInComparisons": 41,
+      "uniqueComparisonsEnabled": 21,
+      "bestPriceCount": 16
+    },
+    {
       "storeId": "pdhsports-uk",
       "name": "PDHSports UK",
       "domain": "pdhsports.com",
@@ -316,21 +331,6 @@
       "participatesInComparisons": 39,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 18
-    },
-    {
-      "storeId": "racketsandrunners-ca",
-      "name": "Rackets & Runners Canada",
-      "domain": "racketsandrunners.ca",
-      "country": "CA",
-      "zone": "ca",
-      "currency": "CAD",
-      "type": "retailer",
-      "merchantGroup": "racketsandrunners-ca",
-      "totalGear": 243,
-      "inStockGear": 99,
-      "participatesInComparisons": 39,
-      "uniqueComparisonsEnabled": 19,
-      "bestPriceCount": 15
     },
     {
       "storeId": "pickleballstuff-nz",
@@ -417,7 +417,7 @@
       "type": "brand",
       "merchantGroup": "joola-official",
       "totalGear": 81,
-      "inStockGear": 66,
+      "inStockGear": 65,
       "participatesInComparisons": 22,
       "uniqueComparisonsEnabled": 9,
       "bestPriceCount": 11
