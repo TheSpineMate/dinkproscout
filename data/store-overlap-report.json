@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:49:32.546Z",
+  "generatedAt": "2026-12-20T10:24:16.081Z",
   "totalComparedProducts": 599,
   "stores": [
     {
@@ -11,9 +11,9 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "racquetguys-ca",
-      "totalGear": 247,
-      "inStockGear": 232,
-      "participatesInComparisons": 126,
+      "totalGear": 245,
+      "inStockGear": 230,
+      "participatesInComparisons": 125,
       "uniqueComparisonsEnabled": 58,
       "bestPriceCount": 57
     },
@@ -26,8 +26,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "pickleballexpress",
-      "totalGear": 811,
-      "inStockGear": 811,
+      "totalGear": 812,
+      "inStockGear": 812,
       "participatesInComparisons": 114,
       "uniqueComparisonsEnabled": 58,
       "bestPriceCount": 44
@@ -288,21 +288,6 @@
       "bestPriceCount": 28
     },
     {
-      "storeId": "pickleballstuff-nz",
-      "name": "Pickleball Stuff NZ",
-      "domain": "pickleballstuffnz.co.nz",
-      "country": "NZ",
-      "zone": "au",
-      "currency": "NZD",
-      "type": "retailer",
-      "merchantGroup": "pickleballstuff-nz",
-      "totalGear": 110,
-      "inStockGear": 63,
-      "participatesInComparisons": 40,
-      "uniqueComparisonsEnabled": 16,
-      "bestPriceCount": 14
-    },
-    {
       "storeId": "lovepickle-uk",
       "name": "Love Pickle UK",
       "domain": "lovepickle.store",
@@ -346,6 +331,21 @@
       "participatesInComparisons": 39,
       "uniqueComparisonsEnabled": 19,
       "bestPriceCount": 15
+    },
+    {
+      "storeId": "pickleballstuff-nz",
+      "name": "Pickleball Stuff NZ",
+      "domain": "pickleballstuffnz.co.nz",
+      "country": "NZ",
+      "zone": "au",
+      "currency": "NZD",
+      "type": "retailer",
+      "merchantGroup": "pickleballstuff-nz",
+      "totalGear": 110,
+      "inStockGear": 62,
+      "participatesInComparisons": 39,
+      "uniqueComparisonsEnabled": 16,
+      "bestPriceCount": 14
     },
     {
       "storeId": "courtsidepickleball",
@@ -573,6 +573,21 @@
       "bestPriceCount": 1
     },
     {
+      "storeId": "crbn",
+      "name": "CRBN Pickleball Official",
+      "domain": "crbnpickleball.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "brand",
+      "merchantGroup": "crbn",
+      "totalGear": 32,
+      "inStockGear": 16,
+      "participatesInComparisons": 13,
+      "uniqueComparisonsEnabled": 3,
+      "bestPriceCount": 0
+    },
+    {
       "storeId": "diadem-us",
       "name": "Diadem Sports Official",
       "domain": "diademsports.com",
@@ -586,21 +601,6 @@
       "participatesInComparisons": 12,
       "uniqueComparisonsEnabled": 4,
       "bestPriceCount": 4
-    },
-    {
-      "storeId": "crbn",
-      "name": "CRBN Pickleball Official",
-      "domain": "crbnpickleball.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "brand",
-      "merchantGroup": "crbn",
-      "totalGear": 32,
-      "inStockGear": 15,
-      "participatesInComparisons": 12,
-      "uniqueComparisonsEnabled": 3,
-      "bestPriceCount": 0
     },
     {
       "storeId": "picklepower-nz",
@@ -942,7 +942,7 @@
       "type": "retailer",
       "merchantGroup": "voltsports-uk",
       "totalGear": 47,
-      "inStockGear": 21,
+      "inStockGear": 22,
       "participatesInComparisons": 3,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 1

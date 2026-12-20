@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-20T04:49:33.219Z",
+  "updatedAt": "2026-12-20T10:24:16.638Z",
   "products": {
     "selkirk-omni-elongated-pickleball-paddle": [
       {
@@ -39749,7 +39749,7 @@
       },
       {
         "d": "2026-12-20",
-        "p": 121.57
+        "p": 136.92
       }
     ],
     "selkirk-geo-elongated-white-pickleball-paddle": [
@@ -39763,7 +39763,7 @@
       },
       {
         "d": "2026-12-20",
-        "p": 121.57
+        "p": 136.92
       }
     ],
     "selkirk-boomstik-16mm-elongated-pickleball-paddle": [
@@ -46190,6 +46190,18 @@
       {
         "d": "2026-12-20",
         "p": 207.8
+      }
+    ],
+    "head-radical-tour-15-pickleball-paddle": [
+      {
+        "d": "2026-12-20",
+        "p": 143.32
+      }
+    ],
+    "nike-challenge-wolf-womens-pickleball-shoes": [
+      {
+        "d": "2026-12-20",
+        "p": 125
       }
     ]
   }
