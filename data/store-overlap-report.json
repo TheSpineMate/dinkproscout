@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T20:18:05.114Z",
-  "totalComparedProducts": 600,
+  "generatedAt": "2026-12-21T04:49:31.043Z",
+  "totalComparedProducts": 601,
   "stores": [
     {
       "storeId": "racquetguys-ca",
@@ -15,7 +15,7 @@
       "inStockGear": 232,
       "participatesInComparisons": 126,
       "uniqueComparisonsEnabled": 58,
-      "bestPriceCount": 57
+      "bestPriceCount": 58
     },
     {
       "storeId": "pickleballexpress",
@@ -26,8 +26,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "pickleballexpress",
-      "totalGear": 812,
-      "inStockGear": 812,
+      "totalGear": 811,
+      "inStockGear": 811,
       "participatesInComparisons": 114,
       "uniqueComparisonsEnabled": 58,
       "bestPriceCount": 44
@@ -88,24 +88,9 @@
       "merchantGroup": "pickleballsuperstore-au",
       "totalGear": 631,
       "inStockGear": 294,
-      "participatesInComparisons": 106,
-      "uniqueComparisonsEnabled": 44,
+      "participatesInComparisons": 105,
+      "uniqueComparisonsEnabled": 43,
       "bestPriceCount": 25
-    },
-    {
-      "storeId": "pickleballzon",
-      "name": "Pickleballzon Canada",
-      "domain": "pickleballzon.com",
-      "country": "CA",
-      "zone": "ca",
-      "currency": "CAD",
-      "type": "retailer",
-      "merchantGroup": "tenniszon-group",
-      "totalGear": 444,
-      "inStockGear": 269,
-      "participatesInComparisons": 68,
-      "uniqueComparisonsEnabled": 21,
-      "bestPriceCount": 30
     },
     {
       "storeId": "hisports-ca",
@@ -121,6 +106,21 @@
       "participatesInComparisons": 68,
       "uniqueComparisonsEnabled": 14,
       "bestPriceCount": 29
+    },
+    {
+      "storeId": "pickleballzon",
+      "name": "Pickleballzon Canada",
+      "domain": "pickleballzon.com",
+      "country": "CA",
+      "zone": "ca",
+      "currency": "CAD",
+      "type": "retailer",
+      "merchantGroup": "tenniszon-group",
+      "totalGear": 443,
+      "inStockGear": 267,
+      "participatesInComparisons": 67,
+      "uniqueComparisonsEnabled": 21,
+      "bestPriceCount": 30
     },
     {
       "storeId": "pickleball-uk",
@@ -206,9 +206,9 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
-      "totalGear": 259,
-      "inStockGear": 129,
-      "participatesInComparisons": 53,
+      "totalGear": 258,
+      "inStockGear": 127,
+      "participatesInComparisons": 52,
       "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 24
     },
@@ -223,8 +223,8 @@
       "merchantGroup": "propickleball-ch",
       "totalGear": 90,
       "inStockGear": 84,
-      "participatesInComparisons": 51,
-      "uniqueComparisonsEnabled": 23,
+      "participatesInComparisons": 52,
+      "uniqueComparisonsEnabled": 24,
       "bestPriceCount": 1
     },
     {
@@ -252,10 +252,10 @@
       "type": "retailer",
       "merchantGroup": "thepickleballstore-uk",
       "totalGear": 131,
-      "inStockGear": 69,
-      "participatesInComparisons": 47,
+      "inStockGear": 68,
+      "participatesInComparisons": 46,
       "uniqueComparisonsEnabled": 9,
-      "bestPriceCount": 7
+      "bestPriceCount": 6
     },
     {
       "storeId": "racketsandrunners-ca",
@@ -267,7 +267,7 @@
       "type": "retailer",
       "merchantGroup": "racketsandrunners-ca",
       "totalGear": 243,
-      "inStockGear": 99,
+      "inStockGear": 98,
       "participatesInComparisons": 41,
       "uniqueComparisonsEnabled": 21,
       "bestPriceCount": 16
@@ -327,7 +327,7 @@
       "type": "brand",
       "merchantGroup": "joola-official",
       "totalGear": 112,
-      "inStockGear": 80,
+      "inStockGear": 79,
       "participatesInComparisons": 39,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 18
@@ -342,25 +342,10 @@
       "type": "retailer",
       "merchantGroup": "pickleballstuff-nz",
       "totalGear": 110,
-      "inStockGear": 61,
+      "inStockGear": 59,
       "participatesInComparisons": 38,
       "uniqueComparisonsEnabled": 16,
       "bestPriceCount": 14
-    },
-    {
-      "storeId": "courtsidepickleball",
-      "name": "Courtside Tennis & Pickleball",
-      "domain": "courtsidepickleball.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "retailer",
-      "merchantGroup": "courtsidepickleball",
-      "totalGear": 241,
-      "inStockGear": 47,
-      "participatesInComparisons": 31,
-      "uniqueComparisonsEnabled": 4,
-      "bestPriceCount": 3
     },
     {
       "storeId": "pickleballchalet",
@@ -378,6 +363,21 @@
       "bestPriceCount": 0
     },
     {
+      "storeId": "courtsidepickleball",
+      "name": "Courtside Tennis & Pickleball",
+      "domain": "courtsidepickleball.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "retailer",
+      "merchantGroup": "courtsidepickleball",
+      "totalGear": 241,
+      "inStockGear": 46,
+      "participatesInComparisons": 30,
+      "uniqueComparisonsEnabled": 4,
+      "bestPriceCount": 3
+    },
+    {
       "storeId": "joola-ca",
       "name": "JOOLA Official Canada",
       "domain": "joola.ca",
@@ -386,9 +386,9 @@
       "currency": "CAD",
       "type": "brand",
       "merchantGroup": "joola-official",
-      "totalGear": 52,
-      "inStockGear": 32,
-      "participatesInComparisons": 26,
+      "totalGear": 50,
+      "inStockGear": 30,
+      "participatesInComparisons": 25,
       "uniqueComparisonsEnabled": 5,
       "bestPriceCount": 7
     },
@@ -417,10 +417,10 @@
       "type": "brand",
       "merchantGroup": "joola-official",
       "totalGear": 81,
-      "inStockGear": 65,
-      "participatesInComparisons": 22,
-      "uniqueComparisonsEnabled": 9,
-      "bestPriceCount": 11
+      "inStockGear": 64,
+      "participatesInComparisons": 21,
+      "uniqueComparisonsEnabled": 8,
+      "bestPriceCount": 10
     },
     {
       "storeId": "controlthet-ca",
@@ -648,6 +648,21 @@
       "bestPriceCount": 9
     },
     {
+      "storeId": "mypickleball-au",
+      "name": "MyPickleball Australia",
+      "domain": "mypickleball.com.au",
+      "country": "AU",
+      "zone": "au",
+      "currency": "AUD",
+      "type": "retailer",
+      "merchantGroup": "mypickleball-au",
+      "totalGear": 150,
+      "inStockGear": 103,
+      "participatesInComparisons": 10,
+      "uniqueComparisonsEnabled": 4,
+      "bestPriceCount": 7
+    },
+    {
       "storeId": "justpickleball-au",
       "name": "Just Pickleball Australia",
       "domain": "justpickleball.com.au",
@@ -751,21 +766,6 @@
       "participatesInComparisons": 8,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 8
-    },
-    {
-      "storeId": "mypickleball-au",
-      "name": "MyPickleball Australia",
-      "domain": "mypickleball.com.au",
-      "country": "AU",
-      "zone": "au",
-      "currency": "AUD",
-      "type": "retailer",
-      "merchantGroup": "mypickleball-au",
-      "totalGear": 150,
-      "inStockGear": 102,
-      "participatesInComparisons": 8,
-      "uniqueComparisonsEnabled": 2,
-      "bestPriceCount": 6
     },
     {
       "storeId": "onix",
@@ -873,6 +873,21 @@
       "bestPriceCount": 2
     },
     {
+      "storeId": "voltsports-uk",
+      "name": "Volt Sports UK",
+      "domain": "voltsports.co.uk",
+      "country": "GB",
+      "zone": "uk",
+      "currency": "GBP",
+      "type": "retailer",
+      "merchantGroup": "voltsports-uk",
+      "totalGear": 47,
+      "inStockGear": 22,
+      "participatesInComparisons": 4,
+      "uniqueComparisonsEnabled": 1,
+      "bestPriceCount": 2
+    },
+    {
       "storeId": "pickleballmania-au",
       "name": "Pickleball Mania Australia",
       "domain": "pickleballmania.com.au",
@@ -882,7 +897,7 @@
       "type": "retailer",
       "merchantGroup": "pickleballmania-au",
       "totalGear": 57,
-      "inStockGear": 41,
+      "inStockGear": 40,
       "participatesInComparisons": 4,
       "uniqueComparisonsEnabled": 2,
       "bestPriceCount": 2
@@ -930,21 +945,6 @@
       "inStockGear": 60,
       "participatesInComparisons": 3,
       "uniqueComparisonsEnabled": 1,
-      "bestPriceCount": 1
-    },
-    {
-      "storeId": "voltsports-uk",
-      "name": "Volt Sports UK",
-      "domain": "voltsports.co.uk",
-      "country": "GB",
-      "zone": "uk",
-      "currency": "GBP",
-      "type": "retailer",
-      "merchantGroup": "voltsports-uk",
-      "totalGear": 47,
-      "inStockGear": 22,
-      "participatesInComparisons": 3,
-      "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 1
     },
     {
