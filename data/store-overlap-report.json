@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T16:49:35.241Z",
-  "totalComparedProducts": 602,
+  "generatedAt": "2026-12-21T23:15:23.183Z",
+  "totalComparedProducts": 603,
   "stores": [
     {
       "storeId": "racquetguys-ca",
@@ -26,8 +26,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "pickleballexpress",
-      "totalGear": 811,
-      "inStockGear": 811,
+      "totalGear": 815,
+      "inStockGear": 815,
       "participatesInComparisons": 114,
       "uniqueComparisonsEnabled": 58,
       "bestPriceCount": 44
@@ -56,7 +56,7 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "pickleballsuperstore-ca",
-      "totalGear": 224,
+      "totalGear": 217,
       "inStockGear": 209,
       "participatesInComparisons": 109,
       "uniqueComparisonsEnabled": 36,
@@ -74,8 +74,8 @@
       "totalGear": 235,
       "inStockGear": 190,
       "participatesInComparisons": 108,
-      "uniqueComparisonsEnabled": 36,
-      "bestPriceCount": 44
+      "uniqueComparisonsEnabled": 37,
+      "bestPriceCount": 45
     },
     {
       "storeId": "pickleballsuperstore-au",
@@ -87,25 +87,10 @@
       "type": "retailer",
       "merchantGroup": "pickleballsuperstore-au",
       "totalGear": 631,
-      "inStockGear": 294,
-      "participatesInComparisons": 105,
-      "uniqueComparisonsEnabled": 43,
+      "inStockGear": 296,
+      "participatesInComparisons": 106,
+      "uniqueComparisonsEnabled": 45,
       "bestPriceCount": 25
-    },
-    {
-      "storeId": "hisports-ca",
-      "name": "Hisports Canada",
-      "domain": "hisports.ca",
-      "country": "CA",
-      "zone": "ca",
-      "currency": "CAD",
-      "type": "retailer",
-      "merchantGroup": "hisports-ca",
-      "totalGear": 150,
-      "inStockGear": 83,
-      "participatesInComparisons": 68,
-      "uniqueComparisonsEnabled": 14,
-      "bestPriceCount": 29
     },
     {
       "storeId": "pickleballzon",
@@ -123,6 +108,21 @@
       "bestPriceCount": 30
     },
     {
+      "storeId": "hisports-ca",
+      "name": "Hisports Canada",
+      "domain": "hisports.ca",
+      "country": "CA",
+      "zone": "ca",
+      "currency": "CAD",
+      "type": "retailer",
+      "merchantGroup": "hisports-ca",
+      "totalGear": 150,
+      "inStockGear": 82,
+      "participatesInComparisons": 67,
+      "uniqueComparisonsEnabled": 14,
+      "bestPriceCount": 29
+    },
+    {
       "storeId": "pickleballdepot-ca",
       "name": "Pickleball Depot Canada",
       "domain": "pickleballdepot.ca",
@@ -131,8 +131,8 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "pickleballdepot-ca",
-      "totalGear": 151,
-      "inStockGear": 138,
+      "totalGear": 150,
+      "inStockGear": 137,
       "participatesInComparisons": 61,
       "uniqueComparisonsEnabled": 21,
       "bestPriceCount": 26
@@ -146,8 +146,8 @@
       "currency": "AUD",
       "type": "retailer",
       "merchantGroup": "pickld-au",
-      "totalGear": 125,
-      "inStockGear": 113,
+      "totalGear": 126,
+      "inStockGear": 115,
       "participatesInComparisons": 59,
       "uniqueComparisonsEnabled": 24,
       "bestPriceCount": 38
@@ -267,7 +267,7 @@
       "type": "retailer",
       "merchantGroup": "racketsandrunners-ca",
       "totalGear": 243,
-      "inStockGear": 98,
+      "inStockGear": 97,
       "participatesInComparisons": 41,
       "uniqueComparisonsEnabled": 21,
       "bestPriceCount": 12
@@ -296,11 +296,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "merchantoftennis-ca",
-      "totalGear": 78,
-      "inStockGear": 69,
+      "totalGear": 77,
+      "inStockGear": 70,
       "participatesInComparisons": 40,
       "uniqueComparisonsEnabled": 12,
-      "bestPriceCount": 28
+      "bestPriceCount": 27
     },
     {
       "storeId": "lovepickle-uk",
@@ -327,10 +327,10 @@
       "type": "brand",
       "merchantGroup": "joola-official",
       "totalGear": 112,
-      "inStockGear": 80,
-      "participatesInComparisons": 39,
+      "inStockGear": 78,
+      "participatesInComparisons": 38,
       "uniqueComparisonsEnabled": 8,
-      "bestPriceCount": 19
+      "bestPriceCount": 18
     },
     {
       "storeId": "pickleballstuff-nz",
@@ -372,8 +372,8 @@
       "type": "retailer",
       "merchantGroup": "courtsidepickleball",
       "totalGear": 241,
-      "inStockGear": 46,
-      "participatesInComparisons": 30,
+      "inStockGear": 45,
+      "participatesInComparisons": 29,
       "uniqueComparisonsEnabled": 4,
       "bestPriceCount": 3
     },
@@ -417,10 +417,10 @@
       "type": "brand",
       "merchantGroup": "joola-official",
       "totalGear": 81,
-      "inStockGear": 63,
-      "participatesInComparisons": 21,
-      "uniqueComparisonsEnabled": 8,
-      "bestPriceCount": 14
+      "inStockGear": 64,
+      "participatesInComparisons": 22,
+      "uniqueComparisonsEnabled": 9,
+      "bestPriceCount": 15
     },
     {
       "storeId": "controlthet-ca",
@@ -597,7 +597,7 @@
       "type": "brand",
       "merchantGroup": "diadem-official",
       "totalGear": 37,
-      "inStockGear": 36,
+      "inStockGear": 35,
       "participatesInComparisons": 12,
       "uniqueComparisonsEnabled": 4,
       "bestPriceCount": 4
@@ -972,7 +972,7 @@
       "type": "brand",
       "merchantGroup": "engagepickleball",
       "totalGear": 71,
-      "inStockGear": 60,
+      "inStockGear": 64,
       "participatesInComparisons": 3,
       "uniqueComparisonsEnabled": 1,
       "bestPriceCount": 0

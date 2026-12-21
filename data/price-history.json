@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-21T16:49:35.667Z",
+  "updatedAt": "2026-12-21T23:15:23.630Z",
   "products": {
     "selkirk-omni-elongated-pickleball-paddle": [
       {
@@ -3311,7 +3311,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 159.55
+        "p": 124.86
       }
     ],
     "franklin-fs-tour-dynasty-16mm-pickleball-paddle": [
@@ -3887,7 +3887,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 159.55
+        "p": 124.86
       }
     ],
     "head-project-flex-pickleball-paddle": [
@@ -3905,7 +3905,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 180.37
+        "p": 152.62
       }
     ],
     "asics-gel-resolution-x-mens-pickleball-shoes": [
@@ -4049,7 +4049,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 159.55
+        "p": 124.86
       }
     ],
     "vatic-pro-prism-flash-16mm-pickleball-paddle": [
@@ -5669,7 +5669,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 259.26
+        "p": 58.31
       }
     ],
     "gearbox-pro-ultimate-power-14mm-pickleball-paddle": [
@@ -5831,7 +5831,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 99.95
+        "p": 138.77
       }
     ],
     "oneshot-aero-proshot-pickleball-paddle": [
@@ -11193,7 +11193,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 199.95
+        "p": 291.7
       }
     ],
     "drop-shot-pala-canyon-attack-1-0-pk-dp324080-pickleball-paddle": [
@@ -17307,7 +17307,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 99.95
+        "p": 119.95
       }
     ],
     "asics-solution-swift-ff-2-digital-sakura-mens-pickleball-shoes": [
@@ -24380,11 +24380,19 @@
       {
         "d": "2026-12-18",
         "p": 259.99
+      },
+      {
+        "d": "2026-12-21",
+        "p": 259.99
       }
     ],
     "engage-x2-elongated-vip-pickleball-paddle": [
       {
         "d": "2026-12-18",
+        "p": 159.99
+      },
+      {
+        "d": "2026-12-21",
         "p": 159.99
       }
     ],
@@ -36339,7 +36347,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 69.35
+        "p": 83.23
       }
     ],
     "k-swiss-express-light-clearance-final-sale-womens-pickleball-shoes": [
@@ -42387,7 +42395,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 64.95
+        "p": 51
       }
     ],
     "new-balance-806-mc806w-mens-pickleball-shoes": [
@@ -43725,6 +43733,10 @@
     "new-balance-smashstep-pkl-width-zinc-mens-pickleball-shoes": [
       {
         "d": "2026-12-18",
+        "p": 74.95
+      },
+      {
+        "d": "2026-12-21",
         "p": 74.95
       }
     ],
@@ -56947,7 +56959,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 100.4
+        "p": 100.58
       }
     ],
     "wilson-cadence-pro-16-pickleball-paddle": [
@@ -59354,6 +59366,48 @@
       {
         "d": "2026-12-21",
         "p": 195
+      }
+    ],
+    "babolat-sfx-4-mens-pickleball-shoes": [
+      {
+        "d": "2026-12-21",
+        "p": 65.4
+      }
+    ],
+    "engage-x2-widebody-uhspa-pickleball-paddle": [
+      {
+        "d": "2026-12-21",
+        "p": 259.99
+      }
+    ],
+    "engage-x2-widebody-vip-pickleball-paddle": [
+      {
+        "d": "2026-12-21",
+        "p": 159.99
+      }
+    ],
+    "franklin-nash-pickleball-paddle": [
+      {
+        "d": "2026-12-21",
+        "p": 45.34
+      }
+    ],
+    "franklin-pilot-fibreglass-maxgrit-pickleball-paddle": [
+      {
+        "d": "2026-12-21",
+        "p": 72.57
+      }
+    ],
+    "friday-aura-pro-elongated-16mm-metallic-purple-limited-pickleball-paddle": [
+      {
+        "d": "2026-12-21",
+        "p": 140.99
+      }
+    ],
+    "new-balance-fuelcell-796v5-width-nb-103-alkaline-mens-pickleball-shoes": [
+      {
+        "d": "2026-12-21",
+        "p": 74.95
       }
     ]
   }
