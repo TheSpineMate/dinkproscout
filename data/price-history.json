@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-22T04:49:29.655Z",
+  "updatedAt": "2026-12-22T12:03:34.401Z",
   "products": {
     "selkirk-omni-elongated-pickleball-paddle": [
       {
@@ -7127,7 +7127,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 138.77
+        "p": 99.95
       }
     ],
     "oneshot-aero-proshot-pickleball-paddle": [
@@ -10273,7 +10273,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 166.34
+        "p": 187.34
       }
     ],
     "head-motion-pro-boa-light-mens-pickleball-shoes": [
@@ -17260,6 +17260,10 @@
       {
         "d": "2026-12-21",
         "p": 159.55
+      },
+      {
+        "d": "2026-12-22",
+        "p": 159.55
       }
     ],
     "adidas-adipower-ctrl-3-pickleball-paddle": [
@@ -17277,6 +17281,10 @@
       },
       {
         "d": "2026-12-21",
+        "p": 159.55
+      },
+      {
+        "d": "2026-12-22",
         "p": 159.55
       }
     ],
@@ -22185,7 +22193,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 246.76
+        "p": 248.04
       }
     ],
     "bread-butter-loco-2-0-elongated-pickleball-paddle": [
@@ -23193,6 +23201,10 @@
       },
       {
         "d": "2026-12-21",
+        "p": 229.99
+      },
+      {
+        "d": "2026-12-22",
         "p": 229.99
       }
     ],
@@ -36875,7 +36887,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 131.69
+        "p": 132.97
       }
     ],
     "head-radical-pro-2024-composite-pickleball-paddle": [
@@ -48139,7 +48151,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 181.55
+        "p": 182.83
       }
     ],
     "lovepickle-store-black-opal-14mm-pickleball-paddle": [
@@ -48183,7 +48195,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 251.88
+        "p": 253.15
       }
     ],
     "lovepickle-store-c45-dynasty-14mm-pickleball-paddle": [
@@ -48205,7 +48217,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 251.88
+        "p": 253.15
       }
     ],
     "lovepickle-store-c45-dynasty-16mm-pickleball-paddle": [
@@ -48227,7 +48239,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 251.88
+        "p": 253.15
       }
     ],
     "lovepickle-store-fs-tour-featherweight-dynasty-12mm-pickleball-paddle": [
@@ -48535,7 +48547,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 251.88
+        "p": 253.15
       }
     ],
     "lovepickle-store-pro-elite-x-elongated-16mm-pickleball-paddle": [
@@ -61981,7 +61993,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 378.45
+        "p": 379.73
       }
     ],
     "selkirk-boomstik-st-blue-pickleball-paddle": [
@@ -62113,7 +62125,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 378.45
+        "p": 379.73
       }
     ],
     "selkirk-boomstik-st-widebody-black-red-pickleball-paddle": [
@@ -72560,6 +72572,36 @@
       {
         "d": "2026-12-22",
         "p": 208.16
+      }
+    ],
+    "head-kickstarter-pickleball-paddle": [
+      {
+        "d": "2026-12-22",
+        "p": 38.34
+      }
+    ],
+    "honolulu-j2fc-plus-v2-crystal-blue-pickleball-paddle": [
+      {
+        "d": "2026-12-22",
+        "p": 200.31
+      }
+    ],
+    "new-balance-smashstep-pkl-pistachio-butter-morel-womens-pickleball-shoes": [
+      {
+        "d": "2026-12-22",
+        "p": 99.99
+      }
+    ],
+    "owl-cxe-pickleball-paddle": [
+      {
+        "d": "2026-12-22",
+        "p": 166.2
+      }
+    ],
+    "selkirk-courtstrike-pro-3-0-pickleball-shoes": [
+      {
+        "d": "2026-12-22",
+        "p": 135.48
       }
     ]
   }
