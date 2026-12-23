@@ -17,7 +17,7 @@
   "contactEmail": "sunspineia@gmail.com",
   "impactVerification": "",
   "cfAnalyticsToken": "6bc8eda389354fbf8d26a94503fcdcb5",
-  "communityApiUrl": "",
+  "communityApiUrl": "https://scout-community.sunspineia.workers.dev",
   "categories": [
     {
       "id": "power-paddles",
