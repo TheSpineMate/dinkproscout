@@ -76,10 +76,16 @@ export function buildGuides(catalog, config) {
       readingMinutes: 5,
       shortSummary: '13mm-14mm pop vs. 16mm-20mm plush kitchen resets',
       summary: 'Why a 2-millimeter core difference changes your third-shot drops and kitchen counters more than any marketing buzzword.',
+      faqs: [
+        ['Should I choose a 14mm or 16mm pickleball paddle?', 'Choose 16mm if you want easier third-shot drops, plush kitchen resets, and higher off-center twist stability (used by ~75% of all-court players). Pick 14mm if you already have soft hands and want faster reload pop in net firefights.'],
+        ['What does thermoformed mean on a pickleball paddle?', 'Thermoformed paddles fuse the carbon face around the edge with foam-injected perimeter walls, increasing pop and edge stability compared to classic cold-pressed paddles.'],
+        ['Who benefits from a 20mm thick pickleball core?', 'Control specialists, reset-heavy doubles builders, and players protecting sore elbows get the softest ball pocketing from 19mm-20mm cores.']
+      ],
       bodyHtml: `
         <p class="guide-lead">
-          Two versions of the exact same paddle family (for example a 14mm and a 16mm Double Black Diamond or Perseus) often cost the same price yet behave like two different instruments at the non-volley zone. That 2-millimeter shift in core thickness changes face stiffness, dwell time, swing weight, and off-center forgiveness.
+          Two versions of the exact same paddle family (for example a 14mm and a 16mm Double Black Diamond or Perseus) often cost the same price yet behave like two different instruments at the kitchen line. Inspect our interactive 3D core cutaway below.
         </p>
+        <div data-guide-lab="pickleball-core-3d"></div>
         ${totalModels > 0 ? `<p class="guide-stat-callout">Live catalog check: we currently track <strong>${totalModels} pickleball paddle &amp; shoe models</strong> (${totalCompared} compared across 2+ independent merchants) across <strong>${storeCount} shops</strong>.</p>` : ''}
 
         <h2>1. Side-by-Side: 12.7mm-14mm vs. 16mm vs. 19mm-20mm Cores</h2>
@@ -144,10 +150,16 @@ export function buildGuides(catalog, config) {
       readingMinutes: 5,
       shortSummary: '16.5" elongated vs. aero hybrid vs. widebody & Kevlar',
       summary: 'How half an inch of paddle length shifts swing weight from 112 to 122, and what Kevlar and titanium weaves actually change versus raw T700 carbon.',
+      faqs: [
+        ['What is the difference between Elongated, Hybrid, and Widebody paddles?', 'Elongated (16.5" x 7.5") maximizes reach and drive power; Widebody (16" x 8") offers the widest sweet spot and fastest hand speed; Hybrid (16.2" x 7.7") splits the difference for all-court doubles.'],
+        ['Is Kevlar better than Raw T700 Carbon for spin?', 'Both deliver elite peel-ply topspin; T700 carbon feels crisper and lower-launching while DuPont Kevlar mutes vibration for a plusher, higher-arcing roll volley.'],
+        ['What handle length do I need for a two-handed backhand?', 'Look for a 5.3-inch to 5.75-inch handle on a Hybrid or Elongated frame so your top hand does not crowd the throat.']
+      ],
       bodyHtml: `
         <p class="guide-lead">
-          USAP rules cap total pickleball paddle length plus width at <strong>24.0 inches</strong> (with maximum length at 17.0 inches). Every paddle designer trades length against width inside that fixed 24-inch budget, creating three distinct court geometries.
+          USAP rules cap total pickleball paddle length plus width at <strong>24.0 inches</strong>. Switch paddle shapes and surface weaves in our 3D geometry lab below to see swing weight, sweet-spot shape, and spin trade-offs live.
         </p>
+        <div data-guide-lab="pickleball-shape-3d"></div>
 
         <h2>1. The 24-Inch Geometry Trade-Off: Elongated vs. Hybrid vs. Widebody</h2>
         <div class="table-wrap">
@@ -209,10 +221,16 @@ export function buildGuides(catalog, config) {
       readingMinutes: 4,
       shortSummary: 'Lateral outriggers, hard-court rubber & 2E/4E wide fits',
       summary: 'Why cushioned running foam tips sideways on split-steps, which brands build true 2E/4E wide toe boxes, and how to find your exact size at the lowest price.',
+      faqs: [
+        ['Why should I not wear running shoes for pickleball?', 'Running shoes have tall, narrow heels made for forward jogging; planting sideways on acrylic hard courts compresses that tall foam and causes rolled ankles.'],
+        ['Which pickleball shoes offer true Wide (2E) and Extra Wide (4E) fits?', 'Tyrol Drive V, Skechers Viper Court Pro Wide, K-Swiss Wide 2E, and New Balance 996 2E/4E are built on genuinely wide court lasts.'],
+        ['How long do pickleball court shoe outsoles last?', 'Dedicated high-abrasion hard-court rubber (Goodyear, Michelin, AHAR+) lasts 3 to 4 times longer than regular sneaker foam on gritty acrylic courts.']
+      ],
       bodyHtml: `
         <p class="guide-lead">
-          More club pickleball injuries happen from wearing running sneakers on acrylic hard courts than from any other equipment mistake. Running shoes stack soft, narrow heel foam 35 to 40 mm off the ground for straight-ahead jogging; the moment you plant sideways to dig an angled kitchen dink, that tall foam compresses and rolls over the outer edge.
+          More club pickleball injuries happen from wearing running sneakers on acrylic hard courts than from any other equipment mistake. Compare anti-roll lateral outriggers and convert your US / EU / UK wide fit below.
         </p>
+        <div data-guide-lab="pickleball-shoe-fit"></div>
 
         <h2>1. Four Features That Separate True Pickleball Court Shoes</h2>
         <p>
