@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T04:49:29.927Z",
-  "totalComparedProducts": 601,
+  "generatedAt": "2026-12-23T11:49:10.087Z",
+  "totalComparedProducts": 599,
   "stores": [
     {
       "storeId": "racquetguys-ca",
@@ -223,9 +223,9 @@
       "merchantGroup": "propickleball-ch",
       "totalGear": 90,
       "inStockGear": 84,
-      "participatesInComparisons": 51,
-      "uniqueComparisonsEnabled": 22,
-      "bestPriceCount": 2
+      "participatesInComparisons": 50,
+      "uniqueComparisonsEnabled": 21,
+      "bestPriceCount": 1
     },
     {
       "storeId": "lovepickle-au",
@@ -238,8 +238,8 @@
       "merchantGroup": "lovepickle-group",
       "totalGear": 119,
       "inStockGear": 118,
-      "participatesInComparisons": 50,
-      "uniqueComparisonsEnabled": 19,
+      "participatesInComparisons": 49,
+      "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 17
     },
     {
@@ -328,8 +328,8 @@
       "merchantGroup": "lovepickle-group",
       "totalGear": 119,
       "inStockGear": 114,
-      "participatesInComparisons": 40,
-      "uniqueComparisonsEnabled": 15,
+      "participatesInComparisons": 39,
+      "uniqueComparisonsEnabled": 14,
       "bestPriceCount": 0
     },
     {
@@ -342,7 +342,7 @@
       "type": "brand",
       "merchantGroup": "joola-official",
       "totalGear": 112,
-      "inStockGear": 76,
+      "inStockGear": 77,
       "participatesInComparisons": 38,
       "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 19
@@ -716,8 +716,8 @@
       "currency": "AUD",
       "type": "retailer",
       "merchantGroup": "mypickleball-au",
-      "totalGear": 150,
-      "inStockGear": 99,
+      "totalGear": 148,
+      "inStockGear": 100,
       "participatesInComparisons": 9,
       "uniqueComparisonsEnabled": 2,
       "bestPriceCount": 5
@@ -882,7 +882,7 @@
       "type": "brand",
       "merchantGroup": "11six24",
       "totalGear": 24,
-      "inStockGear": 9,
+      "inStockGear": 8,
       "participatesInComparisons": 5,
       "uniqueComparisonsEnabled": 1,
       "bestPriceCount": 1
@@ -918,36 +918,6 @@
       "bestPriceCount": 1
     },
     {
-      "storeId": "breadandbutter",
-      "name": "Bread & Butter Pickleball",
-      "domain": "bnbpickleball.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "brand",
-      "merchantGroup": "breadandbutter",
-      "totalGear": 20,
-      "inStockGear": 11,
-      "participatesInComparisons": 4,
-      "uniqueComparisonsEnabled": 1,
-      "bestPriceCount": 0
-    },
-    {
-      "storeId": "spartus",
-      "name": "Spartus Official",
-      "domain": "gospartus.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "brand",
-      "merchantGroup": "spartus",
-      "totalGear": 11,
-      "inStockGear": 6,
-      "participatesInComparisons": 3,
-      "uniqueComparisonsEnabled": 2,
-      "bestPriceCount": 3
-    },
-    {
       "storeId": "volair",
       "name": "Volair Pickleball Official",
       "domain": "volair.com",
@@ -961,6 +931,21 @@
       "participatesInComparisons": 3,
       "uniqueComparisonsEnabled": 3,
       "bestPriceCount": 1
+    },
+    {
+      "storeId": "breadandbutter",
+      "name": "Bread & Butter Pickleball",
+      "domain": "bnbpickleball.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "brand",
+      "merchantGroup": "breadandbutter",
+      "totalGear": 20,
+      "inStockGear": 10,
+      "participatesInComparisons": 3,
+      "uniqueComparisonsEnabled": 0,
+      "bestPriceCount": 0
     },
     {
       "storeId": "engagepickleball",
@@ -1018,6 +1003,21 @@
       "merchantGroup": "vaticpro",
       "totalGear": 18,
       "inStockGear": 17,
+      "participatesInComparisons": 2,
+      "uniqueComparisonsEnabled": 1,
+      "bestPriceCount": 2
+    },
+    {
+      "storeId": "spartus",
+      "name": "Spartus Official",
+      "domain": "gospartus.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "brand",
+      "merchantGroup": "spartus",
+      "totalGear": 11,
+      "inStockGear": 5,
       "participatesInComparisons": 2,
       "uniqueComparisonsEnabled": 1,
       "bestPriceCount": 2
