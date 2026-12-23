@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-23T16:49:37.654Z",
+  "updatedAt": "2026-12-23T21:32:49.848Z",
   "products": {
     "selkirk-omni-elongated-pickleball-paddle": [
       {
@@ -20383,7 +20383,7 @@
       },
       {
         "d": "2026-12-23",
-        "p": 160.19
+        "p": 159.9
       }
     ],
     "adidas-adipower-ctrl-3-pickleball-paddle": [
@@ -20409,7 +20409,7 @@
       },
       {
         "d": "2026-12-23",
-        "p": 160.19
+        "p": 159.9
       }
     ],
     "adidas-adipower-pro-edt-16mm-pickleball-paddle": [
@@ -56845,7 +56845,7 @@
       },
       {
         "d": "2026-12-23",
-        "p": 199.09
+        "p": 200.36
       }
     ],
     "lovepickle-store-c45-hybrid-14mm-pickleball-paddle": [
@@ -56949,7 +56949,7 @@
       },
       {
         "d": "2026-12-23",
-        "p": 165.91
+        "p": 167.18
       }
     ],
     "lovepickle-store-fs-tour-dynasty-14mm-pickleball-paddle": [
@@ -56975,7 +56975,7 @@
       },
       {
         "d": "2026-12-23",
-        "p": 165.91
+        "p": 167.18
       }
     ],
     "lovepickle-store-fs-tour-dynasty-16mm-pickleball-paddle": [
@@ -57001,7 +57001,7 @@
       },
       {
         "d": "2026-12-23",
-        "p": 165.91
+        "p": 167.18
       }
     ],
     "lovepickle-store-love-pickle-ace-pickleball-paddle": [
@@ -57261,7 +57261,7 @@
       },
       {
         "d": "2026-12-23",
-        "p": 245.03
+        "p": 246.31
       }
     ],
     "lovepickle-store-parris-todd-c45-13-25mm-lilac-pickleball-paddle": [
@@ -57313,7 +57313,7 @@
       },
       {
         "d": "2026-12-23",
-        "p": 218.23
+        "p": 219.51
       }
     ],
     "lovepickle-store-pro-nexx-16mm-pickleball-paddle": [
@@ -57339,7 +57339,7 @@
       },
       {
         "d": "2026-12-23",
-        "p": 245.03
+        "p": 246.31
       }
     ],
     "lovepickle-store-sahra-dennehy-signature-limited-pickleball-paddle": [
@@ -57365,7 +57365,7 @@
       },
       {
         "d": "2026-12-23",
-        "p": 218.23
+        "p": 219.51
       }
     ],
     "luft-classic-charcoal-orange-green-cream-pickleball-paddle": [
@@ -58249,7 +58249,7 @@
       },
       {
         "d": "2026-12-23",
-        "p": 219.51
+        "p": 220.78
       }
     ],
     "luzz-inferno2-m3-tama-signature-pickleball-paddle": [
@@ -84950,6 +84950,10 @@
       {
         "d": "2026-12-19",
         "p": 114.95
+      },
+      {
+        "d": "2026-12-23",
+        "p": 114.95
       }
     ],
     "six-zero-coral-pro-dual-hybrid-pickleball-paddle": [
@@ -85828,6 +85832,54 @@
       {
         "d": "2026-12-23",
         "p": 218.2
+      }
+    ],
+    "asics-gel-resolution-x-salt-womens-pickleball-shoes": [
+      {
+        "d": "2026-12-23",
+        "p": 109
+      }
+    ],
+    "enhance-pickleball-mpp-turbo-elongated-16mm-pickleball-paddle": [
+      {
+        "d": "2026-12-23",
+        "p": 118.2
+      }
+    ],
+    "enhance-pickleball-mpp-turbo-widebody-16mm-pickleball-paddle": [
+      {
+        "d": "2026-12-23",
+        "p": 118.2
+      }
+    ],
+    "mark-mark-twor2-16mm-pickleball-paddle": [
+      {
+        "d": "2026-12-23",
+        "p": 85.18
+      }
+    ],
+    "new-balance-foam-x-ct-rally-v2-apollo-mens-pickleball-shoes": [
+      {
+        "d": "2026-12-23",
+        "p": 114.95
+      }
+    ],
+    "new-balance-foam-x-ct-rally-v2-width-mens-pickleball-shoes": [
+      {
+        "d": "2026-12-23",
+        "p": 114.95
+      }
+    ],
+    "new-balance-netrush-pkl-width-light-zinc-mens-pickleball-shoes": [
+      {
+        "d": "2026-12-23",
+        "p": 89.95
+      }
+    ],
+    "spartus-stock-spitfire-hybrid-16mm-pickleball-paddle": [
+      {
+        "d": "2026-12-23",
+        "p": 110.44
       }
     ]
   }

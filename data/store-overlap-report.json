@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T16:49:37.112Z",
-  "totalComparedProducts": 600,
+  "generatedAt": "2026-12-23T21:32:49.274Z",
+  "totalComparedProducts": 602,
   "stores": [
     {
       "storeId": "racquetguys-ca",
@@ -13,9 +13,9 @@
       "merchantGroup": "racquetguys-ca",
       "totalGear": 246,
       "inStockGear": 229,
-      "participatesInComparisons": 125,
+      "participatesInComparisons": 123,
       "uniqueComparisonsEnabled": 57,
-      "bestPriceCount": 67
+      "bestPriceCount": 65
     },
     {
       "storeId": "pickleballexpress",
@@ -26,11 +26,26 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "pickleballexpress",
-      "totalGear": 814,
-      "inStockGear": 814,
+      "totalGear": 817,
+      "inStockGear": 817,
       "participatesInComparisons": 114,
       "uniqueComparisonsEnabled": 58,
       "bestPriceCount": 44
+    },
+    {
+      "storeId": "pickleballpaddlesus",
+      "name": "Pickleball Paddles US",
+      "domain": "pickleballpaddlesus.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "retailer",
+      "merchantGroup": "pickleballpaddles-group",
+      "totalGear": 206,
+      "inStockGear": 183,
+      "participatesInComparisons": 112,
+      "uniqueComparisonsEnabled": 32,
+      "bestPriceCount": 30
     },
     {
       "storeId": "pickleballsuperstore-ca",
@@ -46,21 +61,6 @@
       "participatesInComparisons": 111,
       "uniqueComparisonsEnabled": 36,
       "bestPriceCount": 44
-    },
-    {
-      "storeId": "pickleballpaddlesus",
-      "name": "Pickleball Paddles US",
-      "domain": "pickleballpaddlesus.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "retailer",
-      "merchantGroup": "pickleballpaddles-group",
-      "totalGear": 206,
-      "inStockGear": 183,
-      "participatesInComparisons": 111,
-      "uniqueComparisonsEnabled": 31,
-      "bestPriceCount": 29
     },
     {
       "storeId": "pickleballsuperstore-au",
@@ -119,7 +119,7 @@
       "totalGear": 150,
       "inStockGear": 81,
       "participatesInComparisons": 66,
-      "uniqueComparisonsEnabled": 13,
+      "uniqueComparisonsEnabled": 15,
       "bestPriceCount": 27
     },
     {
@@ -164,7 +164,7 @@
       "totalGear": 100,
       "inStockGear": 93,
       "participatesInComparisons": 59,
-      "uniqueComparisonsEnabled": 23,
+      "uniqueComparisonsEnabled": 25,
       "bestPriceCount": 3
     },
     {
@@ -213,6 +213,21 @@
       "bestPriceCount": 24
     },
     {
+      "storeId": "propickleball-ch",
+      "name": "Pro Pickleball Switzerland",
+      "domain": "pro-pickleball.ch",
+      "country": "CH",
+      "zone": "eu",
+      "currency": "CHF",
+      "type": "retailer",
+      "merchantGroup": "propickleball-ch",
+      "totalGear": 90,
+      "inStockGear": 85,
+      "participatesInComparisons": 52,
+      "uniqueComparisonsEnabled": 22,
+      "bestPriceCount": 2
+    },
+    {
       "storeId": "lovepickle-au",
       "name": "Love Pickle Australia",
       "domain": "lovepickle.com.au",
@@ -226,21 +241,6 @@
       "participatesInComparisons": 50,
       "uniqueComparisonsEnabled": 19,
       "bestPriceCount": 17
-    },
-    {
-      "storeId": "propickleball-ch",
-      "name": "Pro Pickleball Switzerland",
-      "domain": "pro-pickleball.ch",
-      "country": "CH",
-      "zone": "eu",
-      "currency": "CHF",
-      "type": "retailer",
-      "merchantGroup": "propickleball-ch",
-      "totalGear": 90,
-      "inStockGear": 85,
-      "participatesInComparisons": 50,
-      "uniqueComparisonsEnabled": 21,
-      "bestPriceCount": 1
     },
     {
       "storeId": "thepickleballstore-uk",
@@ -267,7 +267,7 @@
       "type": "retailer",
       "merchantGroup": "racketsandrunners-ca",
       "totalGear": 244,
-      "inStockGear": 95,
+      "inStockGear": 97,
       "participatesInComparisons": 41,
       "uniqueComparisonsEnabled": 21,
       "bestPriceCount": 15
@@ -402,8 +402,8 @@
       "type": "brand",
       "merchantGroup": "selkirk",
       "totalGear": 56,
-      "inStockGear": 33,
-      "participatesInComparisons": 23,
+      "inStockGear": 34,
+      "participatesInComparisons": 24,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 4
     },
@@ -418,7 +418,7 @@
       "merchantGroup": "iambeachtennis",
       "totalGear": 354,
       "inStockGear": 75,
-      "participatesInComparisons": 21,
+      "participatesInComparisons": 22,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 14
     },
@@ -446,7 +446,7 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "controlthet-ca",
-      "totalGear": 68,
+      "totalGear": 67,
       "inStockGear": 35,
       "participatesInComparisons": 20,
       "uniqueComparisonsEnabled": 6,
@@ -468,6 +468,21 @@
       "bestPriceCount": 9
     },
     {
+      "storeId": "honolulu",
+      "name": "Honolulu Pickleball Company",
+      "domain": "808pickle.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "brand",
+      "merchantGroup": "honolulu",
+      "totalGear": 35,
+      "inStockGear": 32,
+      "participatesInComparisons": 16,
+      "uniqueComparisonsEnabled": 7,
+      "bestPriceCount": 8
+    },
+    {
       "storeId": "sixzero-ca",
       "name": "Six Zero Canada",
       "domain": "sixzerocanada.com",
@@ -481,21 +496,6 @@
       "participatesInComparisons": 16,
       "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 3
-    },
-    {
-      "storeId": "honolulu",
-      "name": "Honolulu Pickleball Company",
-      "domain": "808pickle.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "brand",
-      "merchantGroup": "honolulu",
-      "totalGear": 35,
-      "inStockGear": 32,
-      "participatesInComparisons": 15,
-      "uniqueComparisonsEnabled": 6,
-      "bestPriceCount": 7
     },
     {
       "storeId": "joola-fr",
@@ -717,7 +717,7 @@
       "type": "retailer",
       "merchantGroup": "mypickleball-au",
       "totalGear": 148,
-      "inStockGear": 100,
+      "inStockGear": 101,
       "participatesInComparisons": 9,
       "uniqueComparisonsEnabled": 2,
       "bestPriceCount": 5
@@ -882,7 +882,7 @@
       "type": "brand",
       "merchantGroup": "11six24",
       "totalGear": 24,
-      "inStockGear": 9,
+      "inStockGear": 8,
       "participatesInComparisons": 5,
       "uniqueComparisonsEnabled": 1,
       "bestPriceCount": 1
@@ -918,6 +918,21 @@
       "bestPriceCount": 1
     },
     {
+      "storeId": "breadandbutter",
+      "name": "Bread & Butter Pickleball",
+      "domain": "bnbpickleball.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "brand",
+      "merchantGroup": "breadandbutter",
+      "totalGear": 20,
+      "inStockGear": 11,
+      "participatesInComparisons": 4,
+      "uniqueComparisonsEnabled": 1,
+      "bestPriceCount": 0
+    },
+    {
       "storeId": "spartus",
       "name": "Spartus Official",
       "domain": "gospartus.com",
@@ -946,21 +961,6 @@
       "participatesInComparisons": 3,
       "uniqueComparisonsEnabled": 3,
       "bestPriceCount": 1
-    },
-    {
-      "storeId": "breadandbutter",
-      "name": "Bread & Butter Pickleball",
-      "domain": "bnbpickleball.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "brand",
-      "merchantGroup": "breadandbutter",
-      "totalGear": 20,
-      "inStockGear": 10,
-      "participatesInComparisons": 3,
-      "uniqueComparisonsEnabled": 0,
-      "bestPriceCount": 0
     },
     {
       "storeId": "engagepickleball",
