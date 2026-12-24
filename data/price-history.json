@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-24T04:49:28.255Z",
+  "updatedAt": "2026-12-24T11:56:47.000Z",
   "products": {
     "selkirk-omni-elongated-pickleball-paddle": [
       {
@@ -2099,7 +2099,7 @@
       },
       {
         "d": "2026-12-24",
-        "p": 197.48
+        "p": 229.99
       }
     ],
     "six-zero-coral-16mm-hybrid-pickleball-paddle": [
@@ -2339,7 +2339,7 @@
       },
       {
         "d": "2026-12-24",
-        "p": 104.27
+        "p": 99.95
       }
     ],
     "head-radical-pro-ex15-2026-pickleball-paddle": [
@@ -31570,6 +31570,10 @@
       {
         "d": "2026-12-22",
         "p": 229.99
+      },
+      {
+        "d": "2026-12-24",
+        "p": 229.99
       }
     ],
     "crbn-square-gen4-tfb2-pickleball-paddle": [
@@ -49708,6 +49712,10 @@
       {
         "d": "2026-12-23",
         "p": 76.46
+      },
+      {
+        "d": "2026-12-24",
+        "p": 76.46
       }
     ],
     "head-gravity-xceed-pickleball-paddle": [
@@ -58894,6 +58902,10 @@
       {
         "d": "2026-12-22",
         "p": 199.95
+      },
+      {
+        "d": "2026-12-24",
+        "p": 199.95
       }
     ],
     "joola-seneca-cds-16-pickleball-paddle": [
@@ -65969,7 +65981,7 @@
       },
       {
         "d": "2026-12-24",
-        "p": 245.03
+        "p": 246.31
       }
     ],
     "lovepickle-store-parris-todd-c45-13-25mm-lilac-pickleball-paddle": [
@@ -66059,7 +66071,7 @@
       },
       {
         "d": "2026-12-24",
-        "p": 245.03
+        "p": 246.31
       }
     ],
     "lovepickle-store-sahra-dennehy-signature-limited-pickleball-paddle": [
@@ -67109,7 +67121,7 @@
       },
       {
         "d": "2026-12-24",
-        "p": 220.78
+        "p": 219.51
       }
     ],
     "luzz-inferno2-m3-tama-signature-pickleball-paddle": [
@@ -91183,7 +91195,7 @@
       },
       {
         "d": "2026-12-24",
-        "p": 56.15
+        "p": 54.88
       }
     ],
     "valor-canyon-pickleball-paddle": [
@@ -91243,7 +91255,7 @@
       },
       {
         "d": "2026-12-24",
-        "p": 56.15
+        "p": 54.88
       }
     ],
     "valor-woodland-pickleball-paddle": [
@@ -99012,6 +99024,24 @@
       {
         "d": "2026-12-24",
         "p": 110.44
+      }
+    ],
+    "friday-aura-elongated-16mm-pickleball-paddle": [
+      {
+        "d": "2026-12-24",
+        "p": 104.75
+      }
+    ],
+    "friday-fever-102-gen3-snow-pickleball-paddle": [
+      {
+        "d": "2026-12-24",
+        "p": 85.26
+      }
+    ],
+    "friday-aura-pro-elongated-16mm-pickleball-paddle": [
+      {
+        "d": "2026-12-24",
+        "p": 133.99
       }
     ]
   }
