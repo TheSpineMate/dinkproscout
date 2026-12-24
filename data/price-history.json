@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-24T16:49:34.551Z",
+  "updatedAt": "2026-12-24T21:30:19.485Z",
   "products": {
     "selkirk-omni-elongated-pickleball-paddle": [
       {
@@ -2339,7 +2339,7 @@
       },
       {
         "d": "2026-12-24",
-        "p": 99.95
+        "p": 104.39
       }
     ],
     "head-radical-pro-ex15-2026-pickleball-paddle": [
@@ -52523,7 +52523,7 @@
       },
       {
         "d": "2026-12-24",
-        "p": 195
+        "p": 194.99
       }
     ],
     "honolulu-j6cr-m105-crystal-blue-endurance-surface-pre-order-pickleball-paddle": [
@@ -98365,7 +98365,7 @@
       },
       {
         "d": "2026-12-24",
-        "p": 279.99
+        "p": 278.47
       }
     ],
     "rpm-diesel-1-pickleball-paddle": [
@@ -99088,6 +99088,30 @@
       {
         "d": "2026-12-24",
         "p": 219.99
+      }
+    ],
+    "ronbus-refoam-2-r2-16-pickleball-paddle": [
+      {
+        "d": "2026-12-24",
+        "p": 219.99
+      }
+    ],
+    "ronbus-refoam-2-r6-16-pickleball-paddle": [
+      {
+        "d": "2026-12-24",
+        "p": 219.99
+      }
+    ],
+    "selkirk-project-boomstik-elongated-16mm-canyon-capsule-pickleball-paddle": [
+      {
+        "d": "2026-12-24",
+        "p": 243.66
+      }
+    ],
+    "selkirk-project-boomstik-widebody-canyon-capsule-pickleball-paddle": [
+      {
+        "d": "2026-12-24",
+        "p": 243.66
       }
     ]
   }

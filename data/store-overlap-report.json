@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T16:49:33.887Z",
-  "totalComparedProducts": 601,
+  "generatedAt": "2026-12-24T21:30:18.791Z",
+  "totalComparedProducts": 602,
   "stores": [
     {
       "storeId": "racquetguys-ca",
@@ -11,9 +11,9 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "racquetguys-ca",
-      "totalGear": 248,
-      "inStockGear": 230,
-      "participatesInComparisons": 125,
+      "totalGear": 247,
+      "inStockGear": 229,
+      "participatesInComparisons": 124,
       "uniqueComparisonsEnabled": 55,
       "bestPriceCount": 67
     },
@@ -26,8 +26,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "pickleballexpress",
-      "totalGear": 816,
-      "inStockGear": 816,
+      "totalGear": 814,
+      "inStockGear": 814,
       "participatesInComparisons": 114,
       "uniqueComparisonsEnabled": 59,
       "bestPriceCount": 44
@@ -41,10 +41,10 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "pickleballpaddles-group",
-      "totalGear": 209,
+      "totalGear": 207,
       "inStockGear": 189,
-      "participatesInComparisons": 113,
-      "uniqueComparisonsEnabled": 32,
+      "participatesInComparisons": 114,
+      "uniqueComparisonsEnabled": 33,
       "bestPriceCount": 33
     },
     {
@@ -102,10 +102,10 @@
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
       "totalGear": 450,
-      "inStockGear": 277,
-      "participatesInComparisons": 69,
-      "uniqueComparisonsEnabled": 21,
-      "bestPriceCount": 28
+      "inStockGear": 278,
+      "participatesInComparisons": 70,
+      "uniqueComparisonsEnabled": 22,
+      "bestPriceCount": 29
     },
     {
       "storeId": "hisports-ca",
@@ -120,7 +120,7 @@
       "inStockGear": 80,
       "participatesInComparisons": 65,
       "uniqueComparisonsEnabled": 12,
-      "bestPriceCount": 26
+      "bestPriceCount": 27
     },
     {
       "storeId": "pickleballdepot-ca",
@@ -131,7 +131,7 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "pickleballdepot-ca",
-      "totalGear": 150,
+      "totalGear": 149,
       "inStockGear": 135,
       "participatesInComparisons": 61,
       "uniqueComparisonsEnabled": 19,
@@ -267,7 +267,7 @@
       "type": "retailer",
       "merchantGroup": "racketsandrunners-ca",
       "totalGear": 244,
-      "inStockGear": 97,
+      "inStockGear": 98,
       "participatesInComparisons": 42,
       "uniqueComparisonsEnabled": 22,
       "bestPriceCount": 17
@@ -342,10 +342,10 @@
       "type": "brand",
       "merchantGroup": "joola-official",
       "totalGear": 112,
-      "inStockGear": 79,
+      "inStockGear": 78,
       "participatesInComparisons": 38,
       "uniqueComparisonsEnabled": 6,
-      "bestPriceCount": 20
+      "bestPriceCount": 19
     },
     {
       "storeId": "pickleballchalet",
@@ -822,7 +822,7 @@
       "type": "brand",
       "merchantGroup": "holbrook",
       "totalGear": 24,
-      "inStockGear": 22,
+      "inStockGear": 21,
       "participatesInComparisons": 7,
       "uniqueComparisonsEnabled": 5,
       "bestPriceCount": 2
