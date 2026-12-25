@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T11:47:31.880Z",
-  "totalComparedProducts": 602,
+  "generatedAt": "2026-12-25T16:49:31.658Z",
+  "totalComparedProducts": 604,
   "stores": [
     {
       "storeId": "racquetguys-ca",
@@ -18,6 +18,21 @@
       "bestPriceCount": 67
     },
     {
+      "storeId": "pickleballpaddlesus",
+      "name": "Pickleball Paddles US",
+      "domain": "pickleballpaddlesus.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "retailer",
+      "merchantGroup": "pickleballpaddles-group",
+      "totalGear": 207,
+      "inStockGear": 189,
+      "participatesInComparisons": 116,
+      "uniqueComparisonsEnabled": 35,
+      "bestPriceCount": 33
+    },
+    {
       "storeId": "pickleballexpress",
       "name": "Pickleball Express",
       "domain": "pickleballexpress.com",
@@ -31,21 +46,6 @@
       "participatesInComparisons": 114,
       "uniqueComparisonsEnabled": 60,
       "bestPriceCount": 44
-    },
-    {
-      "storeId": "pickleballpaddlesus",
-      "name": "Pickleball Paddles US",
-      "domain": "pickleballpaddlesus.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "retailer",
-      "merchantGroup": "pickleballpaddles-group",
-      "totalGear": 207,
-      "inStockGear": 189,
-      "participatesInComparisons": 114,
-      "uniqueComparisonsEnabled": 33,
-      "bestPriceCount": 33
     },
     {
       "storeId": "pickleballsuperstore-ca",
@@ -251,8 +251,8 @@
       "currency": "GBP",
       "type": "retailer",
       "merchantGroup": "thepickleballstore-uk",
-      "totalGear": 125,
-      "inStockGear": 71,
+      "totalGear": 126,
+      "inStockGear": 72,
       "participatesInComparisons": 45,
       "uniqueComparisonsEnabled": 11,
       "bestPriceCount": 6
@@ -543,6 +543,21 @@
       "bestPriceCount": 6
     },
     {
+      "storeId": "ronbus",
+      "name": "Ronbus Pickleball Official",
+      "domain": "ronbus.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "brand",
+      "merchantGroup": "ronbus",
+      "totalGear": 15,
+      "inStockGear": 15,
+      "participatesInComparisons": 13,
+      "uniqueComparisonsEnabled": 10,
+      "bestPriceCount": 5
+    },
+    {
       "storeId": "joola-de",
       "name": "JOOLA Official Germany",
       "domain": "joola.de",
@@ -616,21 +631,6 @@
       "participatesInComparisons": 11,
       "uniqueComparisonsEnabled": 3,
       "bestPriceCount": 4
-    },
-    {
-      "storeId": "ronbus",
-      "name": "Ronbus Pickleball Official",
-      "domain": "ronbus.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "brand",
-      "merchantGroup": "ronbus",
-      "totalGear": 16,
-      "inStockGear": 16,
-      "participatesInComparisons": 11,
-      "uniqueComparisonsEnabled": 8,
-      "bestPriceCount": 3
     },
     {
       "storeId": "paddletek",
@@ -717,7 +717,7 @@
       "type": "retailer",
       "merchantGroup": "mypickleball-au",
       "totalGear": 148,
-      "inStockGear": 101,
+      "inStockGear": 99,
       "participatesInComparisons": 9,
       "uniqueComparisonsEnabled": 2,
       "bestPriceCount": 5
