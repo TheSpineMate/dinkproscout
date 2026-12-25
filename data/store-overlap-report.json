@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T16:49:31.658Z",
-  "totalComparedProducts": 604,
+  "generatedAt": "2026-12-25T21:34:16.319Z",
+  "totalComparedProducts": 603,
   "stores": [
     {
       "storeId": "racquetguys-ca",
@@ -11,11 +11,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "racquetguys-ca",
-      "totalGear": 248,
-      "inStockGear": 230,
-      "participatesInComparisons": 125,
-      "uniqueComparisonsEnabled": 55,
-      "bestPriceCount": 67
+      "totalGear": 247,
+      "inStockGear": 228,
+      "participatesInComparisons": 123,
+      "uniqueComparisonsEnabled": 54,
+      "bestPriceCount": 66
     },
     {
       "storeId": "pickleballpaddlesus",
@@ -29,7 +29,7 @@
       "totalGear": 207,
       "inStockGear": 189,
       "participatesInComparisons": 116,
-      "uniqueComparisonsEnabled": 35,
+      "uniqueComparisonsEnabled": 34,
       "bestPriceCount": 33
     },
     {
@@ -89,7 +89,7 @@
       "totalGear": 212,
       "inStockGear": 182,
       "participatesInComparisons": 104,
-      "uniqueComparisonsEnabled": 36,
+      "uniqueComparisonsEnabled": 35,
       "bestPriceCount": 39
     },
     {
@@ -108,6 +108,21 @@
       "bestPriceCount": 29
     },
     {
+      "storeId": "pickleballwebshop-nl",
+      "name": "Pickleball Webshop Europe",
+      "domain": "pickleball-webshop.com",
+      "country": "NL",
+      "zone": "eu",
+      "currency": "EUR",
+      "type": "retailer",
+      "merchantGroup": "pickleballwebshop-nl",
+      "totalGear": 100,
+      "inStockGear": 100,
+      "participatesInComparisons": 66,
+      "uniqueComparisonsEnabled": 23,
+      "bestPriceCount": 3
+    },
+    {
       "storeId": "hisports-ca",
       "name": "Hisports Canada",
       "domain": "hisports.ca",
@@ -118,8 +133,8 @@
       "merchantGroup": "hisports-ca",
       "totalGear": 150,
       "inStockGear": 80,
-      "participatesInComparisons": 65,
-      "uniqueComparisonsEnabled": 12,
+      "participatesInComparisons": 64,
+      "uniqueComparisonsEnabled": 11,
       "bestPriceCount": 27
     },
     {
@@ -151,21 +166,6 @@
       "participatesInComparisons": 60,
       "uniqueComparisonsEnabled": 23,
       "bestPriceCount": 39
-    },
-    {
-      "storeId": "pickleballwebshop-nl",
-      "name": "Pickleball Webshop Europe",
-      "domain": "pickleball-webshop.com",
-      "country": "NL",
-      "zone": "eu",
-      "currency": "EUR",
-      "type": "retailer",
-      "merchantGroup": "pickleballwebshop-nl",
-      "totalGear": 100,
-      "inStockGear": 93,
-      "participatesInComparisons": 59,
-      "uniqueComparisonsEnabled": 23,
-      "bestPriceCount": 3
     },
     {
       "storeId": "prairiepickleball",
@@ -326,7 +326,7 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "merchantoftennis-ca",
-      "totalGear": 77,
+      "totalGear": 76,
       "inStockGear": 68,
       "participatesInComparisons": 38,
       "uniqueComparisonsEnabled": 11,
@@ -404,7 +404,7 @@
       "totalGear": 56,
       "inStockGear": 33,
       "participatesInComparisons": 23,
-      "uniqueComparisonsEnabled": 7,
+      "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 4
     },
     {
