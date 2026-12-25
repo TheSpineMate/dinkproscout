@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T04:49:37.527Z",
-  "totalComparedProducts": 601,
+  "generatedAt": "2026-12-25T11:47:31.880Z",
+  "totalComparedProducts": 602,
   "stores": [
     {
       "storeId": "racquetguys-ca",
@@ -11,10 +11,10 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "racquetguys-ca",
-      "totalGear": 247,
-      "inStockGear": 229,
-      "participatesInComparisons": 124,
-      "uniqueComparisonsEnabled": 54,
+      "totalGear": 248,
+      "inStockGear": 230,
+      "participatesInComparisons": 125,
+      "uniqueComparisonsEnabled": 55,
       "bestPriceCount": 67
     },
     {
@@ -57,7 +57,7 @@
       "type": "retailer",
       "merchantGroup": "pickleballsuperstore-ca",
       "totalGear": 217,
-      "inStockGear": 210,
+      "inStockGear": 209,
       "participatesInComparisons": 111,
       "uniqueComparisonsEnabled": 37,
       "bestPriceCount": 43
@@ -238,9 +238,9 @@
       "merchantGroup": "lovepickle-group",
       "totalGear": 119,
       "inStockGear": 118,
-      "participatesInComparisons": 49,
-      "uniqueComparisonsEnabled": 18,
-      "bestPriceCount": 15
+      "participatesInComparisons": 50,
+      "uniqueComparisonsEnabled": 19,
+      "bestPriceCount": 16
     },
     {
       "storeId": "thepickleballstore-uk",
@@ -251,7 +251,7 @@
       "currency": "GBP",
       "type": "retailer",
       "merchantGroup": "thepickleballstore-uk",
-      "totalGear": 131,
+      "totalGear": 125,
       "inStockGear": 71,
       "participatesInComparisons": 45,
       "uniqueComparisonsEnabled": 11,
@@ -313,8 +313,8 @@
       "merchantGroup": "lovepickle-group",
       "totalGear": 119,
       "inStockGear": 114,
-      "participatesInComparisons": 39,
-      "uniqueComparisonsEnabled": 14,
+      "participatesInComparisons": 40,
+      "uniqueComparisonsEnabled": 15,
       "bestPriceCount": 0
     },
     {
@@ -611,11 +611,11 @@
       "currency": "NZD",
       "type": "retailer",
       "merchantGroup": "picklepower-nz",
-      "totalGear": 43,
-      "inStockGear": 28,
+      "totalGear": 46,
+      "inStockGear": 31,
       "participatesInComparisons": 11,
       "uniqueComparisonsEnabled": 3,
-      "bestPriceCount": 5
+      "bestPriceCount": 4
     },
     {
       "storeId": "ronbus",
