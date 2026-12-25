@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T21:30:18.791Z",
-  "totalComparedProducts": 602,
+  "generatedAt": "2026-12-25T04:49:37.527Z",
+  "totalComparedProducts": 601,
   "stores": [
     {
       "storeId": "racquetguys-ca",
@@ -14,7 +14,7 @@
       "totalGear": 247,
       "inStockGear": 229,
       "participatesInComparisons": 124,
-      "uniqueComparisonsEnabled": 55,
+      "uniqueComparisonsEnabled": 54,
       "bestPriceCount": 67
     },
     {
@@ -29,7 +29,7 @@
       "totalGear": 814,
       "inStockGear": 814,
       "participatesInComparisons": 114,
-      "uniqueComparisonsEnabled": 59,
+      "uniqueComparisonsEnabled": 60,
       "bestPriceCount": 44
     },
     {
@@ -59,8 +59,8 @@
       "totalGear": 217,
       "inStockGear": 210,
       "participatesInComparisons": 111,
-      "uniqueComparisonsEnabled": 36,
-      "bestPriceCount": 42
+      "uniqueComparisonsEnabled": 37,
+      "bestPriceCount": 43
     },
     {
       "storeId": "pickleballsuperstore-au",
@@ -87,10 +87,10 @@
       "type": "retailer",
       "merchantGroup": "pickleballpaddles-group",
       "totalGear": 212,
-      "inStockGear": 184,
-      "participatesInComparisons": 105,
+      "inStockGear": 182,
+      "participatesInComparisons": 104,
       "uniqueComparisonsEnabled": 36,
-      "bestPriceCount": 40
+      "bestPriceCount": 39
     },
     {
       "storeId": "pickleballzon",
@@ -238,9 +238,9 @@
       "merchantGroup": "lovepickle-group",
       "totalGear": 119,
       "inStockGear": 118,
-      "participatesInComparisons": 50,
-      "uniqueComparisonsEnabled": 19,
-      "bestPriceCount": 16
+      "participatesInComparisons": 49,
+      "uniqueComparisonsEnabled": 18,
+      "bestPriceCount": 15
     },
     {
       "storeId": "thepickleballstore-uk",
@@ -313,8 +313,8 @@
       "merchantGroup": "lovepickle-group",
       "totalGear": 119,
       "inStockGear": 114,
-      "participatesInComparisons": 40,
-      "uniqueComparisonsEnabled": 15,
+      "participatesInComparisons": 39,
+      "uniqueComparisonsEnabled": 14,
       "bestPriceCount": 0
     },
     {
