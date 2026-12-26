@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T16:49:42.599Z",
-  "totalComparedProducts": 604,
+  "generatedAt": "2026-12-26T20:25:21.143Z",
+  "totalComparedProducts": 603,
   "stores": [
     {
       "storeId": "racquetguys-ca",
@@ -11,7 +11,7 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "racquetguys-ca",
-      "totalGear": 246,
+      "totalGear": 237,
       "inStockGear": 227,
       "participatesInComparisons": 124,
       "uniqueComparisonsEnabled": 58,
@@ -30,7 +30,7 @@
       "inStockGear": 188,
       "participatesInComparisons": 115,
       "uniqueComparisonsEnabled": 33,
-      "bestPriceCount": 32
+      "bestPriceCount": 33
     },
     {
       "storeId": "pickleballexpress",
@@ -41,10 +41,10 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "pickleballexpress",
-      "totalGear": 813,
-      "inStockGear": 813,
-      "participatesInComparisons": 114,
-      "uniqueComparisonsEnabled": 60,
+      "totalGear": 811,
+      "inStockGear": 811,
+      "participatesInComparisons": 113,
+      "uniqueComparisonsEnabled": 59,
       "bestPriceCount": 44
     },
     {
@@ -57,9 +57,9 @@
       "type": "retailer",
       "merchantGroup": "pickleballsuperstore-ca",
       "totalGear": 217,
-      "inStockGear": 209,
-      "participatesInComparisons": 111,
-      "uniqueComparisonsEnabled": 37,
+      "inStockGear": 208,
+      "participatesInComparisons": 110,
+      "uniqueComparisonsEnabled": 36,
       "bestPriceCount": 41
     },
     {
@@ -75,7 +75,7 @@
       "inStockGear": 297,
       "participatesInComparisons": 107,
       "uniqueComparisonsEnabled": 46,
-      "bestPriceCount": 27
+      "bestPriceCount": 25
     },
     {
       "storeId": "pickleballpaddlescanada",
@@ -87,10 +87,10 @@
       "type": "retailer",
       "merchantGroup": "pickleballpaddles-group",
       "totalGear": 212,
-      "inStockGear": 182,
-      "participatesInComparisons": 104,
+      "inStockGear": 181,
+      "participatesInComparisons": 103,
       "uniqueComparisonsEnabled": 35,
-      "bestPriceCount": 39
+      "bestPriceCount": 38
     },
     {
       "storeId": "pickleballzon",
@@ -132,10 +132,10 @@
       "type": "retailer",
       "merchantGroup": "hisports-ca",
       "totalGear": 149,
-      "inStockGear": 78,
-      "participatesInComparisons": 63,
+      "inStockGear": 79,
+      "participatesInComparisons": 64,
       "uniqueComparisonsEnabled": 12,
-      "bestPriceCount": 26
+      "bestPriceCount": 27
     },
     {
       "storeId": "pickld-au",
@@ -318,21 +318,6 @@
       "bestPriceCount": 0
     },
     {
-      "storeId": "merchantoftennis-ca",
-      "name": "Merchant of Tennis Canada",
-      "domain": "merchantoftennis.com",
-      "country": "CA",
-      "zone": "ca",
-      "currency": "CAD",
-      "type": "retailer",
-      "merchantGroup": "merchantoftennis-ca",
-      "totalGear": 76,
-      "inStockGear": 68,
-      "participatesInComparisons": 38,
-      "uniqueComparisonsEnabled": 11,
-      "bestPriceCount": 25
-    },
-    {
       "storeId": "joola-us",
       "name": "JOOLA Official USA",
       "domain": "joola.com",
@@ -345,7 +330,22 @@
       "inStockGear": 78,
       "participatesInComparisons": 38,
       "uniqueComparisonsEnabled": 9,
-      "bestPriceCount": 19
+      "bestPriceCount": 18
+    },
+    {
+      "storeId": "merchantoftennis-ca",
+      "name": "Merchant of Tennis Canada",
+      "domain": "merchantoftennis.com",
+      "country": "CA",
+      "zone": "ca",
+      "currency": "CAD",
+      "type": "retailer",
+      "merchantGroup": "merchantoftennis-ca",
+      "totalGear": 76,
+      "inStockGear": 67,
+      "participatesInComparisons": 37,
+      "uniqueComparisonsEnabled": 11,
+      "bestPriceCount": 27
     },
     {
       "storeId": "pickleballchalet",
@@ -405,7 +405,7 @@
       "inStockGear": 33,
       "participatesInComparisons": 23,
       "uniqueComparisonsEnabled": 6,
-      "bestPriceCount": 4
+      "bestPriceCount": 5
     },
     {
       "storeId": "joola-au",
@@ -431,8 +431,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "iambeachtennis",
-      "totalGear": 354,
-      "inStockGear": 74,
+      "totalGear": 355,
+      "inStockGear": 75,
       "participatesInComparisons": 21,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 13
@@ -465,7 +465,7 @@
       "inStockGear": 45,
       "participatesInComparisons": 18,
       "uniqueComparisonsEnabled": 7,
-      "bestPriceCount": 10
+      "bestPriceCount": 9
     },
     {
       "storeId": "honolulu",

@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-26T16:49:43.153Z",
+  "updatedAt": "2026-12-26T20:25:21.845Z",
   "products": {
     "selkirk-omni-elongated-pickleball-paddle": [
       {
@@ -1557,7 +1557,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 118.35
+        "p": 119.99
       }
     ],
     "joola-hyperion-pro-v-bolt-blue-16mm-pickleball-paddle": [
@@ -1633,7 +1633,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 48.7
+        "p": 59.95
       }
     ],
     "head-motion-pro-mens-pickleball-shoes": [
@@ -3001,7 +3001,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 136.2
+        "p": 111.36
       }
     ],
     "selkirk-amped-pro-air-invikta-pickleball-paddle": [
@@ -4141,7 +4141,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 229.95
+        "p": 104.39
       }
     ],
     "diadem-edge-18k-power-pickleball-paddle": [
@@ -4939,7 +4939,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 136.83
+        "p": 97.43
       }
     ],
     "skechers-viper-pro-2-0-womens-pickleball-shoes": [
@@ -7409,7 +7409,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 160.09
+        "p": 111.36
       }
     ],
     "k-swiss-hypercourt-express-2-mens-pickleball-shoes": [
@@ -8055,7 +8055,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 104.9
+        "p": 97.43
       }
     ],
     "diadem-edge-18k-power-pro-pickleball-paddle": [
@@ -13147,7 +13147,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 64.95
+        "p": 103.04
       }
     ],
     "head-gravity-xceed-2026-pickleball-paddle": [
@@ -14363,7 +14363,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 83.51
+        "p": 59.14
       }
     ],
     "paddletek-honeyfoam-reserve-14mm-pickleball-paddle": [
@@ -125416,6 +125416,12 @@
       {
         "d": "2026-12-26",
         "p": 255.49
+      }
+    ],
+    "rpm-rpm-diesel-1-16mm-pickleball-paddle": [
+      {
+        "d": "2026-12-26",
+        "p": 279.99
       }
     ]
   }
