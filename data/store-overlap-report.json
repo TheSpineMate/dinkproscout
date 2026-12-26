@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:16:21.369Z",
+  "generatedAt": "2026-12-26T16:49:42.599Z",
   "totalComparedProducts": 604,
   "stores": [
     {
@@ -11,10 +11,10 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "racquetguys-ca",
-      "totalGear": 245,
-      "inStockGear": 226,
+      "totalGear": 246,
+      "inStockGear": 227,
       "participatesInComparisons": 124,
-      "uniqueComparisonsEnabled": 57,
+      "uniqueComparisonsEnabled": 58,
       "bestPriceCount": 69
     },
     {
@@ -41,8 +41,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "pickleballexpress",
-      "totalGear": 814,
-      "inStockGear": 814,
+      "totalGear": 813,
+      "inStockGear": 813,
       "participatesInComparisons": 114,
       "uniqueComparisonsEnabled": 60,
       "bestPriceCount": 44
@@ -74,7 +74,7 @@
       "totalGear": 635,
       "inStockGear": 297,
       "participatesInComparisons": 107,
-      "uniqueComparisonsEnabled": 45,
+      "uniqueComparisonsEnabled": 46,
       "bestPriceCount": 27
     },
     {
@@ -102,7 +102,7 @@
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
       "totalGear": 450,
-      "inStockGear": 278,
+      "inStockGear": 276,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 22,
       "bestPriceCount": 29
@@ -131,11 +131,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "hisports-ca",
-      "totalGear": 150,
-      "inStockGear": 80,
-      "participatesInComparisons": 65,
+      "totalGear": 149,
+      "inStockGear": 78,
+      "participatesInComparisons": 63,
       "uniqueComparisonsEnabled": 12,
-      "bestPriceCount": 27
+      "bestPriceCount": 26
     },
     {
       "storeId": "pickld-au",
@@ -150,7 +150,7 @@
       "inStockGear": 119,
       "participatesInComparisons": 59,
       "uniqueComparisonsEnabled": 22,
-      "bestPriceCount": 43
+      "bestPriceCount": 44
     },
     {
       "storeId": "prairiepickleball",
@@ -192,7 +192,7 @@
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
       "totalGear": 263,
-      "inStockGear": 135,
+      "inStockGear": 134,
       "participatesInComparisons": 52,
       "uniqueComparisonsEnabled": 16,
       "bestPriceCount": 22
@@ -408,21 +408,6 @@
       "bestPriceCount": 4
     },
     {
-      "storeId": "iambeachtennis",
-      "name": "I Am Beach Tennis & Pickleball",
-      "domain": "iambeachtennis.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "retailer",
-      "merchantGroup": "iambeachtennis",
-      "totalGear": 354,
-      "inStockGear": 75,
-      "participatesInComparisons": 22,
-      "uniqueComparisonsEnabled": 8,
-      "bestPriceCount": 14
-    },
-    {
       "storeId": "joola-au",
       "name": "JOOLA Official Australia",
       "domain": "joola.com.au",
@@ -436,6 +421,21 @@
       "participatesInComparisons": 21,
       "uniqueComparisonsEnabled": 5,
       "bestPriceCount": 14
+    },
+    {
+      "storeId": "iambeachtennis",
+      "name": "I Am Beach Tennis & Pickleball",
+      "domain": "iambeachtennis.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "retailer",
+      "merchantGroup": "iambeachtennis",
+      "totalGear": 354,
+      "inStockGear": 74,
+      "participatesInComparisons": 21,
+      "uniqueComparisonsEnabled": 8,
+      "bestPriceCount": 13
     },
     {
       "storeId": "controlthet-ca",
