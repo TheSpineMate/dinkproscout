@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T04:49:26.843Z",
-  "totalComparedProducts": 603,
+  "generatedAt": "2026-12-26T11:16:21.369Z",
+  "totalComparedProducts": 604,
   "stores": [
     {
       "storeId": "racquetguys-ca",
@@ -11,11 +11,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "racquetguys-ca",
-      "totalGear": 248,
-      "inStockGear": 229,
+      "totalGear": 245,
+      "inStockGear": 226,
       "participatesInComparisons": 124,
-      "uniqueComparisonsEnabled": 55,
-      "bestPriceCount": 68
+      "uniqueComparisonsEnabled": 57,
+      "bestPriceCount": 69
     },
     {
       "storeId": "pickleballpaddlesus",
@@ -27,10 +27,10 @@
       "type": "retailer",
       "merchantGroup": "pickleballpaddles-group",
       "totalGear": 207,
-      "inStockGear": 189,
-      "participatesInComparisons": 116,
-      "uniqueComparisonsEnabled": 34,
-      "bestPriceCount": 33
+      "inStockGear": 188,
+      "participatesInComparisons": 115,
+      "uniqueComparisonsEnabled": 33,
+      "bestPriceCount": 32
     },
     {
       "storeId": "pickleballexpress",
@@ -43,8 +43,8 @@
       "merchantGroup": "pickleballexpress",
       "totalGear": 814,
       "inStockGear": 814,
-      "participatesInComparisons": 113,
-      "uniqueComparisonsEnabled": 59,
+      "participatesInComparisons": 114,
+      "uniqueComparisonsEnabled": 60,
       "bestPriceCount": 44
     },
     {
@@ -60,7 +60,7 @@
       "inStockGear": 209,
       "participatesInComparisons": 111,
       "uniqueComparisonsEnabled": 37,
-      "bestPriceCount": 42
+      "bestPriceCount": 41
     },
     {
       "storeId": "pickleballsuperstore-au",
@@ -72,10 +72,10 @@
       "type": "retailer",
       "merchantGroup": "pickleballsuperstore-au",
       "totalGear": 635,
-      "inStockGear": 298,
+      "inStockGear": 297,
       "participatesInComparisons": 107,
       "uniqueComparisonsEnabled": 45,
-      "bestPriceCount": 26
+      "bestPriceCount": 27
     },
     {
       "storeId": "pickleballpaddlescanada",
@@ -138,21 +138,6 @@
       "bestPriceCount": 27
     },
     {
-      "storeId": "pickleballdepot-ca",
-      "name": "Pickleball Depot Canada",
-      "domain": "pickleballdepot.ca",
-      "country": "CA",
-      "zone": "ca",
-      "currency": "CAD",
-      "type": "retailer",
-      "merchantGroup": "pickleballdepot-ca",
-      "totalGear": 149,
-      "inStockGear": 135,
-      "participatesInComparisons": 61,
-      "uniqueComparisonsEnabled": 19,
-      "bestPriceCount": 26
-    },
-    {
       "storeId": "pickld-au",
       "name": "Pickld Australia",
       "domain": "pickld.com.au",
@@ -162,9 +147,9 @@
       "type": "retailer",
       "merchantGroup": "pickld-au",
       "totalGear": 130,
-      "inStockGear": 120,
-      "participatesInComparisons": 60,
-      "uniqueComparisonsEnabled": 23,
+      "inStockGear": 119,
+      "participatesInComparisons": 59,
+      "uniqueComparisonsEnabled": 22,
       "bestPriceCount": 43
     },
     {
@@ -179,7 +164,7 @@
       "totalGear": 151,
       "inStockGear": 82,
       "participatesInComparisons": 58,
-      "uniqueComparisonsEnabled": 13,
+      "uniqueComparisonsEnabled": 14,
       "bestPriceCount": 6
     },
     {
@@ -241,6 +226,21 @@
       "participatesInComparisons": 50,
       "uniqueComparisonsEnabled": 19,
       "bestPriceCount": 15
+    },
+    {
+      "storeId": "pickleballdepot-ca",
+      "name": "Pickleball Depot Canada",
+      "domain": "pickleballdepot.ca",
+      "country": "CA",
+      "zone": "ca",
+      "currency": "CAD",
+      "type": "retailer",
+      "merchantGroup": "pickleballdepot-ca",
+      "totalGear": 140,
+      "inStockGear": 121,
+      "participatesInComparisons": 47,
+      "uniqueComparisonsEnabled": 19,
+      "bestPriceCount": 20
     },
     {
       "storeId": "thepickleballstore-uk",
@@ -344,7 +344,7 @@
       "totalGear": 112,
       "inStockGear": 78,
       "participatesInComparisons": 38,
-      "uniqueComparisonsEnabled": 6,
+      "uniqueComparisonsEnabled": 9,
       "bestPriceCount": 19
     },
     {
@@ -389,7 +389,7 @@
       "totalGear": 50,
       "inStockGear": 30,
       "participatesInComparisons": 25,
-      "uniqueComparisonsEnabled": 5,
+      "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 7
     },
     {
@@ -432,7 +432,7 @@
       "type": "brand",
       "merchantGroup": "joola-official",
       "totalGear": 81,
-      "inStockGear": 62,
+      "inStockGear": 61,
       "participatesInComparisons": 21,
       "uniqueComparisonsEnabled": 5,
       "bestPriceCount": 14
@@ -463,9 +463,9 @@
       "merchantGroup": "squashdirect-au",
       "totalGear": 45,
       "inStockGear": 45,
-      "participatesInComparisons": 17,
-      "uniqueComparisonsEnabled": 5,
-      "bestPriceCount": 9
+      "participatesInComparisons": 18,
+      "uniqueComparisonsEnabled": 7,
+      "bestPriceCount": 10
     },
     {
       "storeId": "honolulu",
@@ -633,6 +633,21 @@
       "bestPriceCount": 5
     },
     {
+      "storeId": "racketworld-uk",
+      "name": "Racketworld UK",
+      "domain": "racketworld.co.uk",
+      "country": "GB",
+      "zone": "uk",
+      "currency": "GBP",
+      "type": "retailer",
+      "merchantGroup": "racketworld-uk",
+      "totalGear": 30,
+      "inStockGear": 30,
+      "participatesInComparisons": 11,
+      "uniqueComparisonsEnabled": 6,
+      "bestPriceCount": 4
+    },
+    {
       "storeId": "paddletek",
       "name": "Paddletek Official",
       "domain": "paddletek.com",
@@ -661,21 +676,6 @@
       "participatesInComparisons": 10,
       "uniqueComparisonsEnabled": 7,
       "bestPriceCount": 7
-    },
-    {
-      "storeId": "racketworld-uk",
-      "name": "Racketworld UK",
-      "domain": "racketworld.co.uk",
-      "country": "GB",
-      "zone": "uk",
-      "currency": "GBP",
-      "type": "retailer",
-      "merchantGroup": "racketworld-uk",
-      "totalGear": 30,
-      "inStockGear": 30,
-      "participatesInComparisons": 10,
-      "uniqueComparisonsEnabled": 5,
-      "bestPriceCount": 4
     },
     {
       "storeId": "joola-es",
