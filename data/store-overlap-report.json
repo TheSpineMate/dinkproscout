@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:34:16.319Z",
+  "generatedAt": "2026-12-26T04:49:26.843Z",
   "totalComparedProducts": 603,
   "stores": [
     {
@@ -11,11 +11,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "racquetguys-ca",
-      "totalGear": 247,
-      "inStockGear": 228,
-      "participatesInComparisons": 123,
-      "uniqueComparisonsEnabled": 54,
-      "bestPriceCount": 66
+      "totalGear": 248,
+      "inStockGear": 229,
+      "participatesInComparisons": 124,
+      "uniqueComparisonsEnabled": 55,
+      "bestPriceCount": 68
     },
     {
       "storeId": "pickleballpaddlesus",
@@ -43,8 +43,8 @@
       "merchantGroup": "pickleballexpress",
       "totalGear": 814,
       "inStockGear": 814,
-      "participatesInComparisons": 114,
-      "uniqueComparisonsEnabled": 60,
+      "participatesInComparisons": 113,
+      "uniqueComparisonsEnabled": 59,
       "bestPriceCount": 44
     },
     {
@@ -60,7 +60,7 @@
       "inStockGear": 209,
       "participatesInComparisons": 111,
       "uniqueComparisonsEnabled": 37,
-      "bestPriceCount": 43
+      "bestPriceCount": 42
     },
     {
       "storeId": "pickleballsuperstore-au",
@@ -72,7 +72,7 @@
       "type": "retailer",
       "merchantGroup": "pickleballsuperstore-au",
       "totalGear": 635,
-      "inStockGear": 299,
+      "inStockGear": 298,
       "participatesInComparisons": 107,
       "uniqueComparisonsEnabled": 45,
       "bestPriceCount": 26
@@ -133,8 +133,8 @@
       "merchantGroup": "hisports-ca",
       "totalGear": 150,
       "inStockGear": 80,
-      "participatesInComparisons": 64,
-      "uniqueComparisonsEnabled": 11,
+      "participatesInComparisons": 65,
+      "uniqueComparisonsEnabled": 12,
       "bestPriceCount": 27
     },
     {
@@ -162,10 +162,10 @@
       "type": "retailer",
       "merchantGroup": "pickld-au",
       "totalGear": 130,
-      "inStockGear": 121,
+      "inStockGear": 120,
       "participatesInComparisons": 60,
       "uniqueComparisonsEnabled": 23,
-      "bestPriceCount": 39
+      "bestPriceCount": 43
     },
     {
       "storeId": "prairiepickleball",
@@ -240,7 +240,7 @@
       "inStockGear": 118,
       "participatesInComparisons": 50,
       "uniqueComparisonsEnabled": 19,
-      "bestPriceCount": 16
+      "bestPriceCount": 15
     },
     {
       "storeId": "thepickleballstore-uk",
@@ -432,7 +432,7 @@
       "type": "brand",
       "merchantGroup": "joola-official",
       "totalGear": 81,
-      "inStockGear": 63,
+      "inStockGear": 62,
       "participatesInComparisons": 21,
       "uniqueComparisonsEnabled": 5,
       "bestPriceCount": 14
@@ -446,11 +446,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "controlthet-ca",
-      "totalGear": 67,
-      "inStockGear": 34,
-      "participatesInComparisons": 19,
-      "uniqueComparisonsEnabled": 6,
-      "bestPriceCount": 17
+      "totalGear": 60,
+      "inStockGear": 33,
+      "participatesInComparisons": 18,
+      "uniqueComparisonsEnabled": 5,
+      "bestPriceCount": 16
     },
     {
       "storeId": "squashdirect-au",
@@ -630,7 +630,7 @@
       "inStockGear": 31,
       "participatesInComparisons": 11,
       "uniqueComparisonsEnabled": 3,
-      "bestPriceCount": 4
+      "bestPriceCount": 5
     },
     {
       "storeId": "paddletek",
@@ -720,7 +720,7 @@
       "inStockGear": 99,
       "participatesInComparisons": 9,
       "uniqueComparisonsEnabled": 2,
-      "bestPriceCount": 5
+      "bestPriceCount": 2
     },
     {
       "storeId": "luzz",
