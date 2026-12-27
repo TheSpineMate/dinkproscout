@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T16:49:26.694Z",
-  "totalComparedProducts": 603,
+  "generatedAt": "2026-12-27T20:59:50.282Z",
+  "totalComparedProducts": 604,
   "stores": [
     {
       "storeId": "racquetguys-ca",
@@ -11,8 +11,8 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "racquetguys-ca",
-      "totalGear": 236,
-      "inStockGear": 225,
+      "totalGear": 239,
+      "inStockGear": 226,
       "participatesInComparisons": 124,
       "uniqueComparisonsEnabled": 56,
       "bestPriceCount": 69
@@ -30,7 +30,7 @@
       "inStockGear": 188,
       "participatesInComparisons": 115,
       "uniqueComparisonsEnabled": 33,
-      "bestPriceCount": 33
+      "bestPriceCount": 34
     },
     {
       "storeId": "pickleballexpress",
@@ -87,10 +87,10 @@
       "type": "retailer",
       "merchantGroup": "pickleballpaddles-group",
       "totalGear": 212,
-      "inStockGear": 181,
-      "participatesInComparisons": 102,
+      "inStockGear": 180,
+      "participatesInComparisons": 101,
       "uniqueComparisonsEnabled": 34,
-      "bestPriceCount": 37
+      "bestPriceCount": 36
     },
     {
       "storeId": "pickleballzon",
@@ -102,7 +102,7 @@
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
       "totalGear": 450,
-      "inStockGear": 274,
+      "inStockGear": 272,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 22,
       "bestPriceCount": 29
@@ -207,7 +207,7 @@
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
       "totalGear": 263,
-      "inStockGear": 133,
+      "inStockGear": 132,
       "participatesInComparisons": 52,
       "uniqueComparisonsEnabled": 16,
       "bestPriceCount": 22
@@ -267,10 +267,10 @@
       "type": "retailer",
       "merchantGroup": "racketsandrunners-ca",
       "totalGear": 244,
-      "inStockGear": 94,
-      "participatesInComparisons": 40,
-      "uniqueComparisonsEnabled": 21,
-      "bestPriceCount": 15
+      "inStockGear": 95,
+      "participatesInComparisons": 41,
+      "uniqueComparisonsEnabled": 22,
+      "bestPriceCount": 17
     },
     {
       "storeId": "pickleballstuff-nz",
@@ -342,10 +342,10 @@
       "type": "retailer",
       "merchantGroup": "merchantoftennis-ca",
       "totalGear": 76,
-      "inStockGear": 66,
-      "participatesInComparisons": 37,
+      "inStockGear": 65,
+      "participatesInComparisons": 36,
       "uniqueComparisonsEnabled": 11,
-      "bestPriceCount": 27
+      "bestPriceCount": 26
     },
     {
       "storeId": "pickleballchalet",
@@ -372,7 +372,7 @@
       "type": "retailer",
       "merchantGroup": "courtsidepickleball",
       "totalGear": 241,
-      "inStockGear": 44,
+      "inStockGear": 43,
       "participatesInComparisons": 29,
       "uniqueComparisonsEnabled": 4,
       "bestPriceCount": 3
@@ -555,7 +555,7 @@
       "inStockGear": 15,
       "participatesInComparisons": 13,
       "uniqueComparisonsEnabled": 10,
-      "bestPriceCount": 5
+      "bestPriceCount": 6
     },
     {
       "storeId": "joola-de",
@@ -918,6 +918,21 @@
       "bestPriceCount": 1
     },
     {
+      "storeId": "breadandbutter",
+      "name": "Bread & Butter Pickleball",
+      "domain": "bnbpickleball.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "brand",
+      "merchantGroup": "breadandbutter",
+      "totalGear": 20,
+      "inStockGear": 10,
+      "participatesInComparisons": 4,
+      "uniqueComparisonsEnabled": 1,
+      "bestPriceCount": 0
+    },
+    {
       "storeId": "spartus",
       "name": "Spartus Official",
       "domain": "gospartus.com",
@@ -961,21 +976,6 @@
       "participatesInComparisons": 3,
       "uniqueComparisonsEnabled": 3,
       "bestPriceCount": 1
-    },
-    {
-      "storeId": "breadandbutter",
-      "name": "Bread & Butter Pickleball",
-      "domain": "bnbpickleball.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "brand",
-      "merchantGroup": "breadandbutter",
-      "totalGear": 20,
-      "inStockGear": 10,
-      "participatesInComparisons": 3,
-      "uniqueComparisonsEnabled": 0,
-      "bestPriceCount": 0
     },
     {
       "storeId": "paceshop-nl",
