@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:26:59.108Z",
+  "generatedAt": "2026-12-27T16:49:26.694Z",
   "totalComparedProducts": 603,
   "stores": [
     {
@@ -11,8 +11,8 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "racquetguys-ca",
-      "totalGear": 237,
-      "inStockGear": 226,
+      "totalGear": 236,
+      "inStockGear": 225,
       "participatesInComparisons": 124,
       "uniqueComparisonsEnabled": 56,
       "bestPriceCount": 69
