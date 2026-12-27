@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-27T04:49:30.094Z",
+  "updatedAt": "2026-12-27T11:26:59.860Z",
   "products": {
     "selkirk-omni-elongated-pickleball-paddle": [
       {
@@ -32872,6 +32872,10 @@
       {
         "d": "2026-12-26",
         "p": 118.32
+      },
+      {
+        "d": "2026-12-27",
+        "p": 118.32
       }
     ],
     "adidas-adipower-ctrl-3-pickleball-paddle": [
@@ -32909,6 +32913,10 @@
       },
       {
         "d": "2026-12-26",
+        "p": 104.39
+      },
+      {
+        "d": "2026-12-27",
         "p": 104.39
       }
     ],
@@ -102551,7 +102559,7 @@
       },
       {
         "d": "2026-12-27",
-        "p": 93.75
+        "p": 125
       }
     ],
     "nike-juniors-lite-2-metallic-pickleball-shoes": [
@@ -102635,7 +102643,7 @@
       },
       {
         "d": "2026-12-27",
-        "p": 60
+        "p": 80
       }
     ],
     "nike-juniors-vapor-x-pickleball-shoes": [
@@ -102719,7 +102727,7 @@
       },
       {
         "d": "2026-12-27",
-        "p": 60
+        "p": 80
       }
     ],
     "nike-lite-4-tennis-light-womens-pickleball-shoes": [
@@ -102803,7 +102811,7 @@
       },
       {
         "d": "2026-12-27",
-        "p": 60
+        "p": 80
       }
     ],
     "nike-rafa-zoom-vapor-cage-4-metallic-mens-pickleball-shoes": [
@@ -103103,7 +103111,7 @@
       },
       {
         "d": "2026-12-27",
-        "p": 67.5
+        "p": 90
       }
     ],
     "nike-vapor-lite-3-womens-pickleball-shoes": [
@@ -103145,7 +103153,7 @@
       },
       {
         "d": "2026-12-27",
-        "p": 67.5
+        "p": 90
       }
     ],
     "nike-zoom-challenge-womens-pickleball-shoes": [
@@ -103523,7 +103531,7 @@
       },
       {
         "d": "2026-12-27",
-        "p": 135
+        "p": 180
       }
     ],
     "nike-zoom-vapor-12-womens-pickleball-shoes": [
@@ -103565,7 +103573,7 @@
       },
       {
         "d": "2026-12-27",
-        "p": 135
+        "p": 180
       }
     ],
     "nike-zoom-vapor-cage-4-mens-pickleball-shoes": [
@@ -103691,7 +103699,7 @@
       },
       {
         "d": "2026-12-27",
-        "p": 101.25
+        "p": 135
       }
     ],
     "nike-zoom-vapor-pro-3-womens-pickleball-shoes": [
@@ -103733,7 +103741,7 @@
       },
       {
         "d": "2026-12-27",
-        "p": 101.25
+        "p": 135
       }
     ],
     "ninja-pickleball-club-ninja-assassin-patened-weave-technology-kevlar-pickleball-paddle": [
