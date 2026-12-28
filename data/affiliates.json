@@ -127,12 +127,12 @@
   },
   {
     "storeId": "vaticpro",
-    "program": "",
-    "signupUrl": "",
-    "commission": "",
+    "program": "UpPromote",
+    "signupUrl": "https://af.uppromote.com/vatic-pro/register",
+    "commission": "$10/paddle",
     "cookieDays": 30,
-    "status": "pending",
-    "linkTemplate": ""
+    "status": "active",
+    "linkTemplate": "{url}?sca_ref=13035351.2Z8spFaumS"
   },
   {
     "storeId": "11six24",
