@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T04:49:43.259Z",
-  "totalComparedProducts": 604,
+  "generatedAt": "2026-12-28T13:40:43.580Z",
+  "totalComparedProducts": 601,
   "stores": [
     {
       "storeId": "racquetguys-ca",
@@ -57,9 +57,9 @@
       "type": "retailer",
       "merchantGroup": "pickleballsuperstore-ca",
       "totalGear": 215,
-      "inStockGear": 208,
-      "participatesInComparisons": 110,
-      "uniqueComparisonsEnabled": 36,
+      "inStockGear": 207,
+      "participatesInComparisons": 109,
+      "uniqueComparisonsEnabled": 35,
       "bestPriceCount": 41
     },
     {
@@ -72,9 +72,9 @@
       "type": "retailer",
       "merchantGroup": "pickleballsuperstore-au",
       "totalGear": 635,
-      "inStockGear": 295,
-      "participatesInComparisons": 107,
-      "uniqueComparisonsEnabled": 46,
+      "inStockGear": 294,
+      "participatesInComparisons": 106,
+      "uniqueComparisonsEnabled": 45,
       "bestPriceCount": 25
     },
     {
@@ -165,7 +165,7 @@
       "inStockGear": 119,
       "participatesInComparisons": 60,
       "uniqueComparisonsEnabled": 23,
-      "bestPriceCount": 45
+      "bestPriceCount": 41
     },
     {
       "storeId": "prairiepickleball",
@@ -240,7 +240,7 @@
       "inStockGear": 118,
       "participatesInComparisons": 50,
       "uniqueComparisonsEnabled": 19,
-      "bestPriceCount": 15
+      "bestPriceCount": 19
     },
     {
       "storeId": "thepickleballstore-uk",
@@ -267,10 +267,10 @@
       "type": "retailer",
       "merchantGroup": "racketsandrunners-ca",
       "totalGear": 244,
-      "inStockGear": 95,
-      "participatesInComparisons": 41,
-      "uniqueComparisonsEnabled": 22,
-      "bestPriceCount": 17
+      "inStockGear": 94,
+      "participatesInComparisons": 40,
+      "uniqueComparisonsEnabled": 21,
+      "bestPriceCount": 16
     },
     {
       "storeId": "pickleballstuff-nz",
@@ -288,21 +288,6 @@
       "bestPriceCount": 15
     },
     {
-      "storeId": "pdhsports-uk",
-      "name": "PDHSports UK",
-      "domain": "pdhsports.com",
-      "country": "GB",
-      "zone": "uk",
-      "currency": "GBP",
-      "type": "retailer",
-      "merchantGroup": "pdhsports-uk",
-      "totalGear": 90,
-      "inStockGear": 83,
-      "participatesInComparisons": 40,
-      "uniqueComparisonsEnabled": 16,
-      "bestPriceCount": 8
-    },
-    {
       "storeId": "lovepickle-uk",
       "name": "Love Pickle UK",
       "domain": "lovepickle.store",
@@ -316,6 +301,21 @@
       "participatesInComparisons": 40,
       "uniqueComparisonsEnabled": 15,
       "bestPriceCount": 0
+    },
+    {
+      "storeId": "pdhsports-uk",
+      "name": "PDHSports UK",
+      "domain": "pdhsports.com",
+      "country": "GB",
+      "zone": "uk",
+      "currency": "GBP",
+      "type": "retailer",
+      "merchantGroup": "pdhsports-uk",
+      "totalGear": 90,
+      "inStockGear": 82,
+      "participatesInComparisons": 39,
+      "uniqueComparisonsEnabled": 15,
+      "bestPriceCount": 7
     },
     {
       "storeId": "joola-us",
@@ -918,21 +918,6 @@
       "bestPriceCount": 1
     },
     {
-      "storeId": "breadandbutter",
-      "name": "Bread & Butter Pickleball",
-      "domain": "bnbpickleball.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "brand",
-      "merchantGroup": "breadandbutter",
-      "totalGear": 20,
-      "inStockGear": 10,
-      "participatesInComparisons": 4,
-      "uniqueComparisonsEnabled": 1,
-      "bestPriceCount": 0
-    },
-    {
       "storeId": "spartus",
       "name": "Spartus Official",
       "domain": "gospartus.com",
@@ -978,6 +963,21 @@
       "bestPriceCount": 1
     },
     {
+      "storeId": "breadandbutter",
+      "name": "Bread & Butter Pickleball",
+      "domain": "bnbpickleball.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "brand",
+      "merchantGroup": "breadandbutter",
+      "totalGear": 20,
+      "inStockGear": 10,
+      "participatesInComparisons": 3,
+      "uniqueComparisonsEnabled": 0,
+      "bestPriceCount": 0
+    },
+    {
       "storeId": "paceshop-nl",
       "name": "Pace Shop Europe",
       "domain": "pace-shop.nl",
@@ -1008,21 +1008,6 @@
       "bestPriceCount": 0
     },
     {
-      "storeId": "vaticpro",
-      "name": "Vatic Pro Official",
-      "domain": "vaticpro.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "brand",
-      "merchantGroup": "vaticpro",
-      "totalGear": 18,
-      "inStockGear": 17,
-      "participatesInComparisons": 2,
-      "uniqueComparisonsEnabled": 2,
-      "bestPriceCount": 2
-    },
-    {
       "storeId": "wilson-us",
       "name": "Wilson Official USA",
       "domain": "www.wilson.com",
@@ -1035,6 +1020,21 @@
       "inStockGear": 2,
       "participatesInComparisons": 2,
       "uniqueComparisonsEnabled": 0,
+      "bestPriceCount": 1
+    },
+    {
+      "storeId": "vaticpro",
+      "name": "Vatic Pro Official",
+      "domain": "vaticpro.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "brand",
+      "merchantGroup": "vaticpro",
+      "totalGear": 18,
+      "inStockGear": 17,
+      "participatesInComparisons": 1,
+      "uniqueComparisonsEnabled": 1,
       "bestPriceCount": 1
     }
   ]
