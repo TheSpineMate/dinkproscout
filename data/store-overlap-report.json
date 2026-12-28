@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T13:40:43.580Z",
+  "generatedAt": "2026-12-28T16:49:35.340Z",
   "totalComparedProducts": 601,
   "stores": [
     {
@@ -41,8 +41,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "pickleballexpress",
-      "totalGear": 811,
-      "inStockGear": 811,
+      "totalGear": 810,
+      "inStockGear": 810,
       "participatesInComparisons": 113,
       "uniqueComparisonsEnabled": 59,
       "bestPriceCount": 44
@@ -102,7 +102,7 @@
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
       "totalGear": 450,
-      "inStockGear": 272,
+      "inStockGear": 271,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 22,
       "bestPriceCount": 29
@@ -207,7 +207,7 @@
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
       "totalGear": 263,
-      "inStockGear": 132,
+      "inStockGear": 131,
       "participatesInComparisons": 52,
       "uniqueComparisonsEnabled": 16,
       "bestPriceCount": 22
@@ -807,7 +807,7 @@
       "type": "retailer",
       "merchantGroup": "mypickleball-au",
       "totalGear": 135,
-      "inStockGear": 89,
+      "inStockGear": 90,
       "participatesInComparisons": 7,
       "uniqueComparisonsEnabled": 3,
       "bestPriceCount": 3
