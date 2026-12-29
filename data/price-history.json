@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-29T16:49:39.431Z",
+  "updatedAt": "2026-12-29T22:24:48.545Z",
   "products": {
     "selkirk-omni-elongated-pickleball-paddle": [
       {
@@ -10949,7 +10949,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 57.51
+        "p": 64.42
       }
     ],
     "asics-gel-resolution-x-womens-pickleball-shoes": [
@@ -14949,7 +14949,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 186.62
+        "p": 187.89
       }
     ],
     "joola-perseus-heat-vision-16-pickleball-paddle": [
@@ -18899,7 +18899,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 59.06
+        "p": 115.36
       }
     ],
     "paddletek-honeyfoam-reserve-14mm-pickleball-paddle": [
@@ -21449,7 +21449,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 165
+        "p": 136.25
       }
     ],
     "joola-agassi-champion-ss25-12mm-pickleball-paddle": [
@@ -108453,7 +108453,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 199.4
+        "p": 200.68
       }
     ],
     "lovepickle-store-c45-hybrid-14mm-pickleball-paddle": [
@@ -108653,7 +108653,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 166.16
+        "p": 167.44
       }
     ],
     "lovepickle-store-fs-tour-dynasty-14mm-pickleball-paddle": [
@@ -108703,7 +108703,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 166.16
+        "p": 167.44
       }
     ],
     "lovepickle-store-fs-tour-dynasty-16mm-pickleball-paddle": [
@@ -108753,7 +108753,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 166.16
+        "p": 167.44
       }
     ],
     "lovepickle-store-love-pickle-ace-pickleball-paddle": [
@@ -109253,7 +109253,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 245.41
+        "p": 246.69
       }
     ],
     "lovepickle-store-parris-todd-c45-13-25mm-lilac-pickleball-paddle": [
@@ -109403,7 +109403,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 245.41
+        "p": 246.69
       }
     ],
     "lovepickle-store-sahra-dennehy-signature-limited-pickleball-paddle": [
@@ -139485,7 +139485,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 378.34
+        "p": 379.62
       }
     ],
     "selkirk-boomstik-st-blue-pickleball-paddle": [
@@ -139535,7 +139535,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 356.61
+        "p": 357.89
       }
     ],
     "selkirk-boomstik-st-canada-elongated-pickleball-paddle": [
@@ -139761,7 +139761,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 378.34
+        "p": 379.62
       }
     ],
     "selkirk-boomstik-st-widebody-black-red-pickleball-paddle": [
@@ -144453,7 +144453,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 186.62
+        "p": 187.89
       }
     ],
     "six-zero-coral-pro-dual-elongated-pickleball-paddle": [
@@ -164502,6 +164502,18 @@
       {
         "d": "2026-12-29",
         "p": 76.97
+      }
+    ],
+    "asics-gel-resolution-x-digital-sakura-mens-pickleball-shoes": [
+      {
+        "d": "2026-12-29",
+        "p": 109.95
+      }
+    ],
+    "skechers-viper-baseline-bully-2-0-mens-pickleball-shoes": [
+      {
+        "d": "2026-12-29",
+        "p": 154.99
       }
     ]
   }
