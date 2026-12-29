@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:02:00.022Z",
+  "generatedAt": "2026-12-29T16:49:38.940Z",
   "totalComparedProducts": 601,
   "stores": [
     {
@@ -15,7 +15,7 @@
       "inStockGear": 226,
       "participatesInComparisons": 124,
       "uniqueComparisonsEnabled": 56,
-      "bestPriceCount": 69
+      "bestPriceCount": 71
     },
     {
       "storeId": "pickleballpaddlesus",
@@ -30,7 +30,7 @@
       "inStockGear": 188,
       "participatesInComparisons": 115,
       "uniqueComparisonsEnabled": 33,
-      "bestPriceCount": 32
+      "bestPriceCount": 30
     },
     {
       "storeId": "pickleballexpress",
@@ -41,8 +41,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "pickleballexpress",
-      "totalGear": 809,
-      "inStockGear": 809,
+      "totalGear": 810,
+      "inStockGear": 810,
       "participatesInComparisons": 113,
       "uniqueComparisonsEnabled": 59,
       "bestPriceCount": 44
@@ -60,7 +60,7 @@
       "inStockGear": 206,
       "participatesInComparisons": 109,
       "uniqueComparisonsEnabled": 35,
-      "bestPriceCount": 41
+      "bestPriceCount": 43
     },
     {
       "storeId": "pickleballsuperstore-au",
@@ -90,7 +90,7 @@
       "inStockGear": 180,
       "participatesInComparisons": 101,
       "uniqueComparisonsEnabled": 34,
-      "bestPriceCount": 35
+      "bestPriceCount": 34
     },
     {
       "storeId": "pickleballzon",
@@ -101,7 +101,7 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
-      "totalGear": 449,
+      "totalGear": 448,
       "inStockGear": 270,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 22,
@@ -165,7 +165,7 @@
       "inStockGear": 119,
       "participatesInComparisons": 60,
       "uniqueComparisonsEnabled": 23,
-      "bestPriceCount": 41
+      "bestPriceCount": 40
     },
     {
       "storeId": "prairiepickleball",
@@ -206,7 +206,7 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
-      "totalGear": 263,
+      "totalGear": 262,
       "inStockGear": 130,
       "participatesInComparisons": 52,
       "uniqueComparisonsEnabled": 16,
@@ -240,7 +240,7 @@
       "inStockGear": 118,
       "participatesInComparisons": 50,
       "uniqueComparisonsEnabled": 19,
-      "bestPriceCount": 19
+      "bestPriceCount": 18
     },
     {
       "storeId": "thepickleballstore-uk",
@@ -258,21 +258,6 @@
       "bestPriceCount": 6
     },
     {
-      "storeId": "racketsandrunners-ca",
-      "name": "Rackets & Runners Canada",
-      "domain": "racketsandrunners.ca",
-      "country": "CA",
-      "zone": "ca",
-      "currency": "CAD",
-      "type": "retailer",
-      "merchantGroup": "racketsandrunners-ca",
-      "totalGear": 244,
-      "inStockGear": 92,
-      "participatesInComparisons": 40,
-      "uniqueComparisonsEnabled": 21,
-      "bestPriceCount": 16
-    },
-    {
       "storeId": "pickleballstuff-nz",
       "name": "Pickleball Stuff NZ",
       "domain": "pickleballstuffnz.co.nz",
@@ -285,7 +270,22 @@
       "inStockGear": 59,
       "participatesInComparisons": 40,
       "uniqueComparisonsEnabled": 15,
-      "bestPriceCount": 15
+      "bestPriceCount": 16
+    },
+    {
+      "storeId": "racketsandrunners-ca",
+      "name": "Rackets & Runners Canada",
+      "domain": "racketsandrunners.ca",
+      "country": "CA",
+      "zone": "ca",
+      "currency": "CAD",
+      "type": "retailer",
+      "merchantGroup": "racketsandrunners-ca",
+      "totalGear": 244,
+      "inStockGear": 92,
+      "participatesInComparisons": 40,
+      "uniqueComparisonsEnabled": 21,
+      "bestPriceCount": 14
     },
     {
       "storeId": "lovepickle-uk",
@@ -311,7 +311,7 @@
       "currency": "GBP",
       "type": "retailer",
       "merchantGroup": "pdhsports-uk",
-      "totalGear": 90,
+      "totalGear": 91,
       "inStockGear": 82,
       "participatesInComparisons": 39,
       "uniqueComparisonsEnabled": 15,
@@ -327,7 +327,7 @@
       "type": "brand",
       "merchantGroup": "joola-official",
       "totalGear": 112,
-      "inStockGear": 80,
+      "inStockGear": 79,
       "participatesInComparisons": 38,
       "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 20
@@ -480,7 +480,7 @@
       "inStockGear": 32,
       "participatesInComparisons": 16,
       "uniqueComparisonsEnabled": 7,
-      "bestPriceCount": 10
+      "bestPriceCount": 9
     },
     {
       "storeId": "sixzero-ca",
@@ -540,7 +540,7 @@
       "inStockGear": 125,
       "participatesInComparisons": 13,
       "uniqueComparisonsEnabled": 8,
-      "bestPriceCount": 6
+      "bestPriceCount": 7
     },
     {
       "storeId": "ronbus",
@@ -596,8 +596,8 @@
       "currency": "USD",
       "type": "brand",
       "merchantGroup": "diadem-official",
-      "totalGear": 37,
-      "inStockGear": 35,
+      "totalGear": 35,
+      "inStockGear": 33,
       "participatesInComparisons": 12,
       "uniqueComparisonsEnabled": 4,
       "bestPriceCount": 3
@@ -612,7 +612,7 @@
       "type": "brand",
       "merchantGroup": "crbn",
       "totalGear": 32,
-      "inStockGear": 15,
+      "inStockGear": 14,
       "participatesInComparisons": 12,
       "uniqueComparisonsEnabled": 3,
       "bestPriceCount": 0
@@ -888,21 +888,6 @@
       "bestPriceCount": 1
     },
     {
-      "storeId": "pickleballmania-au",
-      "name": "Pickleball Mania Australia",
-      "domain": "pickleballmania.com.au",
-      "country": "AU",
-      "zone": "au",
-      "currency": "AUD",
-      "type": "retailer",
-      "merchantGroup": "pickleballmania-au",
-      "totalGear": 56,
-      "inStockGear": 39,
-      "participatesInComparisons": 4,
-      "uniqueComparisonsEnabled": 2,
-      "bestPriceCount": 2
-    },
-    {
       "storeId": "gearbox",
       "name": "Gearbox Sports Official",
       "domain": "gearboxsports.com",
@@ -915,6 +900,21 @@
       "inStockGear": 30,
       "participatesInComparisons": 4,
       "uniqueComparisonsEnabled": 3,
+      "bestPriceCount": 1
+    },
+    {
+      "storeId": "pickleballmania-au",
+      "name": "Pickleball Mania Australia",
+      "domain": "pickleballmania.com.au",
+      "country": "AU",
+      "zone": "au",
+      "currency": "AUD",
+      "type": "retailer",
+      "merchantGroup": "pickleballmania-au",
+      "totalGear": 56,
+      "inStockGear": 39,
+      "participatesInComparisons": 4,
+      "uniqueComparisonsEnabled": 2,
       "bestPriceCount": 1
     },
     {
