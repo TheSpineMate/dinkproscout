@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T05:29:45.605Z",
+  "generatedAt": "2026-12-29T13:02:00.022Z",
   "totalComparedProducts": 601,
   "stores": [
     {
@@ -41,8 +41,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "pickleballexpress",
-      "totalGear": 810,
-      "inStockGear": 810,
+      "totalGear": 809,
+      "inStockGear": 809,
       "participatesInComparisons": 113,
       "uniqueComparisonsEnabled": 59,
       "bestPriceCount": 44
@@ -135,7 +135,7 @@
       "inStockGear": 78,
       "participatesInComparisons": 63,
       "uniqueComparisonsEnabled": 12,
-      "bestPriceCount": 26
+      "bestPriceCount": 25
     },
     {
       "storeId": "pickleballdepot-ca",
@@ -327,10 +327,10 @@
       "type": "brand",
       "merchantGroup": "joola-official",
       "totalGear": 112,
-      "inStockGear": 78,
+      "inStockGear": 80,
       "participatesInComparisons": 38,
       "uniqueComparisonsEnabled": 6,
-      "bestPriceCount": 19
+      "bestPriceCount": 20
     },
     {
       "storeId": "merchantoftennis-ca",
@@ -342,7 +342,7 @@
       "type": "retailer",
       "merchantGroup": "merchantoftennis-ca",
       "totalGear": 75,
-      "inStockGear": 65,
+      "inStockGear": 64,
       "participatesInComparisons": 36,
       "uniqueComparisonsEnabled": 11,
       "bestPriceCount": 26
@@ -612,7 +612,7 @@
       "type": "brand",
       "merchantGroup": "crbn",
       "totalGear": 32,
-      "inStockGear": 14,
+      "inStockGear": 15,
       "participatesInComparisons": 12,
       "uniqueComparisonsEnabled": 3,
       "bestPriceCount": 0
@@ -896,8 +896,8 @@
       "currency": "AUD",
       "type": "retailer",
       "merchantGroup": "pickleballmania-au",
-      "totalGear": 57,
-      "inStockGear": 40,
+      "totalGear": 56,
+      "inStockGear": 39,
       "participatesInComparisons": 4,
       "uniqueComparisonsEnabled": 2,
       "bestPriceCount": 2
