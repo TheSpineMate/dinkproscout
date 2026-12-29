@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:49:35.340Z",
+  "generatedAt": "2026-12-29T00:48:50.464Z",
   "totalComparedProducts": 601,
   "stores": [
     {
@@ -11,7 +11,7 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "racquetguys-ca",
-      "totalGear": 239,
+      "totalGear": 237,
       "inStockGear": 226,
       "participatesInComparisons": 124,
       "uniqueComparisonsEnabled": 56,
@@ -57,7 +57,7 @@
       "type": "retailer",
       "merchantGroup": "pickleballsuperstore-ca",
       "totalGear": 215,
-      "inStockGear": 207,
+      "inStockGear": 206,
       "participatesInComparisons": 109,
       "uniqueComparisonsEnabled": 35,
       "bestPriceCount": 41
@@ -101,7 +101,7 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
-      "totalGear": 450,
+      "totalGear": 449,
       "inStockGear": 271,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 22,
@@ -252,8 +252,8 @@
       "type": "retailer",
       "merchantGroup": "thepickleballstore-uk",
       "totalGear": 125,
-      "inStockGear": 72,
-      "participatesInComparisons": 44,
+      "inStockGear": 70,
+      "participatesInComparisons": 42,
       "uniqueComparisonsEnabled": 11,
       "bestPriceCount": 6
     },
@@ -267,7 +267,7 @@
       "type": "retailer",
       "merchantGroup": "racketsandrunners-ca",
       "totalGear": 244,
-      "inStockGear": 94,
+      "inStockGear": 93,
       "participatesInComparisons": 40,
       "uniqueComparisonsEnabled": 21,
       "bestPriceCount": 16
@@ -296,8 +296,8 @@
       "currency": "GBP",
       "type": "retailer",
       "merchantGroup": "lovepickle-group",
-      "totalGear": 119,
-      "inStockGear": 114,
+      "totalGear": 120,
+      "inStockGear": 115,
       "participatesInComparisons": 40,
       "uniqueComparisonsEnabled": 15,
       "bestPriceCount": 0
@@ -341,7 +341,7 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "merchantoftennis-ca",
-      "totalGear": 76,
+      "totalGear": 75,
       "inStockGear": 65,
       "participatesInComparisons": 36,
       "uniqueComparisonsEnabled": 11,
@@ -417,7 +417,7 @@
       "type": "brand",
       "merchantGroup": "joola-official",
       "totalGear": 81,
-      "inStockGear": 59,
+      "inStockGear": 60,
       "participatesInComparisons": 21,
       "uniqueComparisonsEnabled": 5,
       "bestPriceCount": 14
