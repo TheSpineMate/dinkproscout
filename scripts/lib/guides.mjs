@@ -121,6 +121,7 @@ export function buildGuides(catalog, config) {
             </tbody>
           </table>
         </div>
+        <p class="guide-caption">Live catalog check: prices and availability verified twice daily across ${storeCount} specialist shops on ${config.siteName}.</p>
 
         <h2>2. Why 16mm Often Feels Easier Under Pressure</h2>
         <p>
@@ -194,6 +195,7 @@ export function buildGuides(catalog, config) {
             </tbody>
           </table>
         </div>
+        <p class="guide-caption">Live catalog check: prices and availability verified twice daily across ${storeCount} specialist shops on ${config.siteName}.</p>
 
         <h2>2. Surface Weaves Decoded: Raw T700 Carbon vs. Kevlar vs. Titanium</h2>
         <p>
@@ -272,6 +274,7 @@ export function buildGuides(catalog, config) {
             </tbody>
           </table>
         </div>
+        <p class="guide-caption">Live catalog check: prices and availability verified twice daily across ${storeCount} specialist shops on ${config.siteName}.</p>
 
         <h2>3. Never Fall for "From $69" Single-Size Traps</h2>
         <p>
