@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:48:50.464Z",
+  "generatedAt": "2026-12-29T05:29:45.605Z",
   "totalComparedProducts": 601,
   "stores": [
     {
@@ -102,7 +102,7 @@
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
       "totalGear": 449,
-      "inStockGear": 271,
+      "inStockGear": 270,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 22,
       "bestPriceCount": 29
@@ -119,7 +119,7 @@
       "totalGear": 100,
       "inStockGear": 100,
       "participatesInComparisons": 66,
-      "uniqueComparisonsEnabled": 23,
+      "uniqueComparisonsEnabled": 24,
       "bestPriceCount": 3
     },
     {
@@ -194,8 +194,8 @@
       "totalGear": 228,
       "inStockGear": 125,
       "participatesInComparisons": 57,
-      "uniqueComparisonsEnabled": 22,
-      "bestPriceCount": 12
+      "uniqueComparisonsEnabled": 23,
+      "bestPriceCount": 13
     },
     {
       "storeId": "tenniszon-ca",
@@ -207,7 +207,7 @@
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
       "totalGear": 263,
-      "inStockGear": 131,
+      "inStockGear": 130,
       "participatesInComparisons": 52,
       "uniqueComparisonsEnabled": 16,
       "bestPriceCount": 22
@@ -267,7 +267,7 @@
       "type": "retailer",
       "merchantGroup": "racketsandrunners-ca",
       "totalGear": 244,
-      "inStockGear": 93,
+      "inStockGear": 92,
       "participatesInComparisons": 40,
       "uniqueComparisonsEnabled": 21,
       "bestPriceCount": 16
@@ -432,10 +432,10 @@
       "type": "retailer",
       "merchantGroup": "iambeachtennis",
       "totalGear": 355,
-      "inStockGear": 75,
-      "participatesInComparisons": 21,
+      "inStockGear": 73,
+      "participatesInComparisons": 20,
       "uniqueComparisonsEnabled": 8,
-      "bestPriceCount": 13
+      "bestPriceCount": 12
     },
     {
       "storeId": "controlthet-ca",
@@ -716,8 +716,8 @@
       "currency": "USD",
       "type": "brand",
       "merchantGroup": "luzz",
-      "totalGear": 58,
-      "inStockGear": 53,
+      "totalGear": 61,
+      "inStockGear": 56,
       "participatesInComparisons": 9,
       "uniqueComparisonsEnabled": 3,
       "bestPriceCount": 1

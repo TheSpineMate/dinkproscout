@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-29T00:48:50.975Z",
+  "updatedAt": "2026-12-29T05:29:46.199Z",
   "products": {
     "selkirk-omni-elongated-pickleball-paddle": [
       {
@@ -8899,7 +8899,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 89.99
+        "p": 139.31
       }
     ],
     "k-swiss-hypercourt-express-2-womens-pickleball-shoes": [
@@ -14949,7 +14949,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 187.88
+        "p": 186.6
       }
     ],
     "joola-perseus-heat-vision-16-pickleball-paddle": [
@@ -108453,7 +108453,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 200.66
+        "p": 199.38
       }
     ],
     "lovepickle-store-c45-hybrid-14mm-pickleball-paddle": [
@@ -108653,7 +108653,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 167.43
+        "p": 166.15
       }
     ],
     "lovepickle-store-fs-tour-dynasty-14mm-pickleball-paddle": [
@@ -108703,7 +108703,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 167.43
+        "p": 166.15
       }
     ],
     "lovepickle-store-fs-tour-dynasty-16mm-pickleball-paddle": [
@@ -108753,7 +108753,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 167.43
+        "p": 166.15
       }
     ],
     "lovepickle-store-love-pickle-ace-pickleball-paddle": [
@@ -109353,7 +109353,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 219.83
+        "p": 218.56
       }
     ],
     "lovepickle-store-pro-nexx-16mm-pickleball-paddle": [
@@ -109453,7 +109453,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 219.83
+        "p": 218.56
       }
     ],
     "luft-classic-charcoal-orange-green-cream-pickleball-paddle": [
@@ -110045,7 +110045,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 109
+        "p": 114
       }
     ],
     "luzz-cannon-xpp-m1-16mm-pickleball-paddle": [
@@ -131898,6 +131898,10 @@
       {
         "d": "2026-12-19",
         "p": 174.65
+      },
+      {
+        "d": "2026-12-29",
+        "p": 175.52
       }
     ],
     "pickle-poppers-pop-rush-hybrid-pickleball-paddle": [
@@ -139481,7 +139485,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 379.6
+        "p": 378.32
       }
     ],
     "selkirk-boomstik-st-blue-pickleball-paddle": [
@@ -139531,7 +139535,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 357.87
+        "p": 356.59
       }
     ],
     "selkirk-boomstik-st-canada-elongated-pickleball-paddle": [
@@ -139757,7 +139761,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 379.6
+        "p": 378.32
       }
     ],
     "selkirk-boomstik-st-widebody-black-red-pickleball-paddle": [
@@ -144449,7 +144453,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 187.88
+        "p": 186.6
       }
     ],
     "six-zero-coral-pro-dual-elongated-pickleball-paddle": [
@@ -164468,6 +164472,24 @@
       {
         "d": "2026-12-29",
         "p": 166.14
+      }
+    ],
+    "luzz-cannon-standard-pickleball-paddle": [
+      {
+        "d": "2026-12-29",
+        "p": 109
+      }
+    ],
+    "luzz-glider-2026-hybrid-standard-pickleball-paddle": [
+      {
+        "d": "2026-12-29",
+        "p": 119
+      }
+    ],
+    "luzz-pro-iv-inferno-standard-pickleball-paddle": [
+      {
+        "d": "2026-12-29",
+        "p": 189
       }
     ]
   }
