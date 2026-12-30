@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-30T16:49:27.811Z",
+  "updatedAt": "2026-12-30T22:27:45.986Z",
   "products": {
     "selkirk-omni-elongated-pickleball-paddle": [
       {
@@ -4211,7 +4211,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 99.95
+        "p": 103.84
       }
     ],
     "head-radical-pro-ex15-2026-pickleball-paddle": [
@@ -4697,7 +4697,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 193.86
+        "p": 199.99
       }
     ],
     "joola-hyperion-pro-v-bolt-blue-14mm-pickleball-paddle": [
@@ -19007,7 +19007,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 89.4
+        "p": 138.49
       }
     ],
     "head-radical-tour-raw-pickleball-paddle": [
@@ -31437,7 +31437,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 349.99
+        "p": 339.31
       }
     ],
     "selkirk-courtstrike-pro-3-0-mens-pickleball-shoes": [
@@ -39049,7 +39049,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 181.88
+        "p": 192.91
       }
     ],
     "six-zero-coral-pro-infrared-elongated-pickleball-paddle": [
@@ -51053,6 +51053,10 @@
     "asics-gel-resolution-x-width-mens-pickleball-shoes": [
       {
         "d": "2026-12-18",
+        "p": 129.95
+      },
+      {
+        "d": "2026-12-30",
         "p": 129.95
       }
     ],
@@ -75788,6 +75792,10 @@
       {
         "d": "2026-12-25",
         "p": 234.56
+      },
+      {
+        "d": "2026-12-30",
+        "p": 233.01
       }
     ],
     "fila-speedserve-energizer-womens-pickleball-shoes": [
@@ -79045,7 +79053,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 180.01
+        "p": 144.01
       }
     ],
     "friday-aura-pro-elongated-eclipse-pickleball-paddle": [
@@ -79099,7 +79107,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 180.01
+        "p": 144.01
       }
     ],
     "friday-aura-pro-elongated-lunar-pickleball-paddle": [
@@ -79153,7 +79161,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 180.01
+        "p": 144.01
       }
     ],
     "friday-aura-pro-elongated-vice-metallic-pickleball-paddle": [
@@ -79207,7 +79215,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 180.01
+        "p": 144.01
       }
     ],
     "friday-aura-pro-elongated-16mm-summer-eclipse-limited-pickleball-paddle": [
@@ -79325,7 +79333,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 180.01
+        "p": 144.01
       }
     ],
     "friday-aura-pro-hybrid-lunar-pickleball-paddle": [
@@ -79379,7 +79387,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 180.01
+        "p": 144.01
       }
     ],
     "friday-aura-pro-hybrid-tps-blue-metallic-pickleball-paddle": [
@@ -79433,7 +79441,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 180.01
+        "p": 144.01
       }
     ],
     "friday-aura-pro-hybrid-vice-metallic-pickleball-paddle": [
@@ -79487,7 +79495,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 180.01
+        "p": 144.01
       }
     ],
     "friday-aura-pro-metallic-limited-elongated-pickleball-paddle": [
@@ -79670,6 +79678,10 @@
       {
         "d": "2026-12-28",
         "p": 181.16
+      },
+      {
+        "d": "2026-12-30",
+        "p": 180.01
       }
     ],
     "friday-fever-102-elongated-pickleball-paddle": [
@@ -129622,6 +129634,10 @@
       {
         "d": "2026-12-23",
         "p": 74.95
+      },
+      {
+        "d": "2026-12-30",
+        "p": 74.95
       }
     ],
     "new-balance-smashstep-pkl-zinc-mens-pickleball-shoes": [
@@ -135079,7 +135095,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 145
+        "p": 119
       }
     ],
     "oneshot-aero-powershot-pickleball-paddle": [
@@ -172284,6 +172300,10 @@
       {
         "d": "2026-12-22",
         "p": 84.95
+      },
+      {
+        "d": "2026-12-30",
+        "p": 84.95
       }
     ],
     "yonex-eclipsion-5-tennis-mens-pickleball-shoes": [
@@ -177508,6 +177528,66 @@
       {
         "d": "2026-12-30",
         "p": 242.35
+      }
+    ],
+    "selkirk-boomstik-st-wide-black-red-pickleball-paddle": [
+      {
+        "d": "2026-12-30",
+        "p": 339.31
+      }
+    ],
+    "selkirk-boomstik-st-wide-code-red-limited-pickleball-paddle": [
+      {
+        "d": "2026-12-30",
+        "p": 339.31
+      }
+    ],
+    "adidas-juniors-ubersonic-off-powder-plum-pickleball-shoes": [
+      {
+        "d": "2026-12-30",
+        "p": 42
+      }
+    ],
+    "asics-gel-resolution-x-bright-womens-pickleball-shoes": [
+      {
+        "d": "2026-12-30",
+        "p": 99.95
+      }
+    ],
+    "friday-aura-pro-tour-epp-elongated-rachel-rohrabacher-signature-pickleball-paddle": [
+      {
+        "d": "2026-12-30",
+        "p": 180.01
+      }
+    ],
+    "friday-aura-pro-tour-mpp-elongated-aurora-pickleball-paddle": [
+      {
+        "d": "2026-12-30",
+        "p": 180.01
+      }
+    ],
+    "friday-aura-pro-tour-mpp-elongated-black-hole-pickleball-paddle": [
+      {
+        "d": "2026-12-30",
+        "p": 180.01
+      }
+    ],
+    "honolulu-j2cr-m-105-crystal-blue-endurance-pickleball-paddle": [
+      {
+        "d": "2026-12-30",
+        "p": 212.98
+      }
+    ],
+    "k-swiss-hypercourt-supreme-2-soft-mens-pickleball-shoes": [
+      {
+        "d": "2026-12-30",
+        "p": 94.95
+      }
+    ],
+    "on-roger-adv-pro-arctic-womens-pickleball-shoes": [
+      {
+        "d": "2026-12-30",
+        "p": 169.95
       }
     ]
   }
