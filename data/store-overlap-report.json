@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T22:24:48.001Z",
-  "totalComparedProducts": 601,
+  "generatedAt": "2026-12-30T04:49:34.049Z",
+  "totalComparedProducts": 602,
   "stores": [
     {
       "storeId": "racquetguys-ca",
@@ -11,8 +11,8 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "racquetguys-ca",
-      "totalGear": 237,
-      "inStockGear": 226,
+      "totalGear": 236,
+      "inStockGear": 224,
       "participatesInComparisons": 124,
       "uniqueComparisonsEnabled": 56,
       "bestPriceCount": 71
@@ -41,8 +41,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "pickleballexpress",
-      "totalGear": 808,
-      "inStockGear": 808,
+      "totalGear": 809,
+      "inStockGear": 809,
       "participatesInComparisons": 113,
       "uniqueComparisonsEnabled": 59,
       "bestPriceCount": 44
@@ -146,8 +146,8 @@
       "currency": "AUD",
       "type": "retailer",
       "merchantGroup": "pickld-au",
-      "totalGear": 130,
-      "inStockGear": 119,
+      "totalGear": 132,
+      "inStockGear": 121,
       "participatesInComparisons": 60,
       "uniqueComparisonsEnabled": 23,
       "bestPriceCount": 40
@@ -223,8 +223,8 @@
       "merchantGroup": "propickleball-ch",
       "totalGear": 90,
       "inStockGear": 85,
-      "participatesInComparisons": 50,
-      "uniqueComparisonsEnabled": 20,
+      "participatesInComparisons": 51,
+      "uniqueComparisonsEnabled": 21,
       "bestPriceCount": 1
     },
     {
@@ -236,8 +236,8 @@
       "currency": "AUD",
       "type": "retailer",
       "merchantGroup": "lovepickle-group",
-      "totalGear": 119,
-      "inStockGear": 118,
+      "totalGear": 120,
+      "inStockGear": 119,
       "participatesInComparisons": 49,
       "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 17
@@ -252,7 +252,7 @@
       "type": "retailer",
       "merchantGroup": "racketsandrunners-ca",
       "totalGear": 244,
-      "inStockGear": 93,
+      "inStockGear": 92,
       "participatesInComparisons": 43,
       "uniqueComparisonsEnabled": 24,
       "bestPriceCount": 17
@@ -342,10 +342,10 @@
       "type": "retailer",
       "merchantGroup": "merchantoftennis-ca",
       "totalGear": 75,
-      "inStockGear": 63,
-      "participatesInComparisons": 35,
-      "uniqueComparisonsEnabled": 10,
-      "bestPriceCount": 25
+      "inStockGear": 64,
+      "participatesInComparisons": 36,
+      "uniqueComparisonsEnabled": 11,
+      "bestPriceCount": 26
     },
     {
       "storeId": "pickleballchalet",
@@ -402,7 +402,7 @@
       "type": "brand",
       "merchantGroup": "selkirk",
       "totalGear": 56,
-      "inStockGear": 33,
+      "inStockGear": 34,
       "participatesInComparisons": 23,
       "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 5
@@ -417,7 +417,7 @@
       "type": "brand",
       "merchantGroup": "joola-official",
       "totalGear": 81,
-      "inStockGear": 58,
+      "inStockGear": 57,
       "participatesInComparisons": 21,
       "uniqueComparisonsEnabled": 5,
       "bestPriceCount": 14
@@ -432,7 +432,7 @@
       "type": "retailer",
       "merchantGroup": "iambeachtennis",
       "totalGear": 355,
-      "inStockGear": 73,
+      "inStockGear": 72,
       "participatesInComparisons": 21,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 12
