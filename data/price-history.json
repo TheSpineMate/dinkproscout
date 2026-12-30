@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-30T04:49:34.802Z",
+  "updatedAt": "2026-12-30T12:14:46.480Z",
   "products": {
     "selkirk-omni-elongated-pickleball-paddle": [
       {
@@ -19277,7 +19277,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 113.55
+        "p": 171.89
       }
     ],
     "gamma-fusion-power-pink-pickleball-paddle": [
@@ -26243,7 +26243,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 173.77
+        "p": 189.8
       }
     ],
     "joola-scorpeus-pro-v-pickleball-paddle": [
@@ -54149,7 +54149,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 221.13
+        "p": 219.85
       }
     ],
     "bread-butter-loco-2-0-elongated-pickleball-paddle": [
@@ -84149,6 +84149,10 @@
       },
       {
         "d": "2026-12-29",
+        "p": 187.7
+      },
+      {
+        "d": "2026-12-30",
         "p": 187.7
       }
     ],
@@ -117809,7 +117813,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 246.69
+        "p": 245.41
       }
     ],
     "lovepickle-store-parris-todd-c45-13-25mm-lilac-pickleball-paddle": [
@@ -117971,7 +117975,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 246.69
+        "p": 245.41
       }
     ],
     "lovepickle-store-sahra-dennehy-signature-limited-pickleball-paddle": [
@@ -119801,7 +119805,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 221.13
+        "p": 219.85
       }
     ],
     "luzz-inferno2-m3-tama-signature-pickleball-paddle": [
@@ -162423,7 +162427,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 56.24
+        "p": 54.96
       }
     ],
     "valor-canyon-pickleball-paddle": [
@@ -162531,7 +162535,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 56.24
+        "p": 54.96
       }
     ],
     "valor-woodland-pickleball-paddle": [
@@ -177472,6 +177476,18 @@
       {
         "d": "2026-12-30",
         "p": 110.62
+      }
+    ],
+    "11six24-hurache-x-power-2-elongated-hexgrit-includes-pickleball-paddle": [
+      {
+        "d": "2026-12-30",
+        "p": 201.07
+      }
+    ],
+    "six-zero-coral-pro-16mm-hybrid-turquoise-pickleball-paddle": [
+      {
+        "d": "2026-12-30",
+        "p": 187.89
       }
     ]
   }

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T04:49:34.049Z",
-  "totalComparedProducts": 602,
+  "generatedAt": "2026-12-30T12:14:45.955Z",
+  "totalComparedProducts": 600,
   "stores": [
     {
       "storeId": "racquetguys-ca",
@@ -11,10 +11,10 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "racquetguys-ca",
-      "totalGear": 236,
-      "inStockGear": 224,
+      "totalGear": 237,
+      "inStockGear": 225,
       "participatesInComparisons": 124,
-      "uniqueComparisonsEnabled": 56,
+      "uniqueComparisonsEnabled": 57,
       "bestPriceCount": 71
     },
     {
@@ -57,10 +57,10 @@
       "type": "retailer",
       "merchantGroup": "pickleballsuperstore-ca",
       "totalGear": 215,
-      "inStockGear": 206,
-      "participatesInComparisons": 108,
-      "uniqueComparisonsEnabled": 34,
-      "bestPriceCount": 42
+      "inStockGear": 205,
+      "participatesInComparisons": 107,
+      "uniqueComparisonsEnabled": 33,
+      "bestPriceCount": 41
     },
     {
       "storeId": "pickleballsuperstore-au",
@@ -72,10 +72,10 @@
       "type": "retailer",
       "merchantGroup": "pickleballsuperstore-au",
       "totalGear": 635,
-      "inStockGear": 294,
-      "participatesInComparisons": 106,
-      "uniqueComparisonsEnabled": 45,
-      "bestPriceCount": 25
+      "inStockGear": 293,
+      "participatesInComparisons": 105,
+      "uniqueComparisonsEnabled": 44,
+      "bestPriceCount": 24
     },
     {
       "storeId": "pickleballpaddlescanada",
@@ -119,7 +119,7 @@
       "totalGear": 100,
       "inStockGear": 100,
       "participatesInComparisons": 66,
-      "uniqueComparisonsEnabled": 24,
+      "uniqueComparisonsEnabled": 25,
       "bestPriceCount": 3
     },
     {
@@ -168,21 +168,6 @@
       "bestPriceCount": 26
     },
     {
-      "storeId": "prairiepickleball",
-      "name": "The Prairie Pickleball Shop",
-      "domain": "prairiepickleball.ca",
-      "country": "CA",
-      "zone": "ca",
-      "currency": "CAD",
-      "type": "retailer",
-      "merchantGroup": "prairiepickleball",
-      "totalGear": 151,
-      "inStockGear": 82,
-      "participatesInComparisons": 58,
-      "uniqueComparisonsEnabled": 13,
-      "bestPriceCount": 6
-    },
-    {
       "storeId": "pickleball-uk",
       "name": "The UK Pickleball Shop",
       "domain": "pickleball.co.uk",
@@ -196,6 +181,21 @@
       "participatesInComparisons": 57,
       "uniqueComparisonsEnabled": 23,
       "bestPriceCount": 13
+    },
+    {
+      "storeId": "prairiepickleball",
+      "name": "The Prairie Pickleball Shop",
+      "domain": "prairiepickleball.ca",
+      "country": "CA",
+      "zone": "ca",
+      "currency": "CAD",
+      "type": "retailer",
+      "merchantGroup": "prairiepickleball",
+      "totalGear": 151,
+      "inStockGear": 82,
+      "participatesInComparisons": 57,
+      "uniqueComparisonsEnabled": 12,
+      "bestPriceCount": 6
     },
     {
       "storeId": "tenniszon-ca",
@@ -223,8 +223,8 @@
       "merchantGroup": "propickleball-ch",
       "totalGear": 90,
       "inStockGear": 85,
-      "participatesInComparisons": 51,
-      "uniqueComparisonsEnabled": 21,
+      "participatesInComparisons": 50,
+      "uniqueComparisonsEnabled": 20,
       "bestPriceCount": 1
     },
     {
@@ -267,7 +267,7 @@
       "type": "retailer",
       "merchantGroup": "thepickleballstore-uk",
       "totalGear": 125,
-      "inStockGear": 70,
+      "inStockGear": 69,
       "participatesInComparisons": 42,
       "uniqueComparisonsEnabled": 11,
       "bestPriceCount": 6
@@ -327,8 +327,8 @@
       "type": "retailer",
       "merchantGroup": "pdhsports-uk",
       "totalGear": 91,
-      "inStockGear": 81,
-      "participatesInComparisons": 38,
+      "inStockGear": 80,
+      "participatesInComparisons": 37,
       "uniqueComparisonsEnabled": 15,
       "bestPriceCount": 6
     },
@@ -776,8 +776,8 @@
       "currency": "GBP",
       "type": "retailer",
       "merchantGroup": "voltsports-uk",
-      "totalGear": 47,
-      "inStockGear": 22,
+      "totalGear": 48,
+      "inStockGear": 23,
       "participatesInComparisons": 7,
       "uniqueComparisonsEnabled": 2,
       "bestPriceCount": 4
