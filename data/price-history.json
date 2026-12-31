@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-31T16:49:31.079Z",
+  "updatedAt": "2026-12-31T22:10:43.551Z",
   "products": {
     "selkirk-omni-elongated-pickleball-paddle": [
       {
@@ -14151,7 +14151,7 @@
       },
       {
         "d": "2026-12-31",
-        "p": 115.63
+        "p": 114.36
       }
     ],
     "six-zero-boulder-opal-pickleball-paddle": [
@@ -19777,7 +19777,7 @@
       },
       {
         "d": "2026-12-31",
-        "p": 129.99
+        "p": 211.7
       }
     ],
     "joola-agassi-pro-iv-14mm-pickleball-paddle": [
@@ -125519,7 +125519,7 @@
       },
       {
         "d": "2026-12-31",
-        "p": 252.87
+        "p": 251.6
       }
     ],
     "lovepickle-store-c45-dynasty-14mm-pickleball-paddle": [
@@ -125577,7 +125577,7 @@
       },
       {
         "d": "2026-12-31",
-        "p": 252.87
+        "p": 251.6
       }
     ],
     "lovepickle-store-c45-dynasty-16mm-pickleball-paddle": [
@@ -125635,7 +125635,7 @@
       },
       {
         "d": "2026-12-31",
-        "p": 252.87
+        "p": 251.6
       }
     ],
     "lovepickle-store-fs-tour-featherweight-dynasty-12mm-pickleball-paddle": [
@@ -126447,7 +126447,7 @@
       },
       {
         "d": "2026-12-31",
-        "p": 252.87
+        "p": 251.6
       }
     ],
     "lovepickle-store-pro-elite-x-elongated-16mm-pickleball-paddle": [
@@ -160957,7 +160957,7 @@
       },
       {
         "d": "2026-12-31",
-        "p": 113.79
+        "p": 80
       }
     ],
     "selkirk-amped-control-s2-midweight-pickleball-paddle": [
@@ -164547,7 +164547,7 @@
       },
       {
         "d": "2026-12-31",
-        "p": 101.64
+        "p": 60
       }
     ],
     "selkirk-slk-atlas-xl-pickleball-paddle": [
@@ -165733,7 +165733,7 @@
       },
       {
         "d": "2026-12-31",
-        "p": 83.1
+        "p": 60
       }
     ],
     "selkirk-slk-omega-pickleball-paddle": [
@@ -190678,6 +190678,36 @@
       {
         "d": "2026-12-31",
         "p": 192
+      }
+    ],
+    "selkirk-project-007-10mm-epic-pickleball-paddle": [
+      {
+        "d": "2026-12-31",
+        "p": 100
+      }
+    ],
+    "selkirk-slk-x-dude-perfect-trickshot-pickleball-paddle": [
+      {
+        "d": "2026-12-31",
+        "p": 50
+      }
+    ],
+    "selkirk-slk-evo-control-max-pickleball-paddle": [
+      {
+        "d": "2026-12-31",
+        "p": 50
+      }
+    ],
+    "selkirk-slk-evo-control-xl-pickleball-paddle": [
+      {
+        "d": "2026-12-31",
+        "p": 50
+      }
+    ],
+    "selkirk-slk-halo-power-pickleball-paddle": [
+      {
+        "d": "2026-12-31",
+        "p": 70
       }
     ]
   }

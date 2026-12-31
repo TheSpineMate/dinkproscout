@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T16:49:30.493Z",
-  "totalComparedProducts": 600,
+  "generatedAt": "2026-12-31T22:10:42.994Z",
+  "totalComparedProducts": 602,
   "stores": [
     {
       "storeId": "racquetguys-ca",
@@ -13,8 +13,8 @@
       "merchantGroup": "racquetguys-ca",
       "totalGear": 237,
       "inStockGear": 224,
-      "participatesInComparisons": 123,
-      "uniqueComparisonsEnabled": 56,
+      "participatesInComparisons": 124,
+      "uniqueComparisonsEnabled": 57,
       "bestPriceCount": 69
     },
     {
@@ -27,10 +27,10 @@
       "type": "retailer",
       "merchantGroup": "pickleballpaddles-group",
       "totalGear": 208,
-      "inStockGear": 189,
-      "participatesInComparisons": 115,
-      "uniqueComparisonsEnabled": 34,
-      "bestPriceCount": 30
+      "inStockGear": 188,
+      "participatesInComparisons": 114,
+      "uniqueComparisonsEnabled": 33,
+      "bestPriceCount": 29
     },
     {
       "storeId": "pickleballexpress",
@@ -41,8 +41,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "pickleballexpress",
-      "totalGear": 811,
-      "inStockGear": 811,
+      "totalGear": 810,
+      "inStockGear": 810,
       "participatesInComparisons": 113,
       "uniqueComparisonsEnabled": 59,
       "bestPriceCount": 43
@@ -102,7 +102,7 @@
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
       "totalGear": 459,
-      "inStockGear": 276,
+      "inStockGear": 274,
       "participatesInComparisons": 72,
       "uniqueComparisonsEnabled": 24,
       "bestPriceCount": 30
@@ -118,8 +118,8 @@
       "merchantGroup": "pickleballwebshop-nl",
       "totalGear": 100,
       "inStockGear": 100,
-      "participatesInComparisons": 66,
-      "uniqueComparisonsEnabled": 25,
+      "participatesInComparisons": 65,
+      "uniqueComparisonsEnabled": 24,
       "bestPriceCount": 4
     },
     {
@@ -207,10 +207,25 @@
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
       "totalGear": 267,
-      "inStockGear": 131,
+      "inStockGear": 129,
       "participatesInComparisons": 53,
       "uniqueComparisonsEnabled": 16,
       "bestPriceCount": 23
+    },
+    {
+      "storeId": "propickleball-ch",
+      "name": "Pro Pickleball Switzerland",
+      "domain": "pro-pickleball.ch",
+      "country": "CH",
+      "zone": "eu",
+      "currency": "CHF",
+      "type": "retailer",
+      "merchantGroup": "propickleball-ch",
+      "totalGear": 90,
+      "inStockGear": 85,
+      "participatesInComparisons": 51,
+      "uniqueComparisonsEnabled": 21,
+      "bestPriceCount": 1
     },
     {
       "storeId": "lovepickle-au",
@@ -226,21 +241,6 @@
       "participatesInComparisons": 50,
       "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 20
-    },
-    {
-      "storeId": "propickleball-ch",
-      "name": "Pro Pickleball Switzerland",
-      "domain": "pro-pickleball.ch",
-      "country": "CH",
-      "zone": "eu",
-      "currency": "CHF",
-      "type": "retailer",
-      "merchantGroup": "propickleball-ch",
-      "totalGear": 90,
-      "inStockGear": 85,
-      "participatesInComparisons": 50,
-      "uniqueComparisonsEnabled": 20,
-      "bestPriceCount": 1
     },
     {
       "storeId": "racketsandrunners-ca",
@@ -268,8 +268,8 @@
       "merchantGroup": "thepickleballstore-uk",
       "totalGear": 125,
       "inStockGear": 74,
-      "participatesInComparisons": 46,
-      "uniqueComparisonsEnabled": 12,
+      "participatesInComparisons": 47,
+      "uniqueComparisonsEnabled": 13,
       "bestPriceCount": 6
     },
     {
@@ -378,6 +378,21 @@
       "bestPriceCount": 3
     },
     {
+      "storeId": "selkirk",
+      "name": "Selkirk Sport Official",
+      "domain": "selkirk.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "brand",
+      "merchantGroup": "selkirk",
+      "totalGear": 54,
+      "inStockGear": 41,
+      "participatesInComparisons": 26,
+      "uniqueComparisonsEnabled": 9,
+      "bestPriceCount": 8
+    },
+    {
       "storeId": "joola-ca",
       "name": "JOOLA Official Canada",
       "domain": "joola.ca",
@@ -391,21 +406,6 @@
       "participatesInComparisons": 25,
       "uniqueComparisonsEnabled": 5,
       "bestPriceCount": 7
-    },
-    {
-      "storeId": "selkirk",
-      "name": "Selkirk Sport Official",
-      "domain": "selkirk.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "brand",
-      "merchantGroup": "selkirk",
-      "totalGear": 54,
-      "inStockGear": 34,
-      "participatesInComparisons": 23,
-      "uniqueComparisonsEnabled": 6,
-      "bestPriceCount": 5
     },
     {
       "storeId": "joola-au",
