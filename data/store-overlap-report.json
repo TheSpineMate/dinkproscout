@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T16:49:50.642Z",
-  "totalComparedProducts": 601,
+  "generatedAt": "2027-01-01T22:27:36.190Z",
+  "totalComparedProducts": 602,
   "stores": [
     {
       "storeId": "racquetguys-ca",
@@ -30,7 +30,7 @@
       "inStockGear": 188,
       "participatesInComparisons": 114,
       "uniqueComparisonsEnabled": 35,
-      "bestPriceCount": 36
+      "bestPriceCount": 41
     },
     {
       "storeId": "pickleballexpress",
@@ -56,10 +56,10 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "pickleballsuperstore-ca",
-      "totalGear": 215,
-      "inStockGear": 204,
-      "participatesInComparisons": 106,
-      "uniqueComparisonsEnabled": 32,
+      "totalGear": 213,
+      "inStockGear": 206,
+      "participatesInComparisons": 108,
+      "uniqueComparisonsEnabled": 33,
       "bestPriceCount": 41
     },
     {
@@ -87,7 +87,7 @@
       "type": "retailer",
       "merchantGroup": "pickleballpaddles-group",
       "totalGear": 212,
-      "inStockGear": 178,
+      "inStockGear": 177,
       "participatesInComparisons": 100,
       "uniqueComparisonsEnabled": 35,
       "bestPriceCount": 36
@@ -102,7 +102,7 @@
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
       "totalGear": 459,
-      "inStockGear": 274,
+      "inStockGear": 272,
       "participatesInComparisons": 72,
       "uniqueComparisonsEnabled": 24,
       "bestPriceCount": 32
@@ -165,7 +165,7 @@
       "inStockGear": 120,
       "participatesInComparisons": 59,
       "uniqueComparisonsEnabled": 23,
-      "bestPriceCount": 40
+      "bestPriceCount": 35
     },
     {
       "storeId": "pickleball-uk",
@@ -207,7 +207,7 @@
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
       "totalGear": 267,
-      "inStockGear": 129,
+      "inStockGear": 127,
       "participatesInComparisons": 53,
       "uniqueComparisonsEnabled": 16,
       "bestPriceCount": 25
@@ -267,8 +267,8 @@
       "type": "retailer",
       "merchantGroup": "thepickleballstore-uk",
       "totalGear": 125,
-      "inStockGear": 74,
-      "participatesInComparisons": 47,
+      "inStockGear": 73,
+      "participatesInComparisons": 46,
       "uniqueComparisonsEnabled": 13,
       "bestPriceCount": 6
     },
@@ -402,7 +402,7 @@
       "type": "brand",
       "merchantGroup": "selkirk",
       "totalGear": 54,
-      "inStockGear": 39,
+      "inStockGear": 36,
       "participatesInComparisons": 25,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 7
@@ -432,7 +432,7 @@
       "type": "retailer",
       "merchantGroup": "iambeachtennis",
       "totalGear": 361,
-      "inStockGear": 77,
+      "inStockGear": 76,
       "participatesInComparisons": 20,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 11
@@ -1008,6 +1008,21 @@
       "bestPriceCount": 0
     },
     {
+      "storeId": "vaticpro",
+      "name": "Vatic Pro Official",
+      "domain": "vaticpro.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "brand",
+      "merchantGroup": "vaticpro",
+      "totalGear": 18,
+      "inStockGear": 17,
+      "participatesInComparisons": 2,
+      "uniqueComparisonsEnabled": 1,
+      "bestPriceCount": 2
+    },
+    {
       "storeId": "wilson-us",
       "name": "Wilson Official USA",
       "domain": "www.wilson.com",
@@ -1019,21 +1034,6 @@
       "totalGear": 2,
       "inStockGear": 2,
       "participatesInComparisons": 2,
-      "uniqueComparisonsEnabled": 0,
-      "bestPriceCount": 1
-    },
-    {
-      "storeId": "vaticpro",
-      "name": "Vatic Pro Official",
-      "domain": "vaticpro.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "brand",
-      "merchantGroup": "vaticpro",
-      "totalGear": 18,
-      "inStockGear": 17,
-      "participatesInComparisons": 1,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 1
     }

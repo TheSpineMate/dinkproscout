@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2027-01-01T16:49:51.183Z",
+  "updatedAt": "2027-01-01T22:27:36.794Z",
   "products": {
     "selkirk-omni-elongated-pickleball-paddle": [
       {
@@ -247,7 +247,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 194.43
+        "p": 199.99
       }
     ],
     "joola-perseus-pro-v-16mm-pickleball-paddle": [
@@ -309,7 +309,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 194.43
+        "p": 199.99
       }
     ],
     "joola-kosmos-pro-v-16mm-pickleball-paddle": [
@@ -371,7 +371,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 194.43
+        "p": 199.99
       }
     ],
     "joola-scorpeus-pro-v-16mm-pickleball-paddle": [
@@ -433,7 +433,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 194.43
+        "p": 199.99
       }
     ],
     "joola-hyperion-pro-v-14mm-pickleball-paddle": [
@@ -681,7 +681,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 194.43
+        "p": 199.99
       }
     ],
     "crbn-4-trufoam-barrage-pickleball-paddle": [
@@ -19467,7 +19467,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 200.91
+        "p": 58.31
       }
     ],
     "joola-hyperion-3s-global-14mm-pickleball-paddle": [
@@ -52327,7 +52327,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 95.95
+        "p": 119.95
       }
     ],
     "adidas-metalbone-lp-2025-pickleball-paddle": [
@@ -52513,7 +52513,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 95.95
+        "p": 119.95
       }
     ],
     "adidas-pb-adipower-attk-3-3-pickleball-paddle": [
@@ -53133,7 +53133,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 95.95
+        "p": 119.95
       }
     ],
     "adidas-ubersonic-5-beam-halo-womens-pickleball-shoes": [
@@ -110673,7 +110673,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 239.8
+        "p": 103.68
       }
     ],
     "joola-agassi-pro-16mm-dtc-pickleball-paddle": [
@@ -110735,7 +110735,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 239.8
+        "p": 103.68
       }
     ],
     "joola-agassi-pro-v-dtc-asia-limited-14mm-pickleball-paddle": [
@@ -114309,7 +114309,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 239.8
+        "p": 103.68
       }
     ],
     "joola-hyperion-pro-iv-14mm-dtc-pickleball-paddle": [
@@ -114371,7 +114371,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 239.8
+        "p": 103.68
       }
     ],
     "joola-hyperion-pro-v-global-14mm-pickleball-paddle": [
@@ -115483,7 +115483,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 239.8
+        "p": 103.68
       }
     ],
     "joola-magnus-pro-iv-14mm-dtc-pickleball-paddle": [
@@ -115545,7 +115545,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 239.8
+        "p": 103.68
       }
     ],
     "joola-method-cgs-pickleball-paddle": [
@@ -131759,7 +131759,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 99.12
+        "p": 97.84
       }
     ],
     "kanso-takumi-hc-tennis-pickleball-shoes": [
@@ -131821,7 +131821,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 99.12
+        "p": 97.84
       }
     ],
     "kanso-takumi-sc-pickleball-shoes": [
@@ -133991,7 +133991,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 252.87
+        "p": 251.6
       }
     ],
     "lovepickle-store-c45-dynasty-14mm-pickleball-paddle": [
@@ -134053,7 +134053,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 252.87
+        "p": 251.6
       }
     ],
     "lovepickle-store-c45-dynasty-16mm-pickleball-paddle": [
@@ -134115,7 +134115,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 252.87
+        "p": 251.6
       }
     ],
     "lovepickle-store-fs-tour-featherweight-dynasty-12mm-pickleball-paddle": [
@@ -134983,7 +134983,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 252.87
+        "p": 251.6
       }
     ],
     "lovepickle-store-pro-elite-x-elongated-16mm-pickleball-paddle": [
@@ -203806,6 +203806,12 @@
       {
         "d": "2027-01-01",
         "p": 317.58
+      }
+    ],
+    "vatic-pro-v-sol-tour-flash-evergrit-pickleball-paddle": [
+      {
+        "d": "2027-01-01",
+        "p": 138.53
       }
     ]
   }
