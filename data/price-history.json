@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2027-01-01T04:49:44.945Z",
+  "updatedAt": "2027-01-01T13:10:47.240Z",
   "products": {
     "selkirk-omni-elongated-pickleball-paddle": [
       {
@@ -123,7 +123,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 199.95
+        "p": 199.99
       }
     ],
     "selkirk-omni-widebody-pickleball-paddle": [
@@ -185,7 +185,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 285.9
+        "p": 290.95
       }
     ],
     "joola-hyperion-pro-v-16mm-pickleball-paddle": [
@@ -495,7 +495,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 199.95
+        "p": 199.99
       }
     ],
     "joola-perseus-pro-v-14mm-pickleball-paddle": [
@@ -557,7 +557,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 199.95
+        "p": 199.99
       }
     ],
     "joola-magnus-pro-iv-14mm-pickleball-paddle": [
@@ -619,7 +619,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 99.95
+        "p": 103.89
       }
     ],
     "joola-agassi-pro-v-16mm-pickleball-paddle": [
@@ -1363,7 +1363,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 199.95
+        "p": 199.99
       }
     ],
     "crbn-2-trufoam-barrage-pickleball-paddle": [
@@ -2107,7 +2107,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 199.95
+        "p": 199.99
       }
     ],
     "joola-graf-pro-v-16mm-pickleball-paddle": [
@@ -2417,7 +2417,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 99.95
+        "p": 103.89
       }
     ],
     "six-zero-quartz-pickleball-paddle": [
@@ -4153,7 +4153,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 81
+        "p": 103.92
       }
     ],
     "luzz-pro-iv-inferno-pickleball-paddle": [
@@ -5393,7 +5393,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 193.96
+        "p": 199.99
       }
     ],
     "joola-hyperion-pro-v-bolt-blue-14mm-pickleball-paddle": [
@@ -6447,7 +6447,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 99.95
+        "p": 149.95
       }
     ],
     "gearbox-pro-ultimate-hyper-pickleball-paddle": [
@@ -10663,7 +10663,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 99.95
+        "p": 149.95
       }
     ],
     "joola-magnus-3s-14mm-pickleball-paddle": [
@@ -17049,7 +17049,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 99.95
+        "p": 103.89
       }
     ],
     "six-zero-quartz-15mm-pickleball-paddle": [
@@ -41329,7 +41329,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 199.95
+        "p": 290.95
       }
     ],
     "joola-perseus-cfs-16mm-pickleball-paddle": [
@@ -41949,7 +41949,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 199.95
+        "p": 311.74
       }
     ],
     "k-swiss-express-light-2-k94902-021-womens-pickleball-shoes": [
@@ -59695,7 +59695,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 89.4
+        "p": 149
       }
     ],
     "babolat-jet-mach-fluo-womens-pickleball-shoes": [
@@ -59757,7 +59757,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 89.4
+        "p": 149
       }
     ],
     "babolat-jet-mach-mens-pickleball-shoes": [
@@ -60005,7 +60005,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 65.4
+        "p": 109
       }
     ],
     "babolat-jet-tere-2-premium-ac-30s26965b-4060-dark-mens-pickleball-shoes": [
@@ -60191,7 +60191,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 47.4
+        "p": 79
       }
     ],
     "babolat-juniors-propulse-3-estate-pickleball-shoes": [
@@ -60253,7 +60253,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 41.4
+        "p": 69
       }
     ],
     "babolat-juniors-propulse-3-evening-pickleball-shoes": [
@@ -60315,7 +60315,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 41.4
+        "p": 69
       }
     ],
     "babolat-juniors-propulse-3-fandango-pickleball-shoes": [
@@ -60377,7 +60377,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 41.4
+        "p": 69
       }
     ],
     "babolat-mnstr-power-pickleball-paddle": [
@@ -60749,7 +60749,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 65.4
+        "p": 109
       }
     ],
     "babolat-sfx-4-womens-pickleball-shoes": [
@@ -60811,7 +60811,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 65.4
+        "p": 109
       }
     ],
     "babolat-sfx-evo-all-court-port-royale-mens-pickleball-shoes": [
@@ -60935,7 +60935,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 59.4
+        "p": 99
       }
     ],
     "babolat-sfx-evo-womens-pickleball-shoes": [
@@ -60997,7 +60997,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 59.4
+        "p": 99
       }
     ],
     "babolat-sfx-evo-xenon-womens-pickleball-shoes": [
@@ -61059,7 +61059,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 59.4
+        "p": 99
       }
     ],
     "babolat-sfx4-ac-3a1s25a530-3037-womens-pickleball-shoes": [
@@ -113469,7 +113469,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 99.95
+        "p": 177.89
       }
     ],
     "joola-graf-pro-iv-16mm-pickleball-paddle": [
@@ -114681,7 +114681,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 199.95
+        "p": 299.95
       }
     ],
     "joola-hyperion-pro-v-rally-rocket-14mm-pickleball-paddle": [
@@ -121629,7 +121629,7 @@
       },
       {
         "d": "2027-01-01",
-        "p": 249.95
+        "p": 299.95
       }
     ],
     "k-swiss-aero-womens-pickleball-shoes": [
@@ -203761,6 +203761,48 @@
       }
     ],
     "joola-perseus-pro-v-2027-year-goat-limited-dtc-16mm-pickleball-paddle": [
+      {
+        "d": "2027-01-01",
+        "p": 317.58
+      }
+    ],
+    "asics-game-ff-deep-end-himawari-mens-pickleball-shoes": [
+      {
+        "d": "2027-01-01",
+        "p": 89.95
+      }
+    ],
+    "asics-game-ff-himawari-mens-pickleball-shoes": [
+      {
+        "d": "2027-01-01",
+        "p": 89.95
+      }
+    ],
+    "asics-game-ff-topaz-womens-pickleball-shoes": [
+      {
+        "d": "2027-01-01",
+        "p": 89.95
+      }
+    ],
+    "asics-gel-dedicate-9-blissful-coconut-womens-pickleball-shoes": [
+      {
+        "d": "2027-01-01",
+        "p": 79.95
+      }
+    ],
+    "asics-gel-dedicate-9-blissful-womens-pickleball-shoes": [
+      {
+        "d": "2027-01-01",
+        "p": 79.95
+      }
+    ],
+    "asics-gel-dedicate-9-deep-end-mens-pickleball-shoes": [
+      {
+        "d": "2027-01-01",
+        "p": 79.95
+      }
+    ],
+    "joola-perseus-pro-v-year-goat-16mm-pickleball-paddle": [
       {
         "d": "2027-01-01",
         "p": 317.58
