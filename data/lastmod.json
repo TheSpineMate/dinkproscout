@@ -1,14 +1,14 @@
 {
   "/": {
-    "hash": "87b6f7fadd997def10ac",
+    "hash": "32da49022225f2c4d9cc",
     "date": "2027-01-02"
   },
   "/power-paddles/": {
-    "hash": "98c409f0539bff6b1b38",
+    "hash": "cafd39fe2a4da48bac33",
     "date": "2027-01-02"
   },
   "/hybrid-paddles/": {
-    "hash": "2d73827c8264aa3369f6",
+    "hash": "bcec69adfedcb55376b8",
     "date": "2027-01-02"
   },
   "/control-paddles/": {
@@ -16,15 +16,15 @@
     "date": "2027-01-02"
   },
   "/raw-carbon-paddles/": {
-    "hash": "43a16f3a7e98a990a344",
+    "hash": "794ea1372a4c90167995",
     "date": "2027-01-02"
   },
   "/pickleball-shoes/": {
-    "hash": "0865a3e7345512f4e342",
+    "hash": "f5bab0319724f4485475",
     "date": "2027-01-02"
   },
   "/power-paddles/14mm/": {
-    "hash": "1ffd52cf65b4697bc0ff",
+    "hash": "024bc5529af518944b1f",
     "date": "2027-01-02"
   },
   "/power-paddles/16mm/": {
@@ -32,7 +32,7 @@
     "date": "2027-01-02"
   },
   "/power-paddles/elongated/": {
-    "hash": "2c6966f274c2a6b8b20c",
+    "hash": "a44c6631edf78c60cbe6",
     "date": "2027-01-02"
   },
   "/power-paddles/hybrid-shape/": {
@@ -44,7 +44,7 @@
     "date": "2027-01-02"
   },
   "/power-paddles/thermoformed/": {
-    "hash": "806c19dd7fe7317ad7d1",
+    "hash": "8c9656a5d6da03f85f7c",
     "date": "2027-01-02"
   },
   "/power-paddles/foam-core/": {
@@ -60,23 +60,23 @@
     "date": "2027-01-02"
   },
   "/power-paddles/under-200/": {
-    "hash": "1c7e6aa26f6068a22fb5",
+    "hash": "818abac35129d3eaea21",
     "date": "2027-01-02"
   },
   "/power-paddles/under-250/": {
-    "hash": "d2f0753ebba41b763993",
+    "hash": "87c10027e5fff9f554aa",
     "date": "2027-01-02"
   },
   "/hybrid-paddles/14mm/": {
-    "hash": "8f0ed5aed5602d843e11",
+    "hash": "22ddf6258582471c8b62",
     "date": "2027-01-02"
   },
   "/hybrid-paddles/16mm/": {
-    "hash": "ebeda94ae7a2755d3163",
-    "date": "2027-01-01"
+    "hash": "cac60c9c6951c9b91712",
+    "date": "2027-01-02"
   },
   "/hybrid-paddles/elongated/": {
-    "hash": "02c9488638fb3b3e5fe4",
+    "hash": "e39d5cfd2d263caf6a29",
     "date": "2027-01-02"
   },
   "/hybrid-paddles/hybrid-shape/": {
@@ -84,11 +84,11 @@
     "date": "2027-01-01"
   },
   "/hybrid-paddles/widebody/": {
-    "hash": "32b123f0b0524060abe4",
-    "date": "2026-12-31"
+    "hash": "e48c43db69dcfa607efb",
+    "date": "2027-01-02"
   },
   "/hybrid-paddles/raw-carbon/": {
-    "hash": "d0a6e516d6d38dc9ba00",
+    "hash": "ac95097f04fd84f19c6d",
     "date": "2027-01-02"
   },
   "/hybrid-paddles/kevlar/": {
@@ -100,7 +100,7 @@
     "date": "2027-01-01"
   },
   "/hybrid-paddles/foam-core/": {
-    "hash": "608704307c1580cc2409",
+    "hash": "9a79ef3b540ca7e3c0d2",
     "date": "2027-01-02"
   },
   "/hybrid-paddles/under-100/": {
@@ -108,11 +108,11 @@
     "date": "2027-01-01"
   },
   "/hybrid-paddles/under-150/": {
-    "hash": "825abcaa43c9db2d4cc0",
-    "date": "2027-01-01"
+    "hash": "4b6091f3ccb56e8fad8e",
+    "date": "2027-01-02"
   },
   "/hybrid-paddles/under-200/": {
-    "hash": "77d4d79f56aa545d9bb0",
+    "hash": "438f9cea0763f86481ec",
     "date": "2027-01-02"
   },
   "/control-paddles/14mm/": {
@@ -172,15 +172,15 @@
     "date": "2027-01-02"
   },
   "/raw-carbon-paddles/16mm/": {
-    "hash": "2fb40b15a3ad08ea426e",
+    "hash": "134d35cce52a40f06289",
     "date": "2027-01-02"
   },
   "/raw-carbon-paddles/elongated/": {
-    "hash": "93ea021f420a71b7fada",
+    "hash": "fcaa62bfe26e8a4b3991",
     "date": "2027-01-02"
   },
   "/raw-carbon-paddles/raw-carbon/": {
-    "hash": "8b7492f7ef06f5aa5baf",
+    "hash": "f2a765c1f3f9cabf405e",
     "date": "2027-01-02"
   },
   "/raw-carbon-paddles/kevlar/": {
@@ -204,15 +204,15 @@
     "date": "2027-01-01"
   },
   "/raw-carbon-paddles/under-200/": {
-    "hash": "f83196c28c6238631103",
+    "hash": "4bde2d84f78c7abc37eb",
     "date": "2027-01-02"
   },
   "/pickleball-shoes/mens/": {
-    "hash": "1c38aa4785270054b6ff",
+    "hash": "ac0fe05443196432a05a",
     "date": "2027-01-02"
   },
   "/pickleball-shoes/womens/": {
-    "hash": "c46254e5dbb456c48f7b",
+    "hash": "87616fa850b7605bd9b8",
     "date": "2027-01-02"
   },
   "/pickleball-shoes/wide-fit/": {
@@ -220,39 +220,39 @@
     "date": "2027-01-02"
   },
   "/pickleball-shoes/us-8/": {
-    "hash": "8ce305b9544501b006a5",
+    "hash": "300e3aaaccfaca8693cb",
     "date": "2027-01-02"
   },
   "/pickleball-shoes/us-8-5/": {
-    "hash": "ea001d0eb2aec551e706",
+    "hash": "de8891c439fe5200c757",
     "date": "2027-01-02"
   },
   "/pickleball-shoes/us-9/": {
-    "hash": "523c60d743faae6eba4e",
+    "hash": "cacfb2047abf66f77695",
     "date": "2027-01-02"
   },
   "/pickleball-shoes/us-9-5/": {
-    "hash": "4ea63467034d1b0aff7d",
+    "hash": "edaab214dbc9488210de",
     "date": "2027-01-02"
   },
   "/pickleball-shoes/us-10/": {
-    "hash": "0fe9fd627dbc553e03ef",
+    "hash": "bdce8deb6b0f86685a06",
     "date": "2027-01-02"
   },
   "/pickleball-shoes/us-10-5/": {
-    "hash": "3026f9d5ba535c00e028",
+    "hash": "1258c2cb573af8c7d2a3",
     "date": "2027-01-02"
   },
   "/pickleball-shoes/us-11/": {
-    "hash": "1ab7f30ae34984705a2c",
+    "hash": "0862bd4045032a3ca219",
     "date": "2027-01-02"
   },
   "/pickleball-shoes/us-12/": {
-    "hash": "107a99a422712c732538",
+    "hash": "43a02f1d457821ba1c48",
     "date": "2027-01-02"
   },
   "/pickleball-shoes/under-100/": {
-    "hash": "b058f71b981f46fbebcf",
+    "hash": "071f0e470c0a29e87d94",
     "date": "2027-01-02"
   },
   "/raw-carbon-paddles/selkirk/": {
@@ -272,7 +272,7 @@
     "date": "2027-01-02"
   },
   "/power-paddles/joola/": {
-    "hash": "87e497aa6ac498efee3b",
+    "hash": "eea120dfccac4d72e711",
     "date": "2027-01-02"
   },
   "/hybrid-paddles/joola/": {
@@ -300,15 +300,15 @@
     "date": "2027-01-01"
   },
   "/pickleball-shoes/wilson/": {
-    "hash": "6267e179a05fb6db6078",
-    "date": "2026-12-18"
+    "hash": "cd203f0c493b51bfe7d8",
+    "date": "2027-01-02"
   },
   "/power-paddles/franklin/": {
     "hash": "da8a650db58615170682",
     "date": "2027-01-01"
   },
   "/raw-carbon-paddles/six-zero/": {
-    "hash": "ba88722482fa06fc2816",
+    "hash": "7749c5688b866cdf279c",
     "date": "2027-01-02"
   },
   "/hybrid-paddles/head/": {
@@ -440,11 +440,11 @@
     "date": "2027-01-01"
   },
   "/brands/": {
-    "hash": "9716cda891d3a6597aaa",
+    "hash": "86128e4a1ac191f918fb",
     "date": "2027-01-02"
   },
   "/brands/joola/": {
-    "hash": "55473bc4be795ef06749",
+    "hash": "749e466596ce1c88a5db",
     "date": "2027-01-02"
   },
   "/brands/head/": {
@@ -452,7 +452,7 @@
     "date": "2027-01-01"
   },
   "/brands/six-zero/": {
-    "hash": "ac25b310b136e063d969",
+    "hash": "57419fd7e11f1a9f692b",
     "date": "2027-01-02"
   },
   "/brands/selkirk/": {
@@ -492,7 +492,7 @@
     "date": "2027-01-01"
   },
   "/brands/asics/": {
-    "hash": "22e81198abee4b1002b0",
+    "hash": "ab6594880a86534d2ea2",
     "date": "2027-01-02"
   },
   "/brands/onix/": {
@@ -536,8 +536,8 @@
     "date": "2026-12-18"
   },
   "/brands/wilson/": {
-    "hash": "04d6d8b78fe6622a04f3",
-    "date": "2027-01-01"
+    "hash": "8d5ae9b6b28fd0f5acc4",
+    "date": "2027-01-02"
   },
   "/brands/babolat/": {
     "hash": "28f1e725400e11702dd2",
@@ -560,8 +560,8 @@
     "date": "2027-01-01"
   },
   "/brands/bread-and-butter/": {
-    "hash": "10335c708831fa1e9894",
-    "date": "2027-01-01"
+    "hash": "3343a0de9b3a2da0cf57",
+    "date": "2027-01-02"
   },
   "/brands/enhance-pickleball/": {
     "hash": "471f88e2eacb13ae81c8",
@@ -631,10 +631,6 @@
     "hash": "4edf5131484e6ca7ab52",
     "date": "2026-12-30"
   },
-  "/p/joola-perseus-pro-v-14mm-pickleball-paddle/": {
-    "hash": "d816757a7f491569651c",
-    "date": "2027-01-01"
-  },
   "/p/crbn-1-trufoam-barrage-pickleball-paddle/": {
     "hash": "bd35eb6b69d374b4732f",
     "date": "2026-12-31"
@@ -652,8 +648,12 @@
     "date": "2026-12-31"
   },
   "/p/k-swiss-express-light-womens-pickleball-shoes/": {
-    "hash": "4b5aaa14ff35fa90b784",
-    "date": "2027-01-01"
+    "hash": "182cacb6727f5da5a1eb",
+    "date": "2027-01-02"
+  },
+  "/p/joola-perseus-pro-v-14mm-pickleball-paddle/": {
+    "hash": "fb2893827d5ababe758b",
+    "date": "2027-01-02"
   },
   "/p/joola-agassi-pro-v-16mm-pickleball-paddle/": {
     "hash": "13c1b99e0b6482840837",
@@ -679,6 +679,10 @@
     "hash": "3f3328a3c6b78e8e1698",
     "date": "2026-12-31"
   },
+  "/p/bread-butter-loco-2-hybrid-pickleball-paddle/": {
+    "hash": "517792dee9942a9d5f90",
+    "date": "2027-01-02"
+  },
   "/p/k-swiss-express-light-mens-pickleball-shoes/": {
     "hash": "4d57997f0bdb76d5ba60",
     "date": "2026-12-31"
@@ -694,10 +698,6 @@
   "/p/rpm-jade-16mm-elongated-pickleball-paddle/": {
     "hash": "37b9a72e30f2af5b0a1e",
     "date": "2027-01-02"
-  },
-  "/p/bread-butter-loco-2-hybrid-pickleball-paddle/": {
-    "hash": "91a96d36134b6607a204",
-    "date": "2027-01-01"
   },
   "/p/six-zero-black-opal-14mm-pickleball-paddle/": {
     "hash": "910705c605cfeb280d0e",
@@ -786,10 +786,6 @@
   "/p/joola-perseus-double-vision-pickleball-paddle/": {
     "hash": "34fb60fd5305e29b8053",
     "date": "2026-12-27"
-  },
-  "/p/six-zero-coral-16mm-elongated-pickleball-paddle/": {
-    "hash": "6be2943356bd217c9f38",
-    "date": "2026-12-22"
   },
   "/p/rpm-jade-14mm-widebody-pickleball-paddle/": {
     "hash": "4e5b3eb0b8acebe1faea",
@@ -947,6 +943,10 @@
     "hash": "3474a35fc3820e08611d",
     "date": "2026-12-24"
   },
+  "/p/six-zero-coral-16mm-elongated-pickleball-paddle/": {
+    "hash": "28f0f4629859a77632c7",
+    "date": "2027-01-02"
+  },
   "/p/six-zero-coral-16mm-widebody-pickleball-paddle/": {
     "hash": "fc58afe11e77af239362",
     "date": "2026-12-22"
@@ -1087,13 +1087,13 @@
     "hash": "e8035de51f136a440f8a",
     "date": "2026-12-18"
   },
-  "/p/asics-game-ff-mako-mens-pickleball-shoes/": {
-    "hash": "4a89b840a888c9efecd6",
-    "date": "2027-01-02"
-  },
   "/p/vatic-pro-prism-flash-16mm-pickleball-paddle/": {
     "hash": "5ce26d1a62219082ecc9",
     "date": "2027-01-01"
+  },
+  "/p/asics-game-ff-mako-mens-pickleball-shoes/": {
+    "hash": "ad02fe3fe01a13f10ca9",
+    "date": "2027-01-02"
   },
   "/p/honolulu-j3cr-crystal-blue-endurance-surface-pickleball-paddle/": {
     "hash": "d368725f81319d8b089a",
@@ -1268,8 +1268,8 @@
     "date": "2026-12-26"
   },
   "/p/paddletek-bantam-alw-c-12-7-pickleball-paddle/": {
-    "hash": "bd7e06dc1d30312c76b3",
-    "date": "2026-12-18"
+    "hash": "4c14fa9a82aed8bbb405",
+    "date": "2027-01-02"
   },
   "/p/gearbox-g2-elongated-pickleball-paddle/": {
     "hash": "3a7f31d05afb326330b0",
@@ -2944,8 +2944,8 @@
     "date": "2026-12-18"
   },
   "/p/selkirk-omni-elongated-chalk-white-pickleball-paddle/": {
-    "hash": "c7a07b052fcddf529e15",
-    "date": "2027-01-01"
+    "hash": "531b227658eab05536e1",
+    "date": "2027-01-02"
   },
   "/p/crbn-2-trufoam-barrage-14mm-pickleball-paddle/": {
     "hash": "53beef54d836a1cfcb37",
@@ -2984,19 +2984,19 @@
     "date": "2027-01-01"
   },
   "/guides/": {
-    "hash": "7bc6b88d967dfaeb4a2c",
+    "hash": "42cd8a1e3e160a9c565b",
     "date": "2027-01-02"
   },
   "/guides/14mm-vs-16mm-pickleball-paddle-thickness-guide/": {
-    "hash": "6f962a8be3e1adc1336d",
+    "hash": "d563e1f983310a5e10df",
     "date": "2027-01-02"
   },
   "/guides/pickleball-paddle-shapes-and-surfaces-guide/": {
-    "hash": "9f05f620daa2ef2c92d9",
+    "hash": "fb4d908d13ebfa34aaa3",
     "date": "2027-01-02"
   },
   "/guides/pickleball-court-shoes-sizing-and-stability-guide/": {
-    "hash": "f55f36522d3acb86f4f8",
+    "hash": "d8bd7792c845f77e70f4",
     "date": "2027-01-02"
   },
   "/stores/": {
