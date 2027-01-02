@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T11:45:50.780Z",
+  "generatedAt": "2027-01-02T16:49:36.881Z",
   "totalComparedProducts": 603,
   "stores": [
     {
@@ -41,8 +41,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "pickleballexpress",
-      "totalGear": 816,
-      "inStockGear": 816,
+      "totalGear": 815,
+      "inStockGear": 815,
       "participatesInComparisons": 113,
       "uniqueComparisonsEnabled": 59,
       "bestPriceCount": 45
@@ -87,10 +87,10 @@
       "type": "retailer",
       "merchantGroup": "pickleballpaddles-group",
       "totalGear": 212,
-      "inStockGear": 179,
-      "participatesInComparisons": 101,
+      "inStockGear": 178,
+      "participatesInComparisons": 100,
       "uniqueComparisonsEnabled": 35,
-      "bestPriceCount": 37
+      "bestPriceCount": 36
     },
     {
       "storeId": "pickleballzon",
@@ -102,7 +102,7 @@
       "type": "retailer",
       "merchantGroup": "tenniszon-group",
       "totalGear": 459,
-      "inStockGear": 272,
+      "inStockGear": 273,
       "participatesInComparisons": 72,
       "uniqueComparisonsEnabled": 24,
       "bestPriceCount": 32
@@ -225,7 +225,7 @@
       "inStockGear": 120,
       "participatesInComparisons": 51,
       "uniqueComparisonsEnabled": 19,
-      "bestPriceCount": 20
+      "bestPriceCount": 21
     },
     {
       "storeId": "propickleball-ch",
@@ -882,7 +882,7 @@
       "type": "retailer",
       "merchantGroup": "mypickleball-au",
       "totalGear": 136,
-      "inStockGear": 88,
+      "inStockGear": 87,
       "participatesInComparisons": 4,
       "uniqueComparisonsEnabled": 2,
       "bestPriceCount": 2

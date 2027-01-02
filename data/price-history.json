@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2027-01-02T11:45:51.626Z",
+  "updatedAt": "2027-01-02T16:49:37.585Z",
   "products": {
     "selkirk-omni-elongated-pickleball-paddle": [
       {
@@ -1781,7 +1781,7 @@
       },
       {
         "d": "2027-01-02",
-        "p": 207.84
+        "p": 210.66
       }
     ],
     "rpm-jade-16mm-elongated-pickleball-paddle": [
@@ -140019,7 +140019,7 @@
       },
       {
         "d": "2027-01-02",
-        "p": 97.84
+        "p": 99.12
       }
     ],
     "kanso-takumi-hc-tennis-pickleball-shoes": [
@@ -140085,7 +140085,7 @@
       },
       {
         "d": "2027-01-02",
-        "p": 97.84
+        "p": 99.12
       }
     ],
     "kanso-takumi-sc-pickleball-shoes": [
@@ -216802,6 +216802,12 @@
       {
         "d": "2027-01-02",
         "p": 236.59
+      }
+    ],
+    "nike-air-zoom-vapor-pro-3-hc-100-mens-pickleball-shoes": [
+      {
+        "d": "2027-01-02",
+        "p": 93.5
       }
     ]
   }
